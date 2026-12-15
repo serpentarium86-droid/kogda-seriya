@@ -22,13 +22,13 @@ WUA = 'KogdaSeriyaBuild/1.0 (https://www.mediawiki.org/wiki/API:Etiquette)'
 
 def wget(url, params):
     url = url + '?' + urllib.parse.urlencode(params)
-    for i in range(5):
+    for i in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': WUA, 'Accept': 'application/sparql-results+json, application/json'})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=70) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            time.sleep(int(e.headers.get('retry-after') or 10 * (i + 1)))
+            time.sleep(max(int(e.headers.get('retry-after') or 0), 65 if e.code == 429 else 10))
         except Exception:
             time.sleep(10 * (i + 1))
     return None
@@ -99,6 +99,75 @@ def movies():
                     'eps': [{'n': 0, 'at': date + 'T09:00:00+00:00', 'nt': 1}]})
     json.dump(out, open('movies.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('movies:', len(out))
+
+def wiki_extracts(host, titles):
+    # Первые 2-3 предложения статьи Википедии (CC BY-SA)
+    out = {}
+    for i in range(0, len(titles), 20):
+        d = wget(f'https://{host}/w/api.php', {'action': 'query', 'prop': 'extracts', 'exintro': 1, 'explaintext': 1,
+                 'exsentences': 3, 'exlimit': 20, 'titles': '|'.join(titles[i:i+20]), 'format': 'json', 'redirects': 1, 'formatversion': 2})
+        if not d: continue
+        back = {}
+        for n in d['query'].get('normalized', []) + d['query'].get('redirects', []):
+            back[n['to']] = back.get(n['from'], n['from'])
+        for pg in d['query']['pages']:
+            t = re.sub(r'\s*\([^()]*\)', '', (pg.get('extract') or '')).strip()
+            t = re.sub(r'\s+', ' ', t)
+            if len(t) > 40: out[back.get(pg['title'], pg['title'])] = t[:600]
+        time.sleep(1)
+    return out
+
+def ru_list(qids_by_key):
+    return ', '.join(qids_by_key[:4])
+
+DESC_Q = '''SELECT ?item ?key ?ruwiki ?desc WHERE {
+  %s
+  OPTIONAL { ?ruwiki schema:about ?item ; schema:isPartOf <https://ru.wikipedia.org/> }
+  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc)="ru") }
+}'''
+
+FACTS_Q = '''SELECT ?item ?p ?l WHERE {
+  VALUES ?item { %s }
+  VALUES ?p { wdt:P136 wdt:P57 wdt:P161 }
+  ?item ?p ?v . ?v rdfs:label ?l FILTER(lang(?l)="ru")
+}'''
+
+def describe(keys):
+    # keys: ['tv:123', 'film:Q42'] -> {key: русское описание}. Сначала Википедия, иначе собираем из Викиданных.
+    tv = [k[3:] for k in keys if k.startswith('tv:')]
+    films = [k[5:] for k in keys if k.startswith('film:')]
+    parts = []
+    if tv: parts.append('{ VALUES ?key { %s } ?item wdt:P8600 ?key . }' % ' '.join(f'"{x}"' for x in tv))
+    if films: parts.append('{ VALUES ?item { %s } BIND(STRAFTER(STR(?item), "entity/") AS ?key) }' % ' '.join(f'wd:{x}' for x in films))
+    rows = sparql(DESC_Q % ' UNION '.join(parts)) if parts else []
+    info = {}
+    for b in rows:
+        k = ('tv:' if b['key']['value'].isdigit() else 'film:') + b['key']['value']
+        info[k] = b
+    titles = {urllib.parse.unquote(b['ruwiki']['value'].split('/wiki/')[1]).replace('_', ' '): k for k, b in info.items() if 'ruwiki' in b}
+    ext = wiki_extracts('ru.wikipedia.org', list(titles))
+    out = {}
+    for t, k in titles.items():
+        if t in ext: out[k] = {'text': ext[t], 'src': 'https://ru.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_'))}
+    rest = [k for k in info if k not in out]
+    facts = {}
+    if rest:
+        items = ' '.join('wd:' + info[k]['item']['value'].rsplit('/', 1)[-1] for k in rest)
+        for r in sparql(FACTS_Q % items):
+            f = facts.setdefault(r['item']['value'], {})
+            f.setdefault(r['p']['value'].rsplit('/', 1)[-1], []).append(r['l']['value'])
+    for k in rest:
+        b = info[k]; f = facts.get(b['item']['value'], {})
+        g, d, a = f.get('P136', [])[:3], f.get('P57', [])[:2], f.get('P161', [])[:4]
+        parts = []
+        desc = b.get('desc', {}).get('value', '')
+        if desc: parts.append(desc[0].upper() + desc[1:] + '.')
+        if g: parts.append('Жанр: ' + ', '.join(g) + '.')
+        if d: parts.append('Режиссёр: ' + ', '.join(d) + '.')
+        if a: parts.append('В ролях: ' + ', '.join(a) + '.')
+        if len(parts) >= 2 or (parts and len(parts[0]) > 40):
+            out[k] = {'text': ' '.join(parts), 'src': b['item']['value'].replace('http://', 'https://')}
+    return out
 
 def ru_labels(tvmaze_ids):
     # Русские названия сериалов из Викиданных по коду TVmaze (P8600)
@@ -193,7 +262,7 @@ for cfg in cfgs:
     out.append({
         'id': re.sub('[^a-z0-9]+', '-', s['name'].lower()).strip('-') or str(s['id']),
         'tvmaze': s['id'], 'url': s.get('url', ''),
-        'title': cfg.get('title') or s['name'], 'orig': s['name'],
+        'title': re.sub(r'\s*\((теле|мульт)?сериал[^)]*\)$', '', cfg.get('title') or s['name']), 'orig': s['name'],
         'type': cfg.get('type') or kind(s), 'platform': cfg.get('platform') or ch.get('name', ''),
         'season': season, 'poster': cfg.get('poster') or (s.get('image') or {}).get('medium') or '',
         'about': cfg.get('about', ''),
@@ -203,6 +272,17 @@ for cfg in cfgs:
                 for i, e in enumerate(eps)],
     })
 out += [m for m in load('movies.json', []) if m['eps'][0]['at'] >= cutoff]
+# Описания на русском: кэш about.json, новые ищем в Википедии/Викиданных
+cache = load('about.json', {})
+need = [('film:' + x['id'][5:].upper()) if x['type'] == 'Кино' else f"tv:{x['tvmaze']}" for x in out]
+missing = [k for k in need if k not in cache or (cache[k] is None and '--discover' in sys.argv)]
+if missing:
+    found = describe(missing)
+    for k in missing: cache[k] = found.get(k)
+    json.dump(cache, open('about.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+for x, k in zip(out, need):
+    if not x.get('about') and cache.get(k):
+        x['about'] = cache[k]['text']; x['about_src'] = cache[k]['src']
 json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'series': out},
           open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('series:', len(out))

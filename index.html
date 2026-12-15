@@ -181,16 +181,16 @@ const V={
     const s=SERIES.find(x=>x.id===id);if(!s)return V.today();
     const e=next(s),a=aired(s),on=my.includes(s.id);
     if(isF(s)){const d=s.eps[0].d,fut=d>new Date();
-      return `<a class="back" href="#today">← Назад</a>
+      return `<a class="back" href="#today" id="back">← Назад</a>
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">Кино</span></div></div>
 <div class="box"><div class="lbl">${s.ru?(fut?'Премьера в России':'Вышел в России'):(fut?'Мировая премьера':'Мировая премьера прошла')}</div><div class="big">${when(d)==='Сегодня'||when(d)==='Завтра'?when(d)+', '+fmt(d):when(d)}, ${d.getFullYear()}</div>${fut?`<div class="cd" id="cd" data-t="${+d}"></div>`:''}
 <button class="btn${on?' on':''}" id="follow">${on?'✓ Жду этот фильм':'Жду фильм'}</button></div>
-<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Подробнее в Википедии</a></p>${AD}`}
-    return `<a class="back" href="#today">← Назад</a>
+${s.about?`<p class="desc">${esc(s.about)}</p>`:''}<p class="note" style="margin-top:8px">Описание и постер: <a href="${esc(s.about_src||s.url)}" style="color:inherit">${(s.about_src||s.url).includes('wikidata')?'Викиданные':'Википедия'}</a></p>${AD}`}
+    return `<a class="back" href="#today" id="back">← Назад</a>
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
 <div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)}${e.nt?'':' в '+hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
 <button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button></div>
-${s.about?`<p class="desc">${esc(s.about)}</p>`:''}${s.url?`<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Сериал на TVmaze</a></p>`:''}
+${s.about?`<p class="desc">${esc(s.about)}</p>${s.about_src?`<p class="note" style="margin-top:4px">Описание: <a href="${esc(s.about_src)}" style="color:inherit">${s.about_src.includes('wikipedia')?'Википедия':'Викиданные'}</a></p>`:''}`:''}${s.url?`<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Сериал на TVmaze</a></p>`:''}
 <h2>Все серии · вышло ${a} из ${s.count}</h2>
 <div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+(x.nt?'':', '+hm(x.d))}</small></span></div>`}).join('')}</div>
 ${AD}`;
@@ -209,8 +209,8 @@ function route(){
   const h=location.hash.slice(1)||'today';
   const qs=q.value.trim().toLowerCase();
   let tab=h.startsWith('s-')?'':h;
-  if(qs){app.innerHTML=V.all(qs);tab='all'}
-  else if(h.startsWith('s-'))app.innerHTML=V.show(h.slice(2));
+  if(h.startsWith('s-'))app.innerHTML=V.show(h.slice(2));
+  else if(qs){app.innerHTML=V.all(qs);tab='all'}
   else app.innerHTML=(V[h]||V.today)();
   for(const a of document.querySelectorAll('#tabs a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+tab),a.getAttribute('href')==='#'+tab&&a.setAttribute('aria-current','page');
   app.classList.toggle('widen',tab==='week'&&wMode==='grid');
@@ -233,7 +233,17 @@ const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
 app.addEventListener('touchstart',ev=>{if(ev.touches.length===2&&ev.target.closest('.wk'))pinch={d:dist(ev.touches),w:cw}},{passive:true});
 app.addEventListener('touchmove',ev=>{if(pinch&&ev.touches.length===2){ev.preventDefault();setCw(pinch.w*dist(ev.touches)/pinch.d)}},{passive:false});
 app.addEventListener('touchend',ev=>{if(ev.touches.length<2)pinch=null});
-addEventListener('hashchange',()=>{q.value='';route();scrollTo(0,0)});
+const cur=()=>location.hash||'#today';
+const stack=[cur()],pos={};
+addEventListener('scroll',()=>{pos[cur()]=scrollY},{passive:true});
+addEventListener('hashchange',()=>{
+  const h=cur(),back=stack.length>1&&stack[stack.length-2]===h;
+  if(back)stack.pop();else{stack.push(h);if(!h.startsWith('#s-'))q.value=''}
+  route();
+  const y=back?pos[h]||0:0;
+  requestAnimationFrame(()=>scrollTo(0,y));
+});
+app.addEventListener('click',ev=>{if(ev.target.closest('#back')&&stack.length>1){ev.preventDefault();history.back()}});
 q.addEventListener('input',route);
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   SERIES=d.series.map((x,i)=>({...x,color:COLORS[i%COLORS.length],eps:x.eps.map(e=>{const d=new Date(e.at);if(e.nt){const m=new Date(d.toLocaleString('en-US',{timeZone:'Europe/Moscow'}));m.setHours(12,0,0,0);return{n:e.n,d:m,nt:1}}return{n:e.n,d}}),count:x.eps.length}));

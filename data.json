@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:08:03Z",
+ "updated": "2026-12-15T12:31:18Z",
  "series": [
   {
    "id": "harry-potter",
@@ -948,7 +948,7 @@
    "platform": "Apple TV",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1623869.jpg",
-   "about": "",
+   "about": "Американский сериал Apple TV. Жанр: чёрный юмор. В ролях: Винс Вон, Мишель Монаган, Натали Мартинес, Мередит Хагнер.",
    "ru": false,
    "eps": [
     {
@@ -1001,7 +1001,8 @@
      "at": "2027-02-03T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q110864087"
   },
   {
    "id": "shetland",
@@ -1013,7 +1014,7 @@
    "platform": "BBC One",
    "season": 11,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627908.jpg",
-   "about": "",
+   "about": "Шетланд — британский телесериал телекомпании ITV Studios, транслирующийся на телеканале BBC One. Премьера состоялась 13 марта 2013 года.",
    "ru": false,
    "eps": [
     {
@@ -1040,7 +1041,8 @@
      "n": 6,
      "at": "2026-12-17T21:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B4_%28%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "nocturne",
@@ -1052,7 +1054,7 @@
    "platform": "Apple TV",
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
-   "about": "",
+   "about": "Американский сериал Apple TV. Жанр: криминальный драматический  телесериал. В ролях: Лев Шрайбер, Стивен Грэм, Зази Битц.",
    "ru": false,
    "eps": [
     {
@@ -1105,7 +1107,8 @@
      "at": "2026-12-25T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q140607658"
   },
   {
    "id": "sheriff-country",
@@ -1117,7 +1120,7 @@
    "platform": "CBS",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611929.jpg",
-   "about": "",
+   "about": "Жанр: драматический сериал. Режиссёр: Мэтт Лопес. В ролях: Морена Баккарин, Кристофер Горэм, Мэтт Лауриа, Мишель Уивер.",
    "ru": false,
    "eps": [
     {
@@ -1176,7 +1179,8 @@
      "n": 14,
      "at": "2027-02-20T02:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q125920386"
   },
   {
    "id": "fire-country",
@@ -1188,7 +1192,7 @@
    "platform": "CBS",
    "season": 5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611928.jpg",
-   "about": "",
+   "about": "«Страна пожаров» — американская процедурная драма, рассказывающая о работе пожарных в Северной Калифорнии. Премьера сериала состоялась на американском телеканале CBS 7 октября 2022 года.",
    "ru": false,
    "eps": [
     {
@@ -1243,7 +1247,8 @@
      "n": 13,
      "at": "2027-02-06T02:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B0_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BE%D0%B2_%28%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "the-rainmaker",
@@ -1255,7 +1260,7 @@
    "platform": "USA Network",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615883.jpg",
-   "about": "",
+   "about": "«Благодетель» — телесериал в жанре юридического триллера. Экранизация одноимённого романа Джона Гришэма 1995 года.",
    "ru": false,
    "eps": [
     {
@@ -1298,7 +1303,8 @@
      "n": 10,
      "at": "2026-12-19T03:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B5%D1%82%D0%B5%D0%BB%D1%8C_%28%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "boston-blue",
@@ -1310,7 +1316,7 @@
    "platform": "CBS",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611927.jpg",
-   "about": "",
+   "about": "«Голубая кровь: Бостон» — американский процедуральный телесериал от американского телеканала CBS. Премьера сериала состоялась 17 октября 2025 года. 3 декабря 2025 года телеканал CBS продлил телесериал на второй сезон.",
    "ru": false,
    "eps": [
     {
@@ -1365,7 +1371,8 @@
      "n": 13,
      "at": "2027-02-13T03:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%B0%D1%8F_%D0%BA%D1%80%D0%BE%D0%B2%D1%8C%3A_%D0%91%D0%BE%D1%81%D1%82%D0%BE%D0%BD_%28%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "the-institute",
@@ -1377,7 +1384,7 @@
    "platform": "MGM+",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625831.jpg",
-   "about": "",
+   "about": "Американский телесериал 2025 года. Жанр: телесериал ужасов, телесериал-триллер, научно-фантастический телесериал. Режиссёр: Джек Бендер, Брэд Тернер. В ролях: Роберт Джой, Бен Барнс, Мэри-Луиз Паркер, Джулиан Ричингс.",
    "ru": false,
    "eps": [
     {
@@ -1412,7 +1419,8 @@
      "n": 8,
      "at": "2026-12-21T03:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131424584"
   },
   {
    "id": "the-gilded-age",
@@ -1424,7 +1432,7 @@
    "platform": "HBO",
    "season": 4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1622443.jpg",
-   "about": "",
+   "about": "Американский телесериал. Жанр: историческая драма. Режиссёр: Салли Ричардсон, Майкл Энглер. В ролях: Джинн Трипплхорн, Синтия Никсон, Кристин Барански, Одра Макдональд.",
    "ru": false,
    "eps": [
     {
@@ -1459,7 +1467,8 @@
      "n": 8,
      "at": "2026-12-21T02:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q48816554"
   },
   {
    "id": "stick",
@@ -1471,7 +1480,7 @@
    "platform": "Apple TV",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615054.jpg",
-   "about": "",
+   "about": "Американский комедийный сериал. Жанр: комедийный телесериал. В ролях: Джуди Грир, Оуэн Уилсон, Тимоти Олифант, Марк Марон.",
    "ru": false,
    "eps": [
     {
@@ -1524,7 +1533,8 @@
      "at": "2026-12-30T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q130342169"
   },
   {
    "id": "mike-judge-s-beavis-and-butt-head",
@@ -1686,7 +1696,7 @@
    "platform": "Apple TV",
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
-   "about": "",
+   "about": "Американский сериал Apple TV. Режиссёр: Кари Скогланд. В ролях: Оулавюр Дарри Оулафссон, Джейми Дорнан, Салли Хармсен, Энтони Маки.",
    "ru": false,
    "eps": [
     {
@@ -1729,7 +1739,8 @@
      "at": "2026-12-25T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q134719215"
   },
   {
    "id": "frisco-king",
@@ -1741,7 +1752,7 @@
    "platform": "Paramount+",
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644215.jpg",
-   "about": "",
+   "about": "«Коро́ль Фри́ско» — предстоящий американский телесериал Тейлора Шеридана в жанре криминальной комедии и драмы. Спин-офф телесериала «Король Талсы».",
    "ru": false,
    "eps": [
     {
@@ -1784,7 +1795,8 @@
      "at": "2027-01-29T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C_%D0%A4%D1%80%D0%B8%D1%81%D0%BA%D0%BE"
   },
   {
    "id": "p-valley",
@@ -1796,7 +1808,7 @@
    "platform": "STARZ",
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621545.jpg",
-   "about": "",
+   "about": "«Долина соблазна» — американский телевизионный сериал, рассказывающий о темнокожих стриптизёршах. Главные роли в нём сыграли Брэнди Эванс, Никко Аннан, Паркер Сойерс.",
    "ru": false,
    "eps": [
     {
@@ -1835,7 +1847,8 @@
      "n": 9,
      "at": "2027-02-06T01:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D1%81%D0%BE%D0%B1%D0%BB%D0%B0%D0%B7%D0%BD%D0%B0"
   },
   {
    "id": "the-apothecary-diaries",
@@ -1971,13 +1984,13 @@
    "id": "animal-control",
    "tvmaze": 63266,
    "url": "https://www.tvmaze.com/shows/63266/animal-control",
-   "title": "Контроль за животными (телесериал)",
+   "title": "Контроль за животными",
    "orig": "Animal Control",
    "type": "Сериал",
    "platform": "FOX",
    "season": 5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1608230.jpg",
-   "about": "",
+   "about": "«Контроль за животными» — американский телевизионный сериал в жанре ситкома. Премьера состоялась на американском телеканале FOX 16 февраля 2023 года.",
    "ru": false,
    "eps": [
     {
@@ -2028,19 +2041,20 @@
      "n": 12,
      "at": "2026-12-28T01:30:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C_%D0%B7%D0%B0_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D0%BC%D0%B8_%28%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "st-denis-medical",
    "tvmaze": 63498,
    "url": "https://www.tvmaze.com/shows/63498/st-denis-medical",
-   "title": "Клиника святого Дэниса (телесериал)",
+   "title": "Клиника святого Дэниса",
    "orig": "St. Denis Medical",
    "type": "Сериал",
    "platform": "NBC",
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617479.jpg",
-   "about": "",
+   "about": "«Клиника святого Дэниса» — американский телевизионный псевдодокументальный ситком, созданный Джастином Спитцером и Эриком Леджином.",
    "ru": false,
    "eps": [
     {
@@ -2075,7 +2089,8 @@
      "n": 8,
      "at": "2027-01-05T01:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0_%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%94%D1%8D%D0%BD%D0%B8%D1%81%D0%B0_%28%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29"
   },
   {
    "id": "the-fall-and-rise-of-reggie-dinkins",
@@ -2087,7 +2102,7 @@
    "platform": "NBC",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616254.jpg",
-   "about": "",
+   "about": "Жанр: ситком. В ролях: Трейси Морган, Дэниэл Рэдклифф, Бобби Мойнахан, Эрика Александр.",
    "ru": false,
    "eps": [
     {
@@ -2130,7 +2145,8 @@
      "n": 10,
      "at": "2027-01-26T01:30:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q137756765"
   },
   {
    "id": "homestead-the-series",
@@ -2197,7 +2213,7 @@
    "platform": "Prime Video",
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
-   "about": "",
+   "about": "Немецкий сериал Amazon Prime Video. Жанр: романтическое художественное произведение. Режиссёр: Мартин Шрейер. В ролях: Мартин Неухаус, Федья ван Хюэт, Дамиан Хардунг, Клелия Сарто.",
    "ru": false,
    "eps": [
     {
@@ -2230,7 +2246,8 @@
      "at": "2026-12-23T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q125566339"
   },
   {
    "id": "it-s-florida-man",
@@ -2242,7 +2259,7 @@
    "platform": "HBO",
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/600/1501487.jpg",
-   "about": "",
+   "about": "Жанр: сериал-антология, комедия, мокьюментари. В ролях: Анна Фэрис, Джейк Джонсон, Саймон Рекс, Джульетт Льюис.",
    "ru": false,
    "eps": [
     {
@@ -2269,7 +2286,8 @@
      "n": 6,
      "at": "2027-01-09T03:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131366836"
   },
   {
    "id": "tokyo-revengers",
@@ -2281,7 +2299,7 @@
    "platform": "MBS",
    "season": 4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610051.jpg",
-   "about": "",
+   "about": "Жанр: аниме или манга в жанре боевика, научно-фантастические аниме и манга.",
    "ru": false,
    "eps": [
     {
@@ -2336,7 +2354,8 @@
      "n": 13,
      "at": "2026-12-25T15:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q100255568"
   },
   {
    "id": "universal-basic-guys",
@@ -2415,7 +2434,7 @@
    "platform": "FOX",
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594615.jpg",
-   "about": "",
+   "about": "Американский мультсериал 2024 года. Жанр: анимационный ситком, мультсериал для взрослых.",
    "ru": false,
    "eps": [
     {
@@ -2470,7 +2489,8 @@
      "n": 13,
      "at": "2026-12-28T02:30:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q115803763"
   },
   {
    "id": "tyler-perry-s-ruthless",
@@ -2567,7 +2587,7 @@
    "platform": "Tokyo MX",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/416/1042156.jpg",
-   "about": "",
+   "about": "Жанр: фэнтезийная манга или аниме, исэкай. Режиссёр: Синдзи Исихира.",
    "ru": false,
    "eps": [
     {
@@ -2618,7 +2638,8 @@
      "n": 12,
      "at": "2026-12-16T14:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q110962162"
   },
   {
    "id": "tyler-perry-s-sistas",
@@ -2630,7 +2651,7 @@
    "platform": "BET",
    "season": 10,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/539/1348197.jpg",
-   "about": "",
+   "about": "Жанр: комедийная драма. Режиссёр: Тайлер Перри.",
    "ru": false,
    "eps": [
     {
@@ -2721,7 +2742,8 @@
      "n": 22,
      "at": "2026-12-17T02:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q85847223"
   },
   {
    "id": "ted-the-animated-series",
@@ -3566,7 +3588,7 @@
    "platform": "Netflix",
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625106.jpg",
-   "about": "",
+   "about": "Жанр: драматический сериал. В ролях: Мира Симан, Сиддхарт, Рави Капур, Индранеил Сенгупта.",
    "ru": false,
    "eps": [
     {
@@ -3609,7 +3631,8 @@
      "at": "2026-12-17T12:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q142466136"
   },
   {
    "id": "a-returner-s-magic-should-be-special",
@@ -3621,7 +3644,7 @@
    "platform": "Tokyo MX",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1612313.jpg",
-   "about": "",
+   "about": "Жанр: фэнтезийная манга или аниме, хронофантастика.",
    "ru": false,
    "eps": [
     {
@@ -3672,7 +3695,8 @@
      "n": 12,
      "at": "2026-12-23T15:45:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q120282932"
   },
   {
    "id": "the-exiled-heavy-knight-knows-how-to-game-the-system",
@@ -3684,7 +3708,7 @@
    "platform": "MBS",
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/630/1577273.jpg",
-   "about": "",
+   "about": "Жанр: фэнтезийная манга или аниме, исэкай.",
    "ru": false,
    "eps": [
     {
@@ -3791,7 +3815,8 @@
      "n": 26,
      "at": "2026-12-24T15:26:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q128758407"
   },
   {
    "id": "tougen-anki-legend-of-the-cursed-blood",
@@ -3803,7 +3828,7 @@
    "platform": "NTV",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445249.jpg",
-   "about": "",
+   "about": "Жанр: тёмное фэнтези, приключенческая манга или аниме, фэнтезийная манга или аниме.",
    "ru": false,
    "eps": [
     {
@@ -3854,7 +3879,8 @@
      "n": 12,
      "at": "2026-12-18T14:00:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q125825227"
   },
   {
    "id": "dragon-ball-super-beerus",
@@ -4122,7 +4148,7 @@
    "platform": "TBS",
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/612/1531910.jpg",
-   "about": "",
+   "about": "Жанр: аниме или манга в жанре драмы, романтическое аниме или манга, комедийная манга и аниме.",
    "ru": false,
    "eps": [
     {
@@ -4173,7 +4199,8 @@
      "n": 12,
      "at": "2026-12-17T14:56:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131984499"
   },
   {
    "id": "spidey-and-his-amazing-friends",
@@ -4185,7 +4212,7 @@
    "platform": "Disney Junior",
    "season": 5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1283968.jpg",
-   "about": "",
+   "about": "Мультсериал про Человека-паука для детей. Жанр: детский телевизионный сериал.",
    "ru": false,
    "eps": [
     {
@@ -4290,7 +4317,8 @@
      "n": 24,
      "at": "2026-12-18T12:45:00+00:00"
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q107015978"
   },
   {
    "id": "film-q113244839",
@@ -4300,7 +4328,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
-   "about": "",
+   "about": "Фильм Энтони и Джо Руссо (2026). Жанр: боевик, приключенческий фильм, научно-фантастический фильм. Режиссёр: Энтони Руссо, Джо Руссо. В ролях: Патрик Стюарт, Крис Хемсворт, Сандра Хюллер, Кэтрин Ньютон.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B8:_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%83%D0%BC",
    "eps": [
@@ -4309,7 +4337,8 @@
      "at": "2026-12-18T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q113244839"
   },
   {
    "id": "film-q124714245",
@@ -4319,7 +4348,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
-   "about": "",
+   "about": "Фильм Дени Вильнёва (2026). Жанр: научно-фантастический фильм, эпический фильм. Режиссёр: Дени Вильнёв. В ролях: Роберт Паттинсон, Джош Бролин, Зендея, Джейсон Момоа.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%BD%D0%B0:_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F",
    "eps": [
@@ -4328,7 +4357,8 @@
      "at": "2026-12-18T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q124714245"
   },
   {
    "id": "film-q126722991",
@@ -4338,7 +4368,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
-   "about": "",
+   "about": "Мультфильм Брэда Бёрда (2026). Жанр: научно-фантастический фильм, неонуар. Режиссёр: Брэд Бёрд.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8D%D0%B9_%D0%93%D0%B0%D0%BD%D0%BD",
    "eps": [
@@ -4347,7 +4377,8 @@
      "at": "2026-12-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q126722991"
   },
   {
    "id": "film-q128502486",
@@ -4357,7 +4388,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Josephine_poster.jpg",
-   "about": "",
+   "about": "Фильм Бет де Араужо 2026 года. Жанр: драматический фильм, фильм-триллер. В ролях: Ченнинг Татум, Джемма Чан, Филип Эттингер.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%BE%D0%B7%D0%B5%D1%84%D0%B8%D0%BD%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4366,7 +4397,8 @@
      "at": "2027-01-28T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q128502486"
   },
   {
    "id": "film-q128809323",
@@ -4376,7 +4408,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/The_Angry_Birds_Movie_3_teaser_poster.jpg",
-   "about": "",
+   "about": "Будущий мультфильм Джона Райса. Жанр: комедийный фильм. Режиссёр: Джон Райс.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/Angry_Birds_3_%D0%B2_%D0%BA%D0%B8%D0%BD%D0%BE",
    "eps": [
@@ -4385,7 +4417,8 @@
      "at": "2026-12-23T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q128809323"
   },
   {
    "id": "film-q129998561",
@@ -4395,7 +4428,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg",
-   "about": "",
+   "about": "Фильм Адама Шенкмана (2026). Жанр: комедийный боевик, рождественский фильм. Режиссёр: Адам Шенкман. В ролях: Арнольд Шварцнеггер, Джейн Краковски, Кен Джонг, Алан Ритчсон.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%81_%D0%BC%D0%B5%D1%88%D0%BA%D0%BE%D0%BC",
    "eps": [
@@ -4404,7 +4437,8 @@
      "at": "2026-12-02T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q129998561"
   },
   {
    "id": "film-q131101064",
@@ -4414,7 +4448,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/Ice_Age_Boiling_Point_film_poster.png",
-   "about": "",
+   "about": "Полнометражный мультфильм США 2027 года. Жанр: комедийный фильм, приключенческий фильм. Режиссёр: Джон С. Донкин.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4:_%D0%A2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BA%D0%B8%D0%BF%D0%B5%D0%BD%D0%B8%D1%8F",
    "eps": [
@@ -4423,7 +4457,8 @@
      "at": "2027-02-05T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131101064"
   },
   {
    "id": "film-q131381634",
@@ -4433,7 +4468,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/The_Gallerist_poster.jpg",
-   "about": "",
+   "about": "Фильм Кэти Янь (2026). Жанр: фильм-триллер, чёрная комедия. Режиссёр: Кэти Янь. В ролях: Натали Портман, Кэтрин Зета-Джонс, Зак Галифианакис, Даниэль Брюль.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%BA%D0%B0",
    "eps": [
@@ -4442,7 +4477,8 @@
      "at": "2026-12-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131381634"
   },
   {
    "id": "film-q135825188",
@@ -4452,7 +4488,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Fatherland_poster.jpeg",
-   "about": "",
+   "about": "Фильм Павла Павликовского 2026 года. Жанр: драматический фильм, биографический фильм. Режиссёр: Павел Павликовский. В ролях: Девид Штрисов, Вальдемар Кобус, Тео Требс, Сандра Хюллер.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%B5%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4461,7 +4497,8 @@
      "at": "2026-12-02T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q135825188"
   },
   {
    "id": "film-q136108814",
@@ -4471,7 +4508,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a2/Violent_Night_2_poster.jpeg",
-   "about": "",
+   "about": "Фильм Томми Вирколы (2026). Жанр: комедийный боевик, рождественский фильм. Режиссёр: Томми Виркола. В ролях: Кристен Белл, Джо Пантолиано, Джаред Харрис, Даниэла Мелшиор.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D1%81%D1%82%D0%BE%D0%BA%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C_2",
    "eps": [
@@ -4480,7 +4517,8 @@
      "at": "2026-12-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136108814"
   },
   {
    "id": "film-q136163095",
@@ -4490,7 +4528,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/8/83/Yellow_Letters_film_poster.jpg",
-   "about": "",
+   "about": "Фильм 2026 года, режиссёр Илькер Чатак. Жанр: драматический фильм. Режиссёр: Илькер Чатак. В ролях: Озгю Намаль, Элит Искан, Сиир Элоглу, Азиз Чапкурт.",
    "ru": false,
    "url": "https://en.wikipedia.org/wiki/Yellow_Letters",
    "eps": [
@@ -4499,7 +4537,8 @@
      "at": "2027-01-28T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136163095"
   },
   {
    "id": "film-q136231215",
@@ -4509,7 +4548,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Take_2027_poster.jpg",
-   "about": "",
+   "about": "Фильм Фернанду Мейреллиша (2027). Жанр: фильм-ограбление. Режиссёр: Фернанду Мейреллиш. В ролях: Роберт Паттинсон, Дензел Вашингтон, Мойзес Ариас, Джастин Кирк.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B6%D0%B8%D0%B2%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4518,7 +4557,8 @@
      "at": "2027-01-15T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136231215"
   },
   {
    "id": "film-q136391219",
@@ -4528,7 +4568,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
-   "about": "",
+   "about": "Фильм Дэнни Бойла (2026). Жанр: драматический фильм, биографический фильм. Режиссёр: Дэнни Бойл. В ролях: Гай Пирс, Клэр Фой, Джонатан Хайд, Патрик Кеннеди.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%BB%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4537,7 +4577,8 @@
      "at": "2026-12-11T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136391219"
   },
   {
    "id": "film-q134480207",
@@ -4547,7 +4588,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/The_exit_8_film.jpeg",
-   "about": "",
+   "about": "Японский фильм в жанре психологического хоррора 2025 года. Жанр: психологические ужасы, психологический фильм ужасов, психологический фильм-триллер. Режиссёр: Гэнки Кавамура. В ролях: Кадзунари Ниномия, Нана Комацу, Кавачи Ямато.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%85%D0%BE%D0%B4_8",
    "eps": [
@@ -4556,7 +4597,8 @@
      "at": "2026-12-10T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q134480207"
   },
   {
    "id": "film-q134548431",
@@ -4566,7 +4608,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
-   "about": "",
+   "about": "«Чёрный шар» — драматический фильм режиссёров Хавьера Кальво и Хавьера Амбросси, снятый по сценарию, написанному ими совместно с Альберто Конехеро. Картина вдохновлена одноимённым незавершенным произведением Федерико Гарсиа Лорки и пьесой Конехеро «Тёмный камень» (исп.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4575,7 +4617,8 @@
      "at": "2026-12-02T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
    "id": "film-q135001892",
@@ -4585,7 +4628,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
-   "about": "",
+   "about": "Будущий мультфильм Энрико Касаросы. Жанр: комедийный фильм. Режиссёр: Энрико Касароса. В ролях: Марк Руффало, Лоренс Джон Фишберн III, Энрико Касароса.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D1%8C_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%B9_%D0%BA%D0%BE%D1%82%D0%B0_%D0%9D%D0%B5%D1%80%D0%BE%D0%BD%D0%B0",
    "eps": [
@@ -4594,7 +4637,8 @@
      "at": "2027-03-05T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q135001892"
   },
   {
    "id": "film-q135267913",
@@ -4604,7 +4648,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
-   "about": "",
+   "about": "Фильм Луки Гуаданьино (2026). Жанр: драматический фильм, комедийный фильм, биографический фильм. Режиссёр: Лука Гуаданьино. В ролях: Эндрю Гарфилд, Марк Райлэнс, Айк Баринхолц, Джейсон Шварцман.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4613,7 +4657,8 @@
      "at": "2026-12-25T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q135267913"
   },
   {
    "id": "film-q135321335",
@@ -4623,7 +4668,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/5/57/I_Swear_film_poster.jpg",
-   "about": "",
+   "about": "Фильм Кирка Джонса 2025 года. Жанр: биографический фильм, комедийная драма. Режиссёр: Кирк Джонс. В ролях: Ширли Хендерсон, Питер Маллан, Максин Пик, Рон Донахи.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D1%80%D1%83%D0%B3%D0%B0%D1%8E%D1%81%D1%8C",
    "eps": [
@@ -4632,7 +4677,8 @@
      "at": "2026-12-09T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q135321335"
   },
   {
    "id": "film-q131382798",
@@ -4642,7 +4688,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/3/31/The_King_of_Kings_posters.jpg",
-   "about": "",
+   "about": "Американский мультфильм (2025). Жанр: христианский фильм.",
    "ru": false,
    "url": "https://en.wikipedia.org/wiki/The_King_of_Kings_(2025_film)",
    "eps": [
@@ -4651,7 +4697,8 @@
      "at": "2026-12-03T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131382798"
   },
   {
    "id": "film-q131853471",
@@ -4661,7 +4708,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg",
-   "about": "",
+   "about": "Фильм Роберта Эггерса (2026). Жанр: фильм о вервольфах. Режиссёр: Роберт Эггерс. В ролях: Уиллем Дефо, Аарон Тейлор-Джонсон, Ральф Айнесон, Лили-Роуз Депп.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%B5%D0%BD%D1%8C_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4670,7 +4717,8 @@
      "at": "2026-12-25T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q131853471"
   },
   {
    "id": "film-q132240260",
@@ -4680,7 +4728,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
-   "about": "",
+   "about": "«Возлюбленный» — драматический фильм режиссёра Родриго Сорогойена, сценарий написан в соавторстве с Изабель Пенья. В главных ролях — Хавьер Бардем и Виктория Луэнго, которые играют отца и дочь.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9",
    "eps": [
@@ -4689,7 +4737,8 @@
      "at": "2027-02-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9"
   },
   {
    "id": "film-q133273688",
@@ -4699,7 +4748,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Primetime_poster.jpeg",
-   "about": "",
+   "about": "Фильм Лэнса Оппенхайма (2026). Жанр: биографический фильм, психологический триллер, криминальный триллер. Режиссёр: Ланс Оппенгейм. В ролях: Анна Фэрис, Роберт Паттинсон, Джессика Хект, Букем Вудбайн.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D0%BC-%D1%82%D0%B0%D0%B9%D0%BC_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4708,7 +4757,8 @@
      "at": "2026-12-03T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q133273688"
   },
   {
    "id": "film-q133885802",
@@ -4718,7 +4768,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/The_Debut_poster.jpeg",
-   "about": "",
+   "about": "Фильм Джесси Айзенберга (2026). Жанр: музыкальный фильм. Режиссёр: Джесси Айзенберг. В ролях: Джулианна Мур, Пол Джаматти, Кара Буоно, Бернадетт Питерс.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B1%D1%8E%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4727,7 +4777,8 @@
      "at": "2026-12-11T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q133885802"
   },
   {
    "id": "film-q134184074",
@@ -4737,7 +4788,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Parallel-tales-2026.jpg",
-   "about": "",
+   "about": "«Параллельные истории» — французская драма 2026 года режиссёра Асгара Фархади по его же сценарию, частично основанному на «Декалог 6». Главные роли в фильме исполнили Изабель Юппер, Виржини Эфира и Венсан Кассель.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8",
    "eps": [
@@ -4746,7 +4797,8 @@
      "at": "2026-12-03T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8"
   },
   {
    "id": "film-q140197585",
@@ -4756,7 +4808,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/ru/f/fa/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%C2%AB%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3%C2%BB.jpg",
-   "about": "",
+   "about": "«Чебура́шка 3» — предстоящий российский семейный комедийный фильм режиссёра Дмитрия Дьяченко. Третий фильм во франшизе «Чебурашка» и прямое продолжение фильмов «Чебурашка» и «Чебурашка 2». Производством картины занимаются студия Yellow, Black and White, онлайн-кинотеатр START, телеканал Россия-1 и Союзмультфильм при поддержке Фонда кино.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3",
    "eps": [
@@ -4765,7 +4817,8 @@
      "at": "2027-01-01T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3"
   },
   {
    "id": "film-q137722359",
@@ -4775,7 +4828,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Elsinore_Theatrical_Poster.jpg",
-   "about": "",
+   "about": "«Эльсинор» — биографическая драма режиссёра Саймона Стоуна и сценариста Стивена Бересфорда. Сценарий основан на реальных событиях и жизни Иэна Чарлсона.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BE%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4784,7 +4837,8 @@
      "at": "2027-01-14T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BE%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
   },
   {
    "id": "film-q139042812",
@@ -4794,7 +4848,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
-   "about": "",
+   "about": "«Тусовщик» — американский комедийно-драматический фильм 2026 года, сценаристом, режиссёром и исполнителем главной роли которого выступил Джордан Фёрстман; это его режиссёрский дебют в полнометражном кино. В фильме также снимались Кара Делевинь, Кирби Хауэлл-Баптист, Коллин Кэмп, Вики Пеппердин, Найджил Уайт, Эльдар Искендеров, Saturn Risin9, Мисс Бенни, Аляска Райли, Диего Кальва и Реджи Абсолом.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA",
    "eps": [
@@ -4803,7 +4857,8 @@
      "at": "2026-12-03T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA"
   },
   {
    "id": "film-q140743054",
@@ -4813,7 +4868,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/0/07/Woman_Unknown_film_poster.jpg",
-   "about": "",
+   "about": "Фильм Май эль-Туки 2026 года. Режиссёр: Май эль-Туки.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D0%B0",
    "eps": [
@@ -4822,7 +4877,8 @@
      "at": "2027-02-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q140743054"
   },
   {
    "id": "film-q136428321",
@@ -4832,7 +4888,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Wicker_poster.jpeg",
-   "about": "",
+   "about": "Фильм Алекс Хастон Фишер и Элеоноры Уилсон (2026). Жанр: комедийный фильм, романтический фильм. В ролях: Ричард Э. Грант, Фил Дэниелс, Александр Скарсгард, Питер Динклэйдж.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B5%D1%82%D1%91%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B6",
    "eps": [
@@ -4841,7 +4897,8 @@
      "at": "2027-01-28T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136428321"
   },
   {
    "id": "film-q136458718",
@@ -4851,7 +4908,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/Rose_2026_film_poster.jpg",
-   "about": "",
+   "about": "Исторический фильм 2026 года. Жанр: драматический фильм, исторический фильм. Режиссёр: Маркус Шляйнцер. В ролях: Сандра Хюллер, Роберт Гвиздек, Мария-Виктория Драгус, Годехард Гиз.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4860,7 +4917,8 @@
      "at": "2026-12-11T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136458718"
   },
   {
    "id": "film-q136706560",
@@ -4870,7 +4928,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/9/95/Behemoth%21_poster.jpg",
-   "about": "",
+   "about": "«Бегемот!» — американский комедийно-драматический фильм 2026 года, снятый режиссёром Тони Гилроем по собственному сценарию. Главные роли исполнили: Педро Паскаль, Оливия Уайлд, Ева Виктор и Уилл Арнетт.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82!",
    "eps": [
@@ -4879,7 +4937,8 @@
      "at": "2026-12-04T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82%21"
   },
   {
    "id": "film-q137356269",
@@ -4889,7 +4948,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4d/Buddy_%282026_film%29_poster.jpg",
-   "about": "",
+   "about": "Фильм Каспера Келли (2026). Жанр: чёрный юмор, фильм ужасов, слэшер. Режиссёр: Каспер Келли. В ролях: Майкл Шеннон, Тофер Грейс, Паттон Освальт, Кристин Милиоти.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%B4%D0%B8_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4898,7 +4957,8 @@
      "at": "2026-12-02T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q137356269"
   },
   {
    "id": "film-q137612975",
@@ -4908,7 +4968,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Minotaur_%282026_film%29_Promotional_Poster.jpg",
-   "about": "",
+   "about": "Фильм Андрея Звягинцева. Жанр: драматический фильм, политический триллер. Режиссёр: Андрей Звягинцев.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%BE%D1%82%D0%B0%D0%B2%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
    "eps": [
@@ -4917,7 +4977,8 @@
      "at": "2027-01-21T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q137612975"
   },
   {
    "id": "film-q137652478",
@@ -4927,7 +4988,7 @@
    "platform": "мировая премьера",
    "season": 0,
    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Fjord_%282026%29_Theatrical_Release_Poster.jpg",
-   "about": "",
+   "about": "«Фьорд» — драматический фильм режиссёра Кристиана Мунджиу по его же сценарию. Главные роли исполнили Себастиан Стэн и Ренате Реинсве в образе румынско-норвежской пары, столкнувшейся с пристальным вниманием после переезда жены в её удалённый норвежский родной город.",
    "ru": false,
    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%8C%D0%BE%D1%80%D0%B4_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
    "eps": [
@@ -4936,7 +4997,8 @@
      "at": "2027-01-07T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A4%D1%8C%D0%BE%D1%80%D0%B4_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
   }
  ]
 }
