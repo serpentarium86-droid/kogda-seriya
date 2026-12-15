@@ -148,7 +148,7 @@ const V={
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
 <div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)}${e.nt?'':' в '+hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
 <button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button></div>
-<p class="desc">${esc(s.about)}</p>
+${s.about?`<p class="desc">${esc(s.about)}</p>`:''}${s.url?`<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Сериал на TVmaze</a></p>`:''}
 <h2>Все серии · вышло ${a} из ${s.count}</h2>
 <div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+(x.nt?'':', '+hm(x.d))}</small></span></div>`}).join('')}</div>
 ${AD}`;

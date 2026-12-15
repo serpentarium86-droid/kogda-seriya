@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-15T08:48:47Z",
+ "updated": "2026-12-15T08:58:02Z",
  "series": [
   {
    "id": "harry-potter",
    "tvmaze": 68803,
+   "url": "https://www.tvmaze.com/shows/68803/harry-potter",
    "title": "Гарри Поттер",
    "orig": "Harry Potter",
    "type": "Сериал",
@@ -11,7 +12,6 @@
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621498.jpg",
    "about": "Новая экранизация книг Джоан Роулинг от HBO: один сезон на каждую книгу. Первый сезон снят по «Философскому камню».",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -58,6 +58,7 @@
   {
    "id": "3-body-problem",
    "tvmaze": 53277,
+   "url": "https://www.tvmaze.com/shows/53277/3-body-problem",
    "title": "Задача трёх тел",
    "orig": "3 Body Problem",
    "type": "Сериал",
@@ -65,7 +66,6 @@
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631884.jpg",
    "about": "Экранизация романов Лю Цысиня от создателей «Игры престолов». Пятеро друзей-учёных сталкиваются с угрозой, которая изменит будущее человечества.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -77,6 +77,7 @@
   {
    "id": "ahsoka",
    "tvmaze": 52343,
+   "url": "https://www.tvmaze.com/shows/52343/ahsoka",
    "title": "Асока",
    "orig": "Ahsoka",
    "type": "Сериал",
@@ -84,7 +85,6 @@
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/636/1592346.jpg",
    "about": "Сериал по «Звёздным войнам». После падения Империи бывшая джедай Асока Тано расследует новую угрозу для галактики.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -96,6 +96,7 @@
   {
    "id": "only-murders-in-the-building",
    "tvmaze": 48830,
+   "url": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
    "title": "Убийства в одном здании",
    "orig": "Only Murders in the Building",
    "type": "Сериал",
@@ -103,7 +104,6 @@
    "season": 6,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630933.jpg",
    "about": "Трое соседей по нью-йоркскому дому, помешанные на тру-крайм подкастах, сами берутся расследовать убийства. В главных ролях Стив Мартин, Мартин Шорт и Селена Гомес.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -160,6 +160,7 @@
   {
    "id": "yellowjackets",
    "tvmaze": 36672,
+   "url": "https://www.tvmaze.com/shows/36672/yellowjackets",
    "title": "Шершни",
    "orig": "Yellowjackets",
    "type": "Сериал",
@@ -167,7 +168,6 @@
    "season": 4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/647/1619412.jpg",
    "about": "Школьная футбольная команда девушек выживает в глуши после авиакатастрофы. Спустя 25 лет выжившие пытаются скрыть, что там произошло на самом деле.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -224,6 +224,7 @@
   {
    "id": "tulsa-king",
    "tvmaze": 59344,
+   "url": "https://www.tvmaze.com/shows/59344/tulsa-king",
    "title": "Король Талсы",
    "orig": "Tulsa King",
    "type": "Сериал",
@@ -231,7 +232,6 @@
    "season": 4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg",
    "about": "Мафиози Дуайт Манфреди (Сильвестр Сталлоне) выходит из тюрьмы после 25 лет и строит новую преступную империю в Оклахоме.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -288,6 +288,7 @@
   {
    "id": "dexter-resurrection",
    "tvmaze": 78665,
+   "url": "https://www.tvmaze.com/shows/78665/dexter-resurrection",
    "title": "Декстер: Воскрешение",
    "orig": "Dexter: Resurrection",
    "type": "Сериал",
@@ -295,7 +296,6 @@
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1623432.jpg",
    "about": "Декстер Морган приходит в себя после комы и отправляется в Нью-Йорк, чтобы всё исправить.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -352,6 +352,7 @@
   {
    "id": "bloodaxe",
    "tvmaze": 83084,
+   "url": "https://www.tvmaze.com/shows/83084/bloodaxe",
    "title": "Кровавый топор",
    "orig": "Bloodaxe",
    "type": "Сериал",
@@ -359,7 +360,6 @@
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613282.jpg",
    "about": "Историческая сага о викинге Эрике Кровавая Секира и его жене Гуннхильд, которые борются за трон Норвегии.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -406,6 +406,7 @@
   {
    "id": "anne-rice-s-mayfair-witches",
    "tvmaze": 59249,
+   "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
    "title": "Мэйфейрские ведьмы",
    "orig": "Anne Rice's Mayfair Witches",
    "type": "Сериал",
@@ -413,7 +414,6 @@
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/548/1371382.jpg",
    "about": "По романам Энн Райс. Молодой нейрохирург узнаёт, что она наследница семьи ведьм, за которой много поколений следит тёмная сила.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -425,6 +425,7 @@
   {
    "id": "the-simpsons",
    "tvmaze": 83,
+   "url": "https://www.tvmaze.com/shows/83/the-simpsons",
    "title": "Симпсоны",
    "orig": "The Simpsons",
    "type": "Мультсериал",
@@ -432,7 +433,6 @@
    "season": 38,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594614.jpg",
    "about": "Самый долгий мультсериал в истории американского телевидения о жизни семьи Симпсонов из Спрингфилда.",
-   "lang": "English",
    "eps": [
     {
      "n": 1,
@@ -491,6 +491,7 @@
   {
    "id": "46183",
    "tvmaze": 46183,
+   "url": "https://www.tvmaze.com/shows/46183/trigger",
    "title": "Триггер",
    "orig": "Триггер",
    "type": "Сериал",
@@ -498,7 +499,6 @@
    "season": 4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/240/600580.jpg",
    "about": "Психолог Артём Стрелецкий практикует провокативную терапию: он намеренно выводит клиентов из себя, чтобы помочь им.",
-   "lang": "Russian",
    "eps": [
     {
      "n": 1,
@@ -509,6 +509,7 @@
   {
    "id": "78978",
    "tvmaze": 78978,
+   "url": "https://www.tvmaze.com/shows/78978/krasnaa-polana",
    "title": "Красная Поляна",
    "orig": "Красная Поляна",
    "type": "Сериал",
@@ -516,7 +517,6 @@
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/539/1348041.jpg",
    "about": "Обаятельная авантюристка Саша сбегает из Москвы на курорт Красная Поляна и сразу попадает в неприятности, из которых придётся выпутываться вместе с сотрудниками отеля и казино.",
-   "lang": "Russian",
    "eps": [
     {
      "n": 1,
@@ -573,6 +573,7 @@
   {
    "id": "71800",
    "tvmaze": 71800,
+   "url": "https://www.tvmaze.com/shows/71800/fgup-luc",
    "title": "ФГУП «Луч»",
    "orig": "ФГУП «Луч»",
    "type": "Сериал",
@@ -580,7 +581,6 @@
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635473.jpg",
    "about": "Сорокалетний Коля узнаёт, что он избранный, и попадает в московское госпредприятие, которое охотится на оборотней, призраков и одержимых. Проблема в том, что Коля боится всего сверхъестественного.",
-   "lang": "Russian",
    "eps": [
     {
      "n": 1,
@@ -627,6 +627,7 @@
   {
    "id": "90376",
    "tvmaze": 90376,
+   "url": "https://www.tvmaze.com/shows/90376/kamenskaa-perezagruzka",
    "title": "Каменская. Перезагрузка",
    "orig": "Каменская. Перезагрузка",
    "type": "Сериал",
@@ -634,7 +635,6 @@
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635706.jpg",
    "about": "Майор Анастасия Каменская, аналитик МУРа с Петровки, 38, берётся за дела, которые на первый взгляд невозможно раскрыть.",
-   "lang": "Russian",
    "eps": [
     {
      "n": 1,
@@ -701,6 +701,7 @@
   {
    "id": "80844",
    "tvmaze": 80844,
+   "url": "https://www.tvmaze.com/shows/80844/rajskij",
    "title": "Райский",
    "orig": "Райский",
    "type": "Сериал",
@@ -708,7 +709,6 @@
    "season": 3,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/543/1359738.jpg",
    "about": "Талантливый следователь Максим Райский по мелочам восстанавливает картину преступления, но его характер и методы сводят коллег с ума.",
-   "lang": "Russian",
    "eps": [
     {
      "n": 1,
@@ -795,6 +795,7 @@
   {
    "id": "mission-yozakura-family",
    "tvmaze": 74619,
+   "url": "https://www.tvmaze.com/shows/74619/mission-yozakura-family",
    "title": "Миссия: семья Ёдзакура",
    "orig": "Mission: Yozakura Family",
    "type": "Аниме",
@@ -802,7 +803,6 @@
    "season": 2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/503/1259341.jpg",
    "about": "Застенчивый старшеклассник Таиё Асано становится частью семьи Ёдзакура, где все до одного шпионы.",
-   "lang": "Japanese",
    "eps": [
     {
      "n": 1,
@@ -905,6 +905,7 @@
   {
    "id": "sekiro-no-defeat",
    "tvmaze": 86669,
+   "url": "https://www.tvmaze.com/shows/86669/sekiro-no-defeat",
    "title": "Sekiro: Непобеждённый",
    "orig": "Sekiro: No Defeat",
    "type": "Аниме",
@@ -912,12 +913,1519 @@
    "season": 1,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/583/1459480.jpg",
    "about": "Аниме по мотивам игры Sekiro: Shadows Die Twice.",
-   "lang": "Japanese",
    "eps": [
     {
      "n": 1,
      "at": "2027-01-08T12:00:00+00:00",
      "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "bad-monkey",
+   "tvmaze": 56778,
+   "url": "https://www.tvmaze.com/shows/56778/bad-monkey",
+   "title": "Непослушная мартышка",
+   "orig": "Bad Monkey",
+   "type": "Сериал",
+   "platform": "Apple TV",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1623869.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-02T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-12-09T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-12-16T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-12-23T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-12-30T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2027-01-06T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2027-01-13T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2027-01-20T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 9,
+     "at": "2027-01-27T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 10,
+     "at": "2027-02-03T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "shetland",
+   "tvmaze": 1852,
+   "url": "https://www.tvmaze.com/shows/1852/shetland",
+   "title": "Shetland",
+   "orig": "Shetland",
+   "type": "Сериал",
+   "platform": "BBC One",
+   "season": 11,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627908.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-12T21:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-11-19T21:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-11-26T21:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-12-03T21:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-12-10T21:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-12-17T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nocturne",
+   "tvmaze": 66811,
+   "url": "https://www.tvmaze.com/shows/66811/nocturne",
+   "title": "Nocturne",
+   "orig": "Nocturne",
+   "type": "Сериал",
+   "platform": "Apple TV",
+   "season": 1,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-30T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-10-30T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-11-06T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-11-13T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-11-20T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2026-11-25T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2026-12-04T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2026-12-11T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 9,
+     "at": "2026-12-18T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 10,
+     "at": "2026-12-25T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "sheriff-country",
+   "tvmaze": 76568,
+   "url": "https://www.tvmaze.com/shows/76568/sheriff-country",
+   "title": "Sheriff Country",
+   "orig": "Sheriff Country",
+   "type": "Сериал",
+   "platform": "CBS",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611929.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-10T00:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-17T00:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-24T00:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-31T00:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-07T01:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-14T01:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-12T01:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-19T01:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2027-01-09T01:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2027-01-16T01:00:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2027-01-23T01:00:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2027-02-06T01:00:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2027-02-13T02:00:00+00:00"
+    },
+    {
+     "n": 14,
+     "at": "2027-02-20T02:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fire-country",
+   "tvmaze": 60339,
+   "url": "https://www.tvmaze.com/shows/60339/fire-country",
+   "title": "Страна огня",
+   "orig": "Fire Country",
+   "type": "Сериал",
+   "platform": "CBS",
+   "season": 5,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611928.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-10T01:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-17T01:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-24T01:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-31T01:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-07T02:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-14T02:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-12T02:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-19T02:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2027-01-09T02:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2027-01-16T02:00:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2027-01-23T02:00:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2027-01-30T02:00:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2027-02-06T02:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-rainmaker",
+   "tvmaze": 77768,
+   "url": "https://www.tvmaze.com/shows/77768/the-rainmaker",
+   "title": "Благодетель",
+   "orig": "The Rainmaker",
+   "type": "Сериал",
+   "platform": "USA Network",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615883.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-17T02:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-24T02:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-31T02:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-11-07T03:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-14T03:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-21T03:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-28T03:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-05T03:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-12-12T03:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-19T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "boston-blue",
+   "tvmaze": 82705,
+   "url": "https://www.tvmaze.com/shows/82705/boston-blue",
+   "title": "Boston Blue",
+   "orig": "Boston Blue",
+   "type": "Сериал",
+   "platform": "CBS",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611927.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-10T02:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-17T02:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-24T02:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-31T02:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-07T03:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-14T03:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-12T03:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-19T03:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2027-01-16T03:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2027-01-23T03:00:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2027-01-30T03:00:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2027-02-06T03:00:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2027-02-13T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-institute",
+   "tvmaze": 77778,
+   "url": "https://www.tvmaze.com/shows/77778/the-institute",
+   "title": "The Institute",
+   "orig": "The Institute",
+   "type": "Сериал",
+   "platform": "MGM+",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625831.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-09T02:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-11-16T02:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-11-23T02:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-11-30T02:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-12-07T02:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-12-14T02:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-21T02:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-21T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-gilded-age",
+   "tvmaze": 34685,
+   "url": "https://www.tvmaze.com/shows/34685/the-gilded-age",
+   "title": "Позолоченный век",
+   "orig": "The Gilded Age",
+   "type": "Сериал",
+   "platform": "HBO",
+   "season": 4,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1622443.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-02T02:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-11-09T02:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-11-16T02:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-11-23T02:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-30T02:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-12-07T02:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-14T02:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-12-21T02:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "stick",
+   "tvmaze": 82227,
+   "url": "https://www.tvmaze.com/shows/82227/stick",
+   "title": "Клюшка",
+   "orig": "Stick",
+   "type": "Сериал",
+   "platform": "Apple TV",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615054.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-04T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-11-04T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-11-11T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-11-18T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-11-25T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2026-12-02T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2026-12-09T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2026-12-16T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 9,
+     "at": "2026-12-23T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 10,
+     "at": "2026-12-30T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "mike-judge-s-beavis-and-butt-head",
+   "tvmaze": 49022,
+   "url": "https://www.tvmaze.com/shows/49022/mike-judges-beavis-and-butt-head",
+   "title": "Mike Judge's Beavis and Butt-Head",
+   "orig": "Mike Judge's Beavis and Butt-Head",
+   "type": "Мультсериал",
+   "platform": "Comedy Central",
+   "season": 4,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/458/1145724.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-15T02:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-15T02:45:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-15T03:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-15T03:15:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-10-22T02:30:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-10-22T02:47:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-10-22T02:47:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-10-29T02:30:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-10-29T02:45:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-11-05T03:30:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-11-05T03:42:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-11-05T03:44:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-11-12T03:30:00+00:00"
+    },
+    {
+     "n": 14,
+     "at": "2026-11-12T03:42:00+00:00"
+    },
+    {
+     "n": 15,
+     "at": "2026-11-12T03:43:00+00:00"
+    },
+    {
+     "n": 16,
+     "at": "2026-11-19T03:30:00+00:00"
+    },
+    {
+     "n": 17,
+     "at": "2026-11-19T03:46:00+00:00"
+    },
+    {
+     "n": 18,
+     "at": "2026-11-19T03:55:00+00:00"
+    },
+    {
+     "n": 19,
+     "at": "2026-11-26T03:30:00+00:00"
+    },
+    {
+     "n": 20,
+     "at": "2026-11-26T03:41:00+00:00"
+    },
+    {
+     "n": 21,
+     "at": "2026-11-26T03:43:00+00:00"
+    },
+    {
+     "n": 22,
+     "at": "2026-11-26T04:00:00+00:00"
+    },
+    {
+     "n": 23,
+     "at": "2026-11-26T04:15:00+00:00"
+    },
+    {
+     "n": 24,
+     "at": "2026-12-03T03:30:00+00:00"
+    },
+    {
+     "n": 25,
+     "at": "2026-12-03T03:45:00+00:00"
+    },
+    {
+     "n": 26,
+     "at": "2026-12-10T03:30:00+00:00"
+    },
+    {
+     "n": 27,
+     "at": "2026-12-10T03:45:00+00:00"
+    },
+    {
+     "n": 28,
+     "at": "2026-12-17T03:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-good-ship-murder",
+   "tvmaze": 64815,
+   "url": "https://www.tvmaze.com/shows/64815/the-good-ship-murder",
+   "title": "Убийство на борту",
+   "orig": "The Good Ship Murder",
+   "type": "Сериал",
+   "platform": "5",
+   "season": 4,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/604/1510856.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-17T20:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2027-01-02T21:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12-12-12",
+   "tvmaze": 84261,
+   "url": "https://www.tvmaze.com/shows/84261/12-12-12",
+   "title": "12 12 12",
+   "orig": "12 12 12",
+   "type": "Сериал",
+   "platform": "Apple TV",
+   "season": 1,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-13T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-11-13T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-11-20T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-11-25T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-12-04T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2026-12-11T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2026-12-18T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2026-12-25T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "frisco-king",
+   "tvmaze": 85216,
+   "url": "https://www.tvmaze.com/shows/85216/frisco-king",
+   "title": "Frisco King",
+   "orig": "Frisco King",
+   "type": "Сериал",
+   "platform": "Paramount+",
+   "season": 1,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644215.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-18T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-12-18T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-12-25T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2027-01-01T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2027-01-08T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2027-01-15T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2027-01-22T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2027-01-29T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "p-valley",
+   "tvmaze": 19678,
+   "url": "https://www.tvmaze.com/shows/19678/p-valley",
+   "title": "Долина соблазна",
+   "orig": "P-Valley",
+   "type": "Сериал",
+   "platform": "STARZ",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621545.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-05T01:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-12-05T02:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-12-12T01:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-12-19T01:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-12-26T01:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2027-01-23T01:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2027-01-30T01:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2027-02-06T01:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-apothecary-diaries",
+   "tvmaze": 67017,
+   "url": "https://www.tvmaze.com/shows/67017/the-apothecary-diaries",
+   "title": "Монолог фармацевта",
+   "orig": "The Apothecary Diaries",
+   "type": "Аниме",
+   "platform": "NTV",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/557/1394574.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-02T13:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-09T13:30:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-16T13:30:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-23T13:30:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-10-30T13:30:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-06T13:30:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-13T13:30:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-20T13:30:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-27T13:30:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-04T13:30:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-11T13:30:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-18T13:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "black-clover",
+   "tvmaze": 31396,
+   "url": "https://www.tvmaze.com/shows/31396/black-clover",
+   "title": "Чёрный клевер",
+   "orig": "Black Clover",
+   "type": "Аниме",
+   "platform": "TV Tokyo",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411801.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-03T09:25:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-10T09:25:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-17T09:25:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-24T14:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-10-31T14:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-07T14:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-14T14:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-21T09:25:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-28T09:25:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-05T09:25:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-12T09:25:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-19T09:25:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-12-26T09:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "animal-control",
+   "tvmaze": 63266,
+   "url": "https://www.tvmaze.com/shows/63266/animal-control",
+   "title": "Animal Control",
+   "orig": "Animal Control",
+   "type": "Сериал",
+   "platform": "FOX",
+   "season": 5,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1608230.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-09-28T00:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-05T00:31:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-19T00:31:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-26T00:31:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-02T01:31:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-09T01:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-16T01:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-23T01:31:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-30T01:31:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-14T01:31:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-21T01:30:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-28T01:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "st-denis-medical",
+   "tvmaze": 63498,
+   "url": "https://www.tvmaze.com/shows/63498/st-denis-medical",
+   "title": "St. Denis Medical",
+   "orig": "St. Denis Medical",
+   "type": "Сериал",
+   "platform": "NBC",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617479.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-03T01:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-11-10T01:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-11-17T01:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-11-24T01:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-12-08T01:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-12-15T01:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-22T01:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2027-01-05T01:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "the-fall-and-rise-of-reggie-dinkins",
+   "tvmaze": 84605,
+   "url": "https://www.tvmaze.com/shows/84605/the-fall-and-rise-of-reggie-dinkins",
+   "title": "The Fall and Rise of Reggie Dinkins",
+   "orig": "The Fall and Rise of Reggie Dinkins",
+   "type": "Сериал",
+   "platform": "NBC",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616254.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-03T01:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-11-10T01:30:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-11-17T01:30:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-11-24T01:30:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-12-08T01:30:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-12-15T01:30:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-22T01:30:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2027-01-05T01:30:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2027-01-12T01:30:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2027-01-26T01:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "homestead-the-series",
+   "tvmaze": 81698,
+   "url": "https://www.tvmaze.com/shows/81698/homestead-the-series",
+   "title": "Homestead: The Series",
+   "orig": "Homestead: The Series",
+   "type": "Сериал",
+   "platform": "Angel Studios",
+   "season": 2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1372806.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-11-03T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-11-10T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-11-17T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-11-24T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-11-27T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2026-12-01T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 7,
+     "at": "2026-12-08T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 8,
+     "at": "2026-12-15T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "maxton-hall",
+   "tvmaze": 63973,
+   "url": "https://www.tvmaze.com/shows/63973/maxton-hall",
+   "title": "Maxton Hall",
+   "orig": "Maxton Hall",
+   "type": "Сериал",
+   "platform": "Prime Video",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-09T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 2,
+     "at": "2026-12-09T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 3,
+     "at": "2026-12-16T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 4,
+     "at": "2026-12-16T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 5,
+     "at": "2026-12-23T12:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 6,
+     "at": "2026-12-23T12:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "it-s-florida-man",
+   "tvmaze": 80035,
+   "url": "https://www.tvmaze.com/shows/80035/its-florida-man",
+   "title": "It's Florida, Man",
+   "orig": "It's Florida, Man",
+   "type": "Сериал",
+   "platform": "HBO",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/600/1501487.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-12-05T03:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-12-12T03:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-12-19T03:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-12-26T03:15:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2027-01-09T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tokyo-revengers",
+   "tvmaze": 53689,
+   "url": "https://www.tvmaze.com/shows/53689/tokyo-revengers",
+   "title": "Tokyo Revengers",
+   "orig": "Tokyo Revengers",
+   "type": "Аниме",
+   "platform": "MBS",
+   "season": 4,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610051.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-10-02T15:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-09T15:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-16T15:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-23T15:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-10-30T15:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-06T15:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-13T15:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-20T15:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-27T15:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-04T15:00:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-11T15:00:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-18T15:00:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-12-25T15:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "universal-basic-guys",
+   "tvmaze": 65072,
+   "url": "https://www.tvmaze.com/shows/65072/universal-basic-guys",
+   "title": "Universal Basic Guys",
+   "orig": "Universal Basic Guys",
+   "type": "Мультсериал",
+   "platform": "FOX",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594616.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-09-28T01:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-05T01:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-19T01:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-26T01:02:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-02T02:02:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-09T02:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-16T02:00:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-23T02:00:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-30T02:00:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-07T02:00:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-14T02:00:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-21T02:00:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-12-28T02:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "grimsburg",
+   "tvmaze": 58638,
+   "url": "https://www.tvmaze.com/shows/58638/grimsburg",
+   "title": "Grimsburg",
+   "orig": "Grimsburg",
+   "type": "Мультсериал",
+   "platform": "FOX",
+   "season": 3,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594615.jpg",
+   "about": "",
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-09-28T01:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-10-05T01:31:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-19T01:31:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-26T01:31:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-11-02T02:31:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-11-09T02:30:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-11-16T02:30:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2026-11-23T02:31:00+00:00"
+    },
+    {
+     "n": 9,
+     "at": "2026-11-30T02:31:00+00:00"
+    },
+    {
+     "n": 10,
+     "at": "2026-12-07T02:30:00+00:00"
+    },
+    {
+     "n": 11,
+     "at": "2026-12-14T02:30:00+00:00"
+    },
+    {
+     "n": 12,
+     "at": "2026-12-21T02:30:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-12-28T02:30:00+00:00"
     }
    ]
   }
