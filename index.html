@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Древнетюркский язык</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, Roboto, sans-serif; background: #1a1a2e; color: #eee; padding: 16px; min-height: 100vh; }
+  h1 { font-size: 20px; text-align: center; margin-bottom: 16px; color: #e0c070; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tabs button { flex: 1; padding: 10px 4px; border: none; border-radius: 8px; background: #2a2a4a; color: #aaa; font-size: 13px; cursor: pointer; }
+  .tabs button.active { background: #e0c070; color: #1a1a2e; font-weight: bold; }
+  textarea, input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #3a3a5a; background: #0f0f1e; color: #eee; font-size: 16px; margin-bottom: 12px; }
+  textarea { min-height: 80px; resize: vertical; }
+  .btn { width: 100%; padding: 14px; border: none; border-radius: 8px; background: #e0c070; color: #1a1a2e; font-size: 16px; font-weight: bold; cursor: pointer; margin-bottom: 12px; }
+  .btn:active { background: #c0a050; }
+  .btn-speak { background: #4a7a9a; color: #fff; margin-top: -4px; }
+  .result-box { background: #0f0f1e; border: 1px solid #3a3a5a; border-radius: 8px; padding: 12px; min-height: 60px; margin-bottom: 12px; }
+  .result { font-size: 18px; word-wrap: break-word; line-height: 1.6; }
+  .rune { font-size: 24px; display: block; margin-bottom: 8px; color: #e0c070; }
+  .translit { font-size: 14px; color: #aaa; font-style: italic; }
+  .hint { font-size: 12px; color: #666; margin-top: 8px; text-align: center; }
+  .hidden { display: none; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(65px, 1fr)); gap: 8px; margin-bottom: 16px; }
+  .key { background: #2a2a4a; border: 1px solid #3a3a5a; border-radius: 8px; padding: 10px; text-align: center; cursor: pointer; transition: 0.1s; }
+  .key:active { background: #e0c070; }
+  .key .sym { font-size: 24px; display: block; color: #e0c070; margin-bottom: 4px; }
+  .key:active .sym { color: #1a1a2e; }
+  .key .snd { font-size: 11px; color: #aaa; }
+  .key:active .snd { color: #1a1a2e; }
+  .keyboard { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #3a3a5a; }
+  .keyboard .grid { grid-template-columns: repeat(auto-fill, minmax(45px, 1fr)); gap: 4px; }
+  .keyboard .key { padding: 6px; }
+  .keyboard .key .sym { font-size: 20px; }
+</style>
+</head>
+<body>
+
+<h1>🗣️ Древнетюркский язык</h1>
+
+<div class="tabs">
+  <button id="tab-r2t" class="active" onclick="switchTab('r2t')">Рус → Тюрк</button>
+  <button id="tab-t2r" onclick="switchTab('t2r')">Тюрк → Рус</button>
+  <button id="tab-num" onclick="switchTab('num')">Числа</button>
+  <button id="tab-alpha" onclick="switchTab('alpha')">Алфавит</button>
+</div>
+
+<div id="panel-r2t">
+  <textarea id="input-r2t" placeholder="Введите предложение..." onclick="this.focus()"></textarea>
+  <button class="btn" onclick="перевестиР2Т()">Перевести</button>
+  <div class="result-box">
+    <div class="result" id="res-text-r2t"></div>
+    <div class="rune" id="res-rune-r2t"></div>
+    <div class="translit" id="res-translit-r2t"></div>
+  </div>
+  <button class="btn btn-speak" onclick="озвучить('res-r2t')">🔊 Слушать звучание</button>
+</div>
+
+<div id="panel-t2r" class="hidden">
+  <textarea id="input-t2r" placeholder="Наберите руны..." onclick="this.focus()"></textarea>
+  <div class="keyboard"><div class="grid" id="kb-t2r"></div></div>
+  <button class="btn" onclick="перевестиТ2Р()">Перевести</button>
+  <div class="result-box"><div class="result" id="res-text-t2r"></div></div>
+  <button class="btn btn-speak" onclick="озвучить('res-t2r')">🔊 Слушать звучание</button>
+</div>
+
+<div id="panel-num" class="hidden">
+  <input id="input-num" type="number" placeholder="Введите число..." onclick="this.focus()" />
+  <button class="btn" onclick="перевестиЧисло()">Перевести</button>
+  <div class="result-box"><div class="rune" id="res-rune-num"></div><div class="translit" id="res-translit-num"></div></div>
+  <button class="btn btn-speak" onclick="озвучить('res-num')">🔊 Слушать звучание</button>
+</div>
+
+<div id="panel-alpha" class="hidden">
+  <p class="hint" style="text-align:left; margin-bottom:10px;">Нажмите на букву, чтобы услышать звук:</p>
+  <div class="grid" id="alphabet-grid"></div>
+</div>
+
+<script>
+const СЛОВАРЬ = {
+  "небо":"𐱃𐰀𐰨𐰏𐰼𐰃", "тенгри":"𐱃𐰀𐰨𐰏𐰼𐰃", "земля":"𐰘𐰀𐰼", "вода":"𐰽𐰆𐰉", 
+  "огонь":"𐰆𐰆𐰆𐱅", "солнце":"𐰚𐰇𐰤", "луна":"𐰀𐰖", "звезда":"𐰖𐰃𐰞𐰑𐰃𐰔",
+  "гора":"𐱃𐰀𐰍", "степь":"𐰴𐰃𐰺", "лес":"𐰆𐰺𐰢𐰀𐰤", "ветер":"𐰘𐰀𐰞",
+  "река":"𐰇𐰏𐰇𐰔", "дорога":"𐰖𐰆𐰞", "человек":"𐰚𐰃𐰾𐰃", "люди":"𐰉𐰆𐰑𐰆𐰤",
+  "каган":"𐰴𐰀𐰍𐰀𐰤", "хан":"𐰴𐰀𐰤", "бек":"𐰋𐰀𐰚", "воин":"𐰀𐰞𐰯",
+  "богатырь":"𐰉𐰀𐰍𐰀𐱃𐰆𐰺", "муж":"𐰀𐰼", "мать":"𐰀𐰤𐰀", "отец":"𐰀𐱃𐰀",
+  "сын":"𐰆𐰍𐰆𐰞", "дочь":"𐰴𐰃𐰔", "брат":"𐰴𐰀𐰺𐰃𐰤𐰑𐰀𐰾", "сестра":"𐰾𐰃𐰨𐰃𐰞",
+  "друг":"𐰀𐰑𐰀𐰾", "враг":"𐰖𐰀𐰍𐰃", "семья":"𐰆𐰺𐰆𐰍", "ребёнок":"𐰉𐰀𐰞𐰀",
+  "дом":"𐰘𐰆𐰺𐱃", "юрта":"𐰘𐰆𐰺𐱃", "конь":"𐰀𐱃", "лошадь":"𐰀𐱃", "овца":"𐰴𐰆𐰖",
+  "еда":"𐰀𐰽", "молоко":"𐰽𐰇𐱅", "кумыс":"𐰴𐰃𐰢𐰃𐰔", "стрела":"𐰆𐰴",
+  "меч":"𐰴𐰃𐰞𐰃𐰲", "щит":"𐰴𐰀𐰞𐰴𐰀𐰤", "орда":"𐰆𐰺𐰑𐰆",
+  "сидеть":"𐰆𐰞𐰆𐰺", "стоять":"𐱃𐰆𐰺", "идти":"𐰉𐰀𐰺", "приходить":"𐰚𐰀𐰞",
+  "дать":"𐰉𐰃𐰼", "видеть":"𐰚𐰇𐰼", "знать":"𐰋𐰃𐰞", "говорить":"𐰀𐰖𐱃",
+  "любить":"𐰾𐰋", "побеждать":"𐰖𐰀𐰨", "быть":"𐰉𐰆𐰞",
+  "я":"𐰢𐰀𐰤", "ты":"𐰾𐰀𐰤", "он":"𐰆𐰞", "мы":"𐰉𐰃𐰔", "вы":"𐰾𐰃𐰔", "они":"𐰆𐰞𐰀𐰺"
+};
+
+const ТРАНСЛИТ = {
+  "небо":"Tengri","тенгри":"Tengri","земля":"Yer","вода":"Sub","огонь":"Ot","солнце":"Kün",
+  "луна":"Ay","звезда":"Yyldyz","гора":"Tag","степь":"Qyr","лес":"Urmen","ветер":"Yel",
+  "река":"Ögüz","дорога":"Yol","человек":"Kişi","люди":"Bodun","каган":"Qagan","хан":"Qan",
+  "бек":"Bek","воин":"Alp","богатырь":"Bagatur","муж":"Er","мать":"Ana","отец":"Ata",
+  "сын":"Oğul","дочь":"Qyz","брат":"Qarındaş","сестра":"Siñil","друг":"Adaş","враг":"Yagı",
+  "семья":"Uruğ","ребёнок":"Bala","дом":"Yurt","юрта":"Yurt","конь":"At","лошадь":"At",
+  "овца":"Qoy","еда":"Aş","молоко":"Süt","кумыс":"Qymyz","стрела":"Oq","меч":"Qylyç",
+  "щит":"Qalqan","орда":"Ordu","сидеть":"Olur","стоять":"Tur","идти":"Bar","приходить":"Kel",
+  "дать":"Bir","видеть":"Kör","знать":"Bil","говорить":"Ayt","любить":"Seb","побеждать":"Yañ",
+  "быть":"Bol","я":"Men","ты":"Sen","он":"Ol","мы":"Biz","вы":"Siz","они":"Olar"
+};
+
+const ФОРМЫ = {
+  "сидел": "сидеть", "сидит": "сидеть", "сидят": "сидеть",
+  "шел": "идти", "идет": "идти", "идут": "идти", "иду": "идти",
+  "пришел": "приходить", "придет": "приходить", "приду": "приходить", "приходят": "приходить",
+  "стоял": "стоять", "стоит": "стоять", "стоят": "стоять",
+  "лошади": "лошадь", "лошадях": "лошадь", "лошадей": "лошадь", "лошадью": "лошадь",
+  "воины": "воин", "воинов": "воин", "воинами": "воин"
+};
+
+const ОБРАТНО = {}; for (const [k, v] of Object.entries(СЛОВАРЬ)) ОБРАТНО[v] = k;
+const ЦИФРЫ = {"0":"𐰶","1":"𐰃","2":"𐰅","3":"𐰇","4":"𐰉","5":"𐰍","6":"𐰏","7":"𐰑","8":"𐰕","9":"𐰗"};
+const ОБР_ЦИФР = {}; for (const [k, v] of Object.entries(ЦИФРЫ)) ОБР_ЦИФР[v] = k;
+
+let последнийТекст = {};
+
+function мягкоеЛи(word) {
+  const мягкие = "еиөү";
+  for (let char of word.toLowerCase()) { if (мягкие.includes(char)) return true; }
+  return false;
+}
+
+function падежОкончание(слово, падеж) {
+  const мягкое = мягкоеЛи(слово);
+  if (падеж === "местный") return мягкое ? "-te" : "-ta";
+  if (падеж === "исходный") return мягкое ? "-ten" : "-tan";
+  if (падеж === "дательный") return мягкое ? "-ke" : "-qa";
+  if (падеж === "множественное") return мягкое ? "-ler" : "-lar";
+  return "";
+}
+
+function найтиКорень(слово) {
+  if (СЛОВАРЬ[слово]) return слово;
+  if (ФОРМЫ[слово]) return ФОРМЫ[слово];
+  let w = слово.endsWith("ь") ? слово.slice(0, -1) : слово;
+  if (СЛОВАРЬ[w]) return w;
+  for (let len = 1; len <= 3; len++) {
+    if (w.length <= len) break;
+    let корень = w.slice(0, -len);
+    if (СЛОВАРЬ[корень]) return корень;
+  }
+  return null;
+}
+
+const АЛФАВИТ = [
+  { р: "𐰀", з: "А" }, { р: "𐰃", з: "И" }, { р: "𐰆", з: "О" }, { р: "𐰇", з: "У" },
+  { р: "𐰉", з: "Б" }, { р: "𐰋", з: "Бь" }, { р: "𐰑", з: "Д" }, { р: "𐰓", з: "Дь" },
+  { р: "𐰍", з: "Г" }, { р: "𐰏", з: "Гь" }, { р: "𐰴", з: "К" }, { р: "𐰜", з: "Кь" },
+  { р: "𐰞", з: "Л" }, { р: "𐰠", з: "Ль" }, { р: "𐰤", з: "Н" }, { р: "𐰨", з: "Нь" },
+  { р: "𐰺", з: "Р" }, { р: "𐰼", з: "Рь" }, { р: "𐰽", з: "С" }, { р: "𐰾", з: "Сь" },
+  { р: "𐱅", з: "Т" }, { р: "𐱃", з: "Ть" }, { р: "𐰖", з: "Й" }, { р: "𐰘", з: "Йь" },
+  { р: "𐰲", з: "Ч" }, { р: "𐰢", з: "М" }, { р: "𐰯", з: "П" }, { р: "𐱁", з: "Ш" },
+  { р: "𐰔", з: "З" }, { р: "𐰭", з: "Нг" }
+];
+
+function init() {
+  const grid = document.getElementById("alphabet-grid");
+  АЛФАВИТ.forEach(b => {
+    const div = document.createElement("div"); div.className = "key";
+    div.innerHTML = `<span class="sym">${b.р}</span><span class="snd">${b.з}</span>`;
+    div.onclick = () => speakText(b.з); grid.appendChild(div);
+  });
+  const kb = document.getElementById("kb-t2r");
+  АЛФАВИТ.forEach(b => {
+    const div = document.createElement("div"); div.className = "key";
+    div.innerHTML = `<span class="sym">${b.р}</span>`;
+    div.onclick = () => { const inp = document.getElementById("input-t2r"); inp.value += b.р; speakText(b.з); };
+    kb.appendChild(div);
+  });
+}
+init();
+
+function switchTab(имя) {
+  for (const t of ["r2t", "t2r", "num", "alpha"]) {
+    document.getElementById("panel-" + t).classList.add("hidden");
+    document.getElementById("tab-" + t).classList.remove("active");
+  }
+  document.getElementById("panel-" + имя).classList.remove("hidden");
+  document.getElementById("tab-" + имя).classList.add("active");
+}
+
+function перевестиР2Т() {
+  const текст = document.getElementById("input-r2t").value.toLowerCase().trim();
+  if (!текст) return;
+  
+  let words = текст.replace(/[.,!?;:()"'«»]/g, "").split(/\s+/).filter(s => s);
+  
+  let глагол = null;
+  let время = "настоящее";
+  let подлежащее = null;
+  let объект = null;
+  let обстоятельство = null;
+  let pendingПадеж = null; 
+  
+  for (let i = 0; i < words.length; i++) {
+    let w = words[i];
+    
+    if (w.endsWith("л") && ФОРМЫ[w]) время = "прошедшее";
+    if (w === "будет" || w.endsWith("ет") || w.endsWith("ит") || w === "приду") время = "будущее";
+    
+    if (w === "на" || w === "в") { pendingПадеж = "местный"; continue; }
+    if (w === "из" || w === "с") { pendingПадеж = "исходный"; continue; }
+    if (w === "к" || w === "ко") { pendingПадеж = "дательный"; continue; }
+    
+    let isPlural = false;
+    if (w.endsWith("ы") || w.endsWith("и") || w.endsWith("лар") || w.endsWith("лер")) {
+      let testW = w.replace(/ы$|и$|лар$|лер$/, "");
+      if (СЛОВАРЬ[testW] || ФОРМЫ[testW]) { w = testW; isPlural = true; }
+    }
+    if (w === "воины") { w = "воин"; isPlural = true; }
+    
+    let корень = найтиКорень(w);
+    if (!корень) {
+       if (["я", "ты", "он", "мы", "вы", "они"].includes(w)) корень = w;
+       else { continue; }
+    }
+    
+    if (["сидеть", "стоять", "идти", "приходить", "дать", "видеть", "знать", "говорить", "любить", "побеждать", "быть"].includes(корень)) {
+      глагол = корень;
+    } else if (["я", "ты", "он", "мы", "вы", "они"].includes(корень)) {
+      подлежащее = корень;
+    } else if (pendingПадеж) {
+      обстоятельство = { слово: корень, падеж: pendingПадеж, множ: isPlural };
+      pendingПадеж = null;
+    } else if (!объект) {
+      объект = { слово: корень, падеж: "", множ: isPlural };
+    } else {
+      обстоятельство = { слово: корень, падеж: "", множ: isPlural };
+    }
+  }
+  
+  let руны = [], транслит = [];
+  
+  // 1. Подлежащее
+  if (подлежащее) { руны.push(СЛОВАРЬ[подлежащее]); транслит.push(ТРАНСЛИТ[подлежащее]); }
+  
+  // 2. Объект
+  if (объект && СЛОВАРЬ[объект.слово]) {
+    let тТ = ТРАНСЛИТ[объект.слово], тР = СЛОВАРЬ[объект.слово];
+    if (объект.множ) {
+      let ок = падежОкончание(тТ, "множественное");
+      тТ += ок; тР += (мягкоеЛи(тТ) ? " 𐰠𐰀𐰼" : " 𐰞𐰀𐰺");
+    }
+    if (объект.падеж) {
+      let ок = падежОкончание(тТ, объект.падеж);
+      тТ += ок; тР += " " + ок.replace("-", "");
+    }
+    руны.push(тР); транслит.push(тТ);
+  }
+  
+  // 3. Обстоятельство
+  if (обстоятельство && СЛОВАРЬ[обстоятельство.слово]) {
+    let тТ = ТРАНСЛИТ[обстоятельство.слово], тР = СЛОВАРЬ[обстоятельство.слово];
+    if (обстоятельство.множ) {
+      let ок = падежОкончание(тТ, "множественное");
+      тТ += ок; тР += (мягкоеЛи(тТ) ? " 𐰠𐰀𐰼" : " 𐰞𐰀𐰺");
+    }
+    if (обстоятельство.падеж) {
+      let ок = падежОкончание(тТ, обстоятельство.падеж);
+      тТ += ок; тР += " " + ок.replace("-", "");
+    }
+    руны.push(тР); транслит.push(тТ);
+  }
+  
+  // 4. Глагол (Спряжение по лицам)
+  if (глагол) {
+    let лицо = подлежащее || "он";
+    let мягкое = мягкоеЛи(ТРАНСЛИТ[глагол]);
+    let окончаниеВремени = "";
+    
+    if (время === "прошедшее") {
+      окончаниеВремени = мягкое ? "di" : "dy";
+      if (лицо === "я") окончаниеВремени += "m";
+      if (лицо === "ты") окончаниеВремени += "ñ";
+      if (лицо === "мы") окончаниеВремени += "q";
+      if (лицо === "вы") окончаниеВремени += "ñyz";
+      if (лицо === "они") окончаниеВремени += "lar";
+    } else if (время === "будущее") {
+      окончаниеВремени = мягкое ? "er" : "ar";
+      if (лицо === "я") окончаниеВремени += " men";
+      if (лицо === "ты") окончаниеВремени += " sen";
+      if (лицо === "мы") окончаниеВремени += " biz";
+      if (лицо === "вы") окончаниеВремени += " siz";
+      if (лицо === "они") окончаниеВремени += " lar";
+    } else {
+      окончаниеВремени = мягкое ? "ür" : "ur";
+      if (лицо === "я") окончаниеВремени += " men";
+      if (лицо === "ты") окончаниеВремени += " sen";
+      if (лицо === "мы") окончаниеВремени += " biz";
+      if (лицо === "вы") окончаниеВремени += " siz";
+      if (лицо === "они") окончаниеВремени += " lar";
+    }
+    
+    let тТ = ТРАНСЛИТ[глагол] + окончаниеВремени;
+    let тР = СЛОВАРЬ[глагол] + " [" + окончаниеВремени + "]";
+    руны.push(тР); транслит.push(тТ);
+  }
+  
+  document.getElementById("res-text-r2t").textContent = "Древнетюркский (SOV):";
+  document.getElementById("res-rune-r2t").textContent = руны.join(" ");
+  document.getElementById("res-translit-r2t").textContent = "Звучит как: " + транслит.join(" ");
+  последнийТекст["res-r2t"] = транслит.join(" ");
+}
+
+function перевестиТ2Р() {
+  const текст = document.getElementById("input-t2r").value;
+  const рез = текст.split(/\s+/).filter(s => s).map(s => {
+    const ч = s.replace(/[.,!?;:()"'«»]/g, "");
+    if (/^[𐰶𐰃𐰅𐰇𐰉𐰍𐰏𐰑𐰕𐰗]+$/.test(ч)) return ч.split("").map(c => ОБР_ЦИФР[c] || "?").join("");
+    if (ОБРАТНО[ч]) return ОБРАТНО[ч];
+    return "[?" + s + "]";
+  });
+  document.getElementById("res-text-t2r").textContent = "Перевод: " + (рез.join(" ") || "—");
+  последнийТекст["res-t2r"] = рез.join(" ");
+}
+
+function перевестиЧисло() {
+  const n = document.getElementById("input-num").value.trim();
+  if (!/^\d+$/.test(n)) { document.getElementById("res-rune-num").textContent = "Введите число"; return; }
+  document.getElementById("res-rune-num").textContent = число(n);
+  document.getElementById("res-translit-num").textContent = "Звучит как: " + n;
+  последнийТекст["res-num"] = n;
+}
+function число(n) { return String(n).split("").map(d => ЦИФРЫ[d] || d).join(""); }
+function озвучить(id) { const текст = последнийТекст[id]; if (!текст) { alert("Сначала сделайте перевод!"); return; } speakText(текст); }
+
+function speakText(текст) {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(текст);
+    utterance.lang = 'ru-RU'; utterance.rate = 0.9;
+    window.speechSynthesis.speak(utterance);
+  } else { alert("Браузер не поддерживает озвучку."); }
+}
+document.querySelectorAll('textarea, input').forEach(el => {
+  el.addEventListener('click', function() { this.focus(); });
+  el.addEventListener('touchstart', function(e) { e.preventDefault(); this.focus(); });
+});
+</script>
+</body>
+</html>
