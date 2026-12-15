@@ -1,338 +1,301 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-<title>Пасека</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Когда серия</title>
+<meta name="claude:search" content="Русскоязычный сайт-прототип с датами выхода новых серий сериалов, аниме и мультсериалов. Можно посмотреть ближайшие премьеры с обратным отсчётом, недельное расписание, каталог с поиском и фильтрами, полный список эпизодов с датами и добавить сериалы в избранное. Тёмная кинотеатральная тема с яркими цветными постерами, похоже на календарь релизов или трекер сериалов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; font-family: system-ui, sans-serif;
-    background: #f6efd9; color: #3b2f1a;
-    display: flex; justify-content: center;
-  }
-  .game { width: 100%; max-width: 440px; padding: 10px; }
-  h1 { text-align: center; margin: 2px 0 8px; font-size: 22px; }
-  .stats {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-    background: #fff8e6; border-radius: 12px; padding: 6px; margin-bottom: 6px;
-    box-shadow: 0 2px 6px rgba(0,0,0,.08);
-  }
-  .stat { text-align: center; font-size: 12px; }
-  .stat b { display: block; font-size: 17px; }
-  .weather { text-align: center; margin: 4px 0 8px; font-size: 15px; }
-
-  /* ===== Карта ===== */
-  .map {
-    display: grid; gap: 1px; background: #5f8a3a;
-    padding: 4px; border-radius: 10px;
-  }
-  .tile {
-    aspect-ratio: 1; border: none; padding: 0;
-    font-size: 20px; line-height: 1; position: relative;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .t-grass  { background: #9ccc65; }
-  .t-flower { background: #a5d16d; }
-  .t-tree   { background: #7cb342; }
-  .t-water  { background: #64b5f6; }
-  .t-house  { background: #c8a46b; }
-  .t-hive   { background: #f2cf6b; }
-  .tile.near::after {
-    content: ""; position: absolute; inset: 0;
-    background: rgba(255,255,255,.35);
-  }
-  .tile.selected { outline: 3px solid #3b2f1a; z-index: 2; }
-  .tile .bar {
-    position: absolute; bottom: 2px; left: 3px; right: 3px; height: 4px;
-    background: rgba(0,0,0,.2); border-radius: 2px; overflow: hidden;
-  }
-  .tile .bar i { display: block; height: 100%; background: #c0392b; }
-
-  .panel {
-    background: #fff8e6; border-radius: 12px; padding: 10px; margin-top: 8px;
-    min-height: 70px; font-size: 14px;
-  }
-  .panel button {
-    margin-top: 8px; width: 100%; padding: 12px; font-size: 15px;
-    border: none; border-radius: 10px; background: #d4a017; color: #fff; font-weight: 600;
-  }
-  .panel button:disabled { background: #c9bfa6; }
-  .buttons { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 8px; }
-  button.act {
-    padding: 14px 8px; font-size: 15px; border: none; border-radius: 10px;
-    background: #d4a017; color: #fff; font-weight: 600;
-  }
-  button.act:disabled { background: #c9bfa6; }
-  button.next { background: #4a7c2a; font-size: 17px; }
-  .log {
-    margin-top: 8px; font-size: 13px; background: #fff; border-radius: 10px;
-    padding: 8px; max-height: 130px; overflow-y: auto;
-  }
-  .log div { padding: 2px 0; border-bottom: 1px solid #f0e6cc; }
-  .reset { margin-top: 10px; width: 100%; background: none; border: none; color: #a08c64; font-size: 12px; }
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--bg2:light-dark(#f2f3f5,#181c22);--ink:light-dark(#14171c,#f1f2f4);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e1e4e8,#262c35);--acc:#ff3d64;--sup:#18b8a8;--band:#ff3d64}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+h1,h2,h3,.logo{font-family:Unbounded,Manrope,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,4vw,34px);margin-bottom:20px}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sup);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--mute)}
+nav a:hover{color:var(--ink);background:var(--bg2)}
+.search{margin-inline-start:auto;flex:1 1 220px;max-width:320px}
+.search input,select{width:100%;min-height:44px;font-size:16px;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:0 14px}
+/* hero */
+.hero{background:var(--band);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);padding-block:clamp(28px,5vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,5.4vw,52px)}
+.hero p{font-size:17px;max-width:46ch;opacity:.92}
+.next{background:#0f1216;color:#f1f2f4;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.next .pst{min-height:300px;border-radius:0}
+.next .info{padding:22px;display:flex;flex-direction:column;gap:10px}
+.next .lbl{color:#ff8aa1;font-weight:700;font-size:14px}
+.next h3{font-size:clamp(20px,2.6vw,28px)}
+.cd{display:flex;gap:8px;margin-top:auto}
+.cd div{background:#1f252d;border-radius:12px;padding:10px 6px;flex:1;text-align:center}
+.cd b{display:block;font:700 clamp(22px,3vw,30px)/1 Unbounded,sans-serif}
+.cd span{font-size:13px;color:#9aa3b2}
+.btn{border:0;border-radius:12px;min-height:44px;padding:0 18px;font-weight:700;background:var(--acc);color:#fff}
+.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
+.hero .btn{background:#fff;color:#14171c}.hero .btn.ghost{background:transparent;color:#fff}
+.ad{border:2px dashed var(--line);border-radius:16px;min-height:110px;display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:16px;margin-top:32px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+/* poster */
+.pst{position:relative;border-radius:14px;aspect-ratio:2/3;display:flex;align-items:flex-end;padding:14px;color:#fff;overflow:hidden;font:700 18px/1.1 Unbounded,sans-serif}
+.pst::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 20%,rgba(255,255,255,.35) 0 18%,transparent 19%),linear-gradient(transparent 50%,rgba(0,0,0,.55))}
+.pst::after{content:attr(data-s);position:absolute;top:10px;left:10px;font:600 12px Manrope,sans-serif;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:8px}
+.pst span{position:relative}
+section{padding-block:clamp(36px,6vw,64px)}
+/* upcoming strip */
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip>*{flex:0 0 clamp(150px,18vw,190px);scroll-snap-align:start}
+.card{background:none;border:0;padding:0;text-align:start;display:flex;flex-direction:column;gap:8px}
+.card .meta{font-size:14px;color:var(--mute)}
+.card .when{font-weight:700;color:var(--acc)}
+.card b{font-size:15px;line-height:1.25}
+/* week */
+.weekhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.weekhead h2{margin:0}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.day{background:var(--bg2);border-radius:16px;padding:12px;min-height:160px;display:flex;flex-direction:column;gap:8px}
+.day h3{font:700 14px Manrope,sans-serif;color:var(--mute);display:flex;justify-content:space-between}
+.day.today{outline:2px solid var(--acc)}
+.day.today h3{color:var(--acc)}
+.ep{background:var(--bg);border:0;border-radius:10px;padding:8px 10px;text-align:start;border-inline-start:4px solid var(--c);font-size:14px;line-height:1.3}
+.ep small{display:block;color:var(--mute);font-size:13px}
+.empty{color:var(--mute);font-size:14px}
+@media(max-width:900px){.week{grid-template-columns:minmax(0,1fr)}.day{min-height:0}.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.next{grid-template-columns:minmax(0,1fr)}.next .pst{min-height:180px;aspect-ratio:auto}}
+/* catalog */
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px;margin-bottom:24px}
+@media(max-width:700px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters .chips{grid-column:1/-1}}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:44px;border-radius:12px;padding:0 14px;border:1px solid var(--line);background:none;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 16px}
+.fav{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:18px;display:grid;place-items:center}
+.fav[aria-pressed=true]{background:var(--acc)}
+.cardwrap{position:relative}
+.bandsup{background:var(--sup);color:#06201d}
+.bandsup h2{color:#06201d}
+.bandsup .card .meta{color:#0b3d38}.bandsup .card .when{color:#06201d}
+.note{font-size:13px;color:var(--mute)}
+/* modal */
+dialog{border:0;border-radius:22px;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.mhead{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:22px}
+@media(max-width:520px){.mhead{grid-template-columns:96px minmax(0,1fr)}}
+.mhead h3{font-size:clamp(20px,3vw,28px);margin-bottom:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tags span{background:var(--bg2);border-radius:8px;padding:3px 9px;font-size:13px;font-weight:600}
+.prog{height:8px;background:var(--bg2);border-radius:8px;overflow:hidden;margin:6px 0}
+.prog i{display:block;height:100%;background:var(--sup)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:start;padding:10px 22px;border-top:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+tr.aired td{color:var(--mute)}
+tr.nx td{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:700}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg2);font-size:20px}
+footer{background:#0f1216;color:#9aa3b2;padding-block:32px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#f1f2f4}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 14px}}
 </style>
 </head>
 <body>
-<div class="game">
-  <h1>🐝 Пасека</h1>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><i>▶</i>Когда серия</a>
+<nav><a href="#soon">Скоро</a><a href="#week">Расписание</a><a href="#catalog">Каталог</a><a href="#favs">Избранное</a></nav>
+<label class="search"><input id="q" type="search" placeholder="Найти сериал…" aria-label="Поиск сериала"></label>
+</div></header>
 
-  <div class="stats">
-    <div class="stat">День<b id="day">1</b></div>
-    <div class="stat">💰 Монеты<b id="money">0</b></div>
-    <div class="stat">🍯 Мёд, кг<b id="honey">0</b></div>
-    <div class="stat">Цена/кг<b id="price">0</b></div>
-  </div>
-
-  <div class="weather" id="weather"></div>
-
-  <div class="map" id="map"></div>
-
-  <div class="panel" id="panel"></div>
-
-  <div class="buttons">
-    <button class="act" id="sellBtn">Продать мёд</button>
-    <button class="act next" id="nextBtn">☀️ Следующий день</button>
-  </div>
-
-  <div class="log" id="log"></div>
-  <button class="reset" id="resetBtn">Начать заново (новая карта)</button>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Даты выхода новых серий без догадок</h1>
+<p>Точные даты и время выхода каждой серии, обратный отсчёт до премьеры и расписание на неделю. Добавьте сериалы в избранное, чтобы видеть только свои.</p>
+<div class="row"><a class="btn" href="#week" style="display:inline-grid;place-items:center;text-decoration:none">Расписание недели</a><a class="btn ghost" href="#catalog" style="display:inline-grid;place-items:center;text-decoration:none">Все сериалы</a></div>
 </div>
+<div class="next" id="next"></div>
+</div></div>
+
+<section id="soon"><div class="wrap">
+<h2>Ближайшие серии</h2>
+<div class="strip" id="strip"></div>
+<div class="ad">Место для рекламного баннера (РСЯ или AdSense)</div>
+</div></section>
+
+<section id="week" style="background:var(--bg2)"><div class="wrap">
+<div class="weekhead"><h2 id="wtitle">Расписание</h2>
+<div class="row"><button class="chip" id="wprev" aria-label="Предыдущая неделя">←</button><button class="chip" id="wnow">Эта неделя</button><button class="chip" id="wnext" aria-label="Следующая неделя">→</button></div></div>
+<div class="week" id="weekgrid"></div>
+</div></section>
+
+<section id="catalog"><div class="wrap">
+<h2>Каталог</h2>
+<div class="filters">
+<div class="chips" id="types"></div>
+<select id="fplat" aria-label="Платформа"></select>
+<select id="fgenre" aria-label="Жанр"></select>
+<select id="fsort" aria-label="Сортировка"><option value="next">Сначала ближайшие</option><option value="az">По алфавиту</option><option value="new">Новые сезоны</option></select>
+</div>
+<div class="grid" id="grid"></div>
+<div class="ad">Место для рекламного блока в каталоге</div>
+<p class="note" style="margin-top:24px">Сериалы и даты на этой странице демонстрационные: так будет выглядеть сайт с настоящими данными.</p>
+</div></section>
+
+<section id="favs" class="bandsup"><div class="wrap">
+<h2>Избранное</h2>
+<div class="strip" id="favstrip"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><b>Когда серия</b> · даты выхода серий сериалов, аниме и мультсериалов</div><div>Время указано по Москве</div></div></footer>
+
+<dialog id="dlg"></dialog>
 
 <script>
-// ===== Настройки игры =====
-const COLS = 10, ROWS = 14;  // размер карты в клетках
-const HIVE_COST = 40;        // цена улья
-const FEED_COST = 5;         // цена подкормки
-const MAX_STRENGTH = 10;     // максимальная сила семьи
-const RADIUS = 2;            // на сколько клеток летают пчёлы
+{
+const T={s:'Сериал',a:'Аниме',m:'Мультсериал'};
+// demo data: start = days from today for episode 1, step = days between episodes
+const S=[
+['sever','Северный ветер','s','Кинопоиск','Драма',2,8,-21,7,'20:00',350,'Семья смотрителей маяка хранит тайну затонувшего судна. Второй сезон начинается через год после шторма.'],
+['koder','Код доступа','s','Okko','Триллер',1,10,-3,7,'21:00',210,'Хакер-самоучка находит уязвимость в системе крупного банка и становится мишенью для всех сторон.'],
+['lis','Лисья тропа','a','Crunchyroll','Фэнтези',3,12,-42,7,'17:30',25,'Юная лиса-оборотень ищет дорогу домой через мир духов. Третий сезон закрывает арку горного храма.'],
+['dom','Дом на Садовой','s','Start','Комедия',4,16,-14,3.5,'19:00',45,'Соседи по коммуналке в центре Москвы и их бесконечные бытовые войны. Новые серии дважды в неделю.'],
+['orbita','Орбита','s','Netflix','Фантастика',1,8,5,0,'10:00',265,'Экипаж станции на орбите Юпитера теряет связь с Землёй. Все серии сезона выходят в один день.'],
+['meha','Стальные сердца','a','Crunchyroll','Экшен',2,24,-70,7,'18:00',0,'Пилоты гигантских роботов защищают последний город на побережье.'],
+['kot','Капитан Кот','m','Иви','Приключения',5,26,-28,7,'09:00',40,'Кот-мореплаватель и его команда исследуют острова в поисках сокровищ. Для всей семьи.'],
+['sled','Следователь Громова','s','НТВ','Детектив',3,20,-35,1.75,'21:20',190,'Майор Громова расследует самые запутанные дела Петербурга.'],
+['korona','Железная корона','s','HBO','Фэнтези',3,8,-7,7,'04:00',15,'Борьба великих домов за трон продолжается. Третий сезон возвращает драконов.'],
+['shkola','Школа магов','a','Wink','Фэнтези',1,12,2,7,'17:00',290,'Первокурсник без магического дара поступает в престижную академию волшебства.'],
+['sad','Сад камней','s','Apple TV','Драма',2,10,12,7,'05:00',150,'Японский архитектор переезжает в Исландию и строит дом, который меняет жизнь деревни.'],
+['robo','Робокоманда','m','Disney+','Комедия',2,20,-10,7,'10:00',195,'Компания маленьких роботов чинит всё подряд в огромном городе.'],
+['tihie','Тихие воды','s','Кинопоиск','Триллер',1,6,20,7,'20:00',230,'Дайвер находит на дне озера машину, пропавшую двадцать лет назад.'],
+['ninja','Тень клана','a','Crunchyroll','Экшен',4,13,-56,7,'19:30',330,'Последний ниндзя клана Тени выходит на охоту за предателями.'],
+['vrachi','Скорая','s','Первый','Драма',6,24,-49,3.5,'21:00',5,'Будни бригады скорой помощи в мегаполисе. Шестой сезон.'],
+['planeta','Планета снов','m','Netflix','Фантастика',1,10,30,0,'11:00',300,'Девочка попадает в мир, построенный из её собственных снов.']
+].map(([id,t,type,plat,genre,season,n,start,step,time,hue,desc])=>({id,t,type,plat,genre,season,n,start,step,time,hue,desc}));
 
-const WEATHERS = [
-  { name: "☀️ Солнечно", factor: 1.0 },
-  { name: "⛅ Облачно",  factor: 0.5 },
-  { name: "🌧️ Дождь",   factor: 0.0 },
-];
+const day0=new Date();day0.setHours(0,0,0,0);
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+Math.floor(n));return x};
+for(const s of S){
+  const [h,m]=s.time.split(':').map(Number);
+  s.eps=Array.from({length:s.n},(_,i)=>{const d=addD(day0,s.start+i*s.step);d.setHours(h,m,0,0);return{no:i+1,d}});
+}
+const now=()=>new Date();
+const nextEp=s=>s.eps.find(e=>e.d>now());
+const aired=s=>s.eps.filter(e=>e.d<=now()).length;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const WD=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+const WDL=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const fmt=d=>`${d.getDate()} ${MON[d.getMonth()]}`;
+const hm=d=>d.toTimeString().slice(0,5);
+const rel=d=>{const a=new Date(d);a.setHours(0,0,0,0);const n=Math.round((a-day0)/864e5);return n===0?'Сегодня':n===1?'Завтра':n===-1?'Вчера':n>1&&n<7?WDL[d.getDay()][0].toUpperCase()+WDL[d.getDay()].slice(1):fmt(d)};
+const color=s=>`hsl(${s.hue} 70% 45%)`;
+const poster=(s,extra='')=>`<div class="pst ${extra}" data-s="${esc(s.season)} сезон" style="background:linear-gradient(160deg,hsl(${s.hue} 75% 55%),hsl(${(s.hue+40)%360} 65% 25%))"><span>${esc(s.t)}</span></div>`;
 
-// Как выглядит каждая клетка и можно ли на неё ставить улей
-const TERRAIN = {
-  grass:  { icon: "",   name: "Трава",  canBuild: true },
-  flower: { icon: "🌼", name: "Цветы",  canBuild: true },
-  tree:   { icon: "🌳", name: "Дерево", canBuild: false },
-  water:  { icon: "",   name: "Пруд",   canBuild: false },
-  house:  { icon: "🏠", name: "Ваш дом", canBuild: false },
-};
+let favs=[];try{favs=JSON.parse(localStorage.getItem('favs')||'[]')}catch(e){}
+const saveFavs=()=>{try{localStorage.setItem('favs',JSON.stringify(favs))}catch(e){}};
+const isFav=id=>favs.includes(id);
 
-let state;
-let selected = null; // номер выбранной клетки
+const card=(s,showFav=true)=>{const e=nextEp(s);return `<div class="cardwrap">${showFav?`<button class="fav" data-fav="${s.id}" aria-pressed="${isFav(s.id)}" aria-label="В избранное">${isFav(s.id)?'♥':'♡'}</button>`:''}<button class="card" data-open="${s.id}">${poster(s)}<b>${esc(s.t)}</b><span class="meta">${e?`<span class="when">${rel(e.d)}, ${hm(e.d)}</span> · ${e.no} серия`:'Сезон завершён'}</span></button></div>`};
 
-// ===== Создание карты =====
-function makeMap() {
-  const map = new Array(COLS * ROWS).fill("grass");
-  const set = (x, y, t) => {
-    if (x >= 0 && y >= 0 && x < COLS && y < ROWS) map[y * COLS + x] = t;
-  };
+// hero next
+const upcoming=()=>S.flatMap(s=>s.eps.filter(e=>e.d>now()).map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
+let hero;
+function renderHero(){
+  hero=upcoming()[0];if(!hero)return;
+  const {s,e}=hero;
+  document.getElementById('next').innerHTML=`${poster(s)}<div class="info"><span class="lbl">Следующая премьера</span><h3>${esc(s.t)}</h3><div>${esc(s.season)} сезон, ${e.no} серия · ${esc(s.plat)}</div><div style="color:#9aa3b2">${rel(e.d)}, ${fmt(e.d)} в ${hm(e.d)}</div><div class="cd" id="cd"></div><button class="btn" data-open="${s.id}">Все серии</button></div>`;
+  tick();
+}
+function tick(){
+  const el=document.getElementById('cd');if(!el||!hero)return;
+  let t=Math.max(0,hero.e.d-now());if(t===0){renderHero();renderAll();return}
+  const p=[Math.floor(t/864e5),Math.floor(t/36e5)%24,Math.floor(t/6e4)%60,Math.floor(t/1e3)%60];
+  el.innerHTML=p.map((v,i)=>`<div><b>${String(v).padStart(2,'0')}</b><span>${['дн','ч','мин','сек'][i]}</span></div>`).join('');
+}
+setInterval(tick,1000);
 
-  // Пруд: круглое пятно воды
-  const px = 1 + Math.floor(Math.random() * (COLS - 4));
-  const py = 1 + Math.floor(Math.random() * (ROWS - 4));
-  for (let y = -2; y <= 2; y++)
-    for (let x = -2; x <= 2; x++)
-      if (x * x + y * y <= 3 + Math.random() * 2) set(px + x, py + y, "water");
-
-  // Деревья: несколько рощиц
-  for (let g = 0; g < 4; g++) {
-    const gx = Math.floor(Math.random() * COLS), gy = Math.floor(Math.random() * ROWS);
-    for (let k = 0; k < 5; k++) {
-      const x = gx + Math.floor(Math.random() * 3) - 1, y = gy + Math.floor(Math.random() * 3) - 1;
-      if (map[y * COLS + x] === "grass") set(x, y, "tree");
-    }
-  }
-
-  // Цветы: поляны
-  for (let g = 0; g < 5; g++) {
-    const gx = Math.floor(Math.random() * COLS), gy = Math.floor(Math.random() * ROWS);
-    for (let k = 0; k < 7; k++) {
-      const x = gx + Math.floor(Math.random() * 5) - 2, y = gy + Math.floor(Math.random() * 5) - 2;
-      if (x >= 0 && y >= 0 && x < COLS && y < ROWS && map[y * COLS + x] === "grass") set(x, y, "flower");
-    }
-  }
-
-  // Дом внизу карты
-  set(Math.floor(COLS / 2), ROWS - 1, "house");
-  return map;
+function renderStrip(){
+  const seen=new Set(),list=[];
+  for(const u of upcoming()){if(!seen.has(u.s.id)){seen.add(u.s.id);list.push(u.s)}if(list.length>=10)break}
+  document.getElementById('strip').innerHTML=list.map(s=>card(s)).join('');
 }
 
-function newGame() {
-  return {
-    day: 1, money: 60, honey: 0, price: 3, weather: 0,
-    map: makeMap(),
-    hives: {}, // номер клетки -> { strength }
-    log: ["Вы получили участок земли. Выберите место и поставьте первый улей!"],
-  };
+// week
+let wOff=0;
+function renderWeek(){
+  const mon=addD(day0,-((day0.getDay()+6)%7)+wOff*7);
+  const sun=addD(mon,6);
+  document.getElementById('wtitle').textContent=`Расписание: ${fmt(mon)} – ${fmt(sun)}`;
+  const days=Array.from({length:7},(_,i)=>addD(mon,i));
+  document.getElementById('weekgrid').innerHTML=days.map(d=>{
+    const items=S.flatMap(s=>s.eps.filter(e=>e.d.toDateString()===d.toDateString()).map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
+    const today=d.getTime()===day0.getTime();
+    return `<div class="day${today?' today':''}"><h3><span>${WD[d.getDay()]}, ${d.getDate()}</span>${today?'<span>сегодня</span>':''}</h3>${items.length?items.map(({s,e})=>`<button class="ep" style="--c:${color(s)}" data-open="${s.id}">${esc(s.t)}<small>${hm(e.d)} · S${s.season}E${e.no}</small></button>`).join(''):'<span class="empty">Нет серий</span>'}</div>`;
+  }).join('');
+}
+document.getElementById('wprev').onclick=()=>{wOff--;renderWeek()};
+document.getElementById('wnext').onclick=()=>{wOff++;renderWeek()};
+document.getElementById('wnow').onclick=()=>{wOff=0;renderWeek()};
+
+// catalog
+let fType='';
+const types=[['','Все'],...Object.entries(T)];
+const uniq=k=>[...new Set(S.map(s=>s[k]))].sort((a,b)=>a.localeCompare(b,'ru'));
+document.getElementById('fplat').innerHTML='<option value="">Все платформы</option>'+uniq('plat').map(p=>`<option>${esc(p)}</option>`).join('');
+document.getElementById('fgenre').innerHTML='<option value="">Все жанры</option>'+uniq('genre').map(p=>`<option>${esc(p)}</option>`).join('');
+function renderTypes(){document.getElementById('types').innerHTML=types.map(([k,v])=>`<button class="chip" data-type="${k}" aria-pressed="${fType===k}">${({'':'Все',s:'Сериалы',a:'Аниме',m:'Мультсериалы'})[k]}</button>`).join('')}
+function renderGrid(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const p=document.getElementById('fplat').value,g=document.getElementById('fgenre').value,so=document.getElementById('fsort').value;
+  let list=S.filter(s=>(!fType||s.type===fType)&&(!p||s.plat===p)&&(!g||s.genre===g)&&(!q||s.t.toLowerCase().includes(q)));
+  const nx=s=>nextEp(s)?.d??Infinity;
+  list.sort(so==='az'?(a,b)=>a.t.localeCompare(b.t,'ru'):so==='new'?(a,b)=>a.season-b.season||nx(a)-nx(b):(a,b)=>nx(a)-nx(b));
+  document.getElementById('grid').innerHTML=list.length?list.map(s=>card(s)).join(''):'<p class="empty">Ничего не нашлось. Попробуйте другое название или сбросьте фильтры.</p>';
+}
+document.getElementById('types').addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;fType=b.dataset.type;renderTypes();renderGrid()});
+['fplat','fgenre','fsort'].forEach(id=>document.getElementById(id).onchange=renderGrid);
+document.getElementById('q').addEventListener('input',()=>{renderGrid();if(document.getElementById('q').value)document.getElementById('catalog').scrollIntoView()});
+
+function renderFavs(){
+  const list=S.filter(s=>isFav(s.id));
+  document.getElementById('favstrip').innerHTML=list.length?list.map(s=>card(s)).join(''):'<p style="margin:0">Нажмите ♡ на постере, и сериал появится здесь вместе с датой следующей серии.</p>';
 }
 
-function save() {
-  try { localStorage.setItem("paseka2", JSON.stringify(state)); } catch (e) {}
+// modal
+const dlg=document.getElementById('dlg');
+function openShow(id){
+  const s=S.find(x=>x.id===id);if(!s)return;
+  const e=nextEp(s),a=aired(s);
+  dlg.innerHTML=`<button class="x" id="x" aria-label="Закрыть">✕</button><div class="mhead">${poster(s)}<div><h3>${esc(s.t)}</h3><div class="tags"><span>${T[s.type]}</span><span>${esc(s.genre)}</span><span>${esc(s.plat)}</span><span>${s.season} сезон</span></div><p style="margin:0 0 10px">${esc(s.desc)}</p><div class="prog"><i style="width:${a/s.n*100}%"></i></div><div class="note">Вышло ${a} из ${s.n} серий${e?` · следующая ${rel(e.d).toLowerCase()} в ${hm(e.d)}`:''}</div><div class="row" style="margin-top:12px"><button class="btn" data-fav="${s.id}" aria-pressed="${isFav(s.id)}">${isFav(s.id)?'♥ В избранном':'♡ В избранное'}</button></div></div></div>
+  <div style="max-height:45vh;overflow:auto"><table><thead><tr><th>Серия</th><th>Дата</th><th>Время</th><th>Статус</th></tr></thead><tbody>${s.eps.map(x=>`<tr class="${x.d<=now()?'aired':''}${e&&x.no===e.no?' nx':''}"><td>${x.no} серия</td><td>${fmt(x.d)} ${x.d.getFullYear()}, ${WD[x.d.getDay()].toLowerCase()}</td><td>${hm(x.d)}</td><td>${x.d<=now()?'Вышла':e&&x.no===e.no?'Следующая':'Ожидается'}</td></tr>`).join('')}</tbody></table></div>`;
+  dlg.showModal();
+  document.getElementById('x').onclick=()=>dlg.close();
 }
-function load() {
-  try {
-    const s = localStorage.getItem("paseka2");
-    if (s) return JSON.parse(s);
-  } catch (e) {}
-  return null;
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-fav]');
+  if(f){const id=f.dataset.fav;favs=isFav(id)?favs.filter(x=>x!==id):[...favs,id];saveFavs();renderAll();if(dlg.open)openShow(id);return}
+  const o=e.target.closest('[data-open]');if(o)openShow(o.dataset.open);
+});
+
+function renderAll(){renderStrip();renderGrid();renderFavs()}
+renderHero();renderTypes();renderWeek();renderAll();
 }
-function addLog(text) {
-  state.log.unshift("День " + state.day + ": " + text);
-  state.log = state.log.slice(0, 30);
-}
-
-// Сколько цветочных клеток рядом с клеткой i
-function flowersNear(i) {
-  const cx = i % COLS, cy = Math.floor(i / COLS);
-  let count = 0;
-  for (let y = cy - RADIUS; y <= cy + RADIUS; y++)
-    for (let x = cx - RADIUS; x <= cx + RADIUS; x++) {
-      if (x < 0 || y < 0 || x >= COLS || y >= ROWS) continue;
-      if (state.map[y * COLS + x] === "flower") count++;
-    }
-  return count;
-}
-function isNear(i, j) {
-  const dx = Math.abs(i % COLS - j % COLS), dy = Math.abs(Math.floor(i / COLS) - Math.floor(j / COLS));
-  return dx <= RADIUS && dy <= RADIUS;
-}
-
-// Сколько мёда даёт улей в солнечный день
-function hiveYield(i) {
-  const h = state.hives[i];
-  const strength = h ? h.strength : 2;
-  return strength * 0.15 * (1 + flowersNear(i) * 0.12);
-}
-
-// ===== Действия игрока =====
-function clickTile(i) {
-  selected = (selected === i) ? null : i;
-  render();
-}
-
-function buildHive() {
-  if (selected === null) return;
-  const t = state.map[selected];
-  if (!TERRAIN[t].canBuild || state.hives[selected] || state.money < HIVE_COST) return;
-  state.money -= HIVE_COST;
-  state.hives[selected] = { strength: 2 };
-  addLog("Поставлен улей, рядом цветов: " + flowersNear(selected) + " (−" + HIVE_COST + " 💰)");
-  save(); render();
-}
-
-function feedHive() {
-  const h = state.hives[selected];
-  if (!h || state.money < FEED_COST || h.strength >= MAX_STRENGTH) return;
-  state.money -= FEED_COST;
-  h.strength = Math.min(MAX_STRENGTH, h.strength + 2);
-  addLog("Улей подкормлен сиропом, семья окрепла");
-  save(); render();
-}
-
-function sellHoney() {
-  if (state.honey <= 0) return;
-  const earned = Math.round(state.honey * state.price);
-  addLog("Продано " + state.honey.toFixed(1) + " кг мёда за " + earned + " 💰");
-  state.money += earned;
-  state.honey = 0;
-  save(); render();
-}
-
-function nextDay() {
-  const w = WEATHERS[state.weather];
-  let collected = 0;
-  for (const i in state.hives) collected += hiveYield(Number(i)) * w.factor;
-  state.honey += collected;
-
-  if (Object.keys(state.hives).length === 0) addLog("Ульев пока нет — поставьте первый на карте");
-  else if (collected > 0) addLog("Пчёлы принесли " + collected.toFixed(1) + " кг мёда");
-  else addLog("Пчёлы сидели в ульях из-за дождя");
-
-  for (const i in state.hives) {
-    const h = state.hives[i];
-    if (h.strength < MAX_STRENGTH && Math.random() < 0.5) h.strength++;
-  }
-
-  state.day++;
-  const r = Math.random();
-  state.weather = r < 0.55 ? 0 : r < 0.85 ? 1 : 2;
-  state.price = 2 + Math.floor(Math.random() * 4);
-  save(); render();
-}
-
-// ===== Отрисовка =====
-function render() {
-  document.getElementById("day").textContent = state.day;
-  document.getElementById("money").textContent = state.money;
-  document.getElementById("honey").textContent = state.honey.toFixed(1);
-  document.getElementById("price").textContent = state.price;
-  document.getElementById("weather").textContent = "Погода: " + WEATHERS[state.weather].name;
-
-  // Карта
-  const mapEl = document.getElementById("map");
-  mapEl.style.gridTemplateColumns = "repeat(" + COLS + ", 1fr)";
-  mapEl.innerHTML = "";
-  state.map.forEach((t, i) => {
-    const b = document.createElement("button");
-    const hive = state.hives[i];
-    let cls = "tile " + (hive ? "t-hive" : "t-" + t);
-    if (selected !== null && i !== selected && isNear(i, selected) && TERRAIN[state.map[selected]].canBuild) cls += " near";
-    if (i === selected) cls += " selected";
-    b.className = cls;
-    if (hive) {
-      b.innerHTML = "🐝<div class='bar'><i style='width:" + hive.strength * 10 + "%'></i></div>";
-    } else {
-      b.textContent = TERRAIN[t].icon;
-    }
-    b.onclick = () => clickTile(i);
-    mapEl.appendChild(b);
-  });
-
-  // Панель с информацией о выбранной клетке
-  const panel = document.getElementById("panel");
-  if (selected === null) {
-    panel.innerHTML = "Нажмите на любую клетку карты.<br>Улей можно поставить на траву или цветы. " +
-      "Чем больше 🌼 вокруг (подсвеченная зона), тем больше мёда.";
-  } else if (state.hives[selected]) {
-    const h = state.hives[selected];
-    panel.innerHTML = "<b>🐝 Улей</b><br>Сила семьи: " + h.strength + " / " + MAX_STRENGTH +
-      "<br>Цветов рядом: " + flowersNear(selected) +
-      "<br>Мёда в солнечный день: " + hiveYield(selected).toFixed(2) + " кг" +
-      "<button id='feedBtn'>Подкормить (" + FEED_COST + " 💰)</button>";
-    document.getElementById("feedBtn").disabled = state.money < FEED_COST || h.strength >= MAX_STRENGTH;
-    document.getElementById("feedBtn").onclick = feedHive;
-  } else {
-    const t = TERRAIN[state.map[selected]];
-    if (t.canBuild) {
-      panel.innerHTML = "<b>" + t.name + "</b><br>Цветов рядом: " + flowersNear(selected) +
-        "<br>Новый улей здесь даст ~" + hiveYield(selected).toFixed(2) + " кг в солнечный день (и больше, когда семья окрепнет)" +
-        "<button id='buildBtn'>Поставить улей (" + HIVE_COST + " 💰)</button>";
-      document.getElementById("buildBtn").disabled = state.money < HIVE_COST;
-      document.getElementById("buildBtn").onclick = buildHive;
-    } else {
-      panel.innerHTML = "<b>" + t.name + "</b><br>Здесь улей поставить нельзя.";
-    }
-  }
-
-  document.getElementById("sellBtn").disabled = state.honey <= 0;
-  document.getElementById("log").innerHTML = state.log.map(t => "<div>" + t + "</div>").join("");
-}
-
-document.getElementById("sellBtn").onclick = sellHoney;
-document.getElementById("nextBtn").onclick = nextDay;
-document.getElementById("resetBtn").onclick = () => {
-  if (confirm("Начать заново? Прогресс пропадёт.")) {
-    state = newGame(); selected = null; save(); render();
-  }
-};
-
-state = load() || newGame();
-render();
 </script>
 </body>
 </html>
