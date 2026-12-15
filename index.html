@@ -90,11 +90,11 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
 </head>
 <body>
 <header><div class="wrap">
-<div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Поиск сериала" aria-label="Поиск сериала"></div>
-<nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все сериалы</a><a href="#my">Мои</a></nav>
+<div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Сериал или фильм" aria-label="Поиск сериала или фильма"></div>
+<nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все</a><a href="#my">Мои</a></nav>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
-<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные о сериях: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA).<span id="upd"></span></div></footer>
+<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии.<span id="upd"></span></div></footer>
 
 
 <script>
@@ -117,23 +117,25 @@ const initials=t=>t.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 let SERIES=[];
 let typ='all',dub='all',wOff=0,wMode='grid',cw=150;try{typ=localStorage.getItem('typ')||'all';dub=localStorage.getItem('dub')||'all';wMode=localStorage.getItem('wmode')||'grid';cw=Number(localStorage.getItem('cw'))||150}catch(e){}
 const setCw=v=>{cw=Math.max(60,Math.min(240,Math.round(v)));const w=document.querySelector('.wk');if(w){w.style.setProperty('--cw',cw+'px');w.classList.toggle('tiny',cw<110)}try{localStorage.setItem('cw',cw)}catch(e){}};
-const TYP={all:'Все',show:'Сериалы',cartoon:'Мультсериалы',anime:'Аниме'};
-const tkey=s=>s.type==='Аниме'||s.type==='Дунхуа'?'anime':s.type==='Мультсериал'?'cartoon':'show';
+const TYP={all:'Все',show:'Сериалы',cartoon:'Мультсериалы',anime:'Аниме',movie:'Кино'};
+const tkey=s=>s.type==='Кино'?'movie':s.type==='Аниме'||s.type==='Дунхуа'?'anime':s.type==='Мультсериал'?'cartoon':'show';
 const vis=()=>SERIES.filter(s=>(dub==='all'||(dub==='ru'?s.ru:!s.ru))&&(typ==='all'||tkey(s)===typ));
 const fbar=()=>`<div class="chips" role="group" aria-label="Тип">${Object.entries(TYP).map(([k,v])=>`<button class="chip" data-typ="${k}" aria-pressed="${typ===k}">${v}</button>`).join('')}</div><div class="chips" role="group" aria-label="Озвучка">${[['all','Любая озвучка'],['ru','С русской озвучкой'],['orig','Без озвучки']].map(([k,v])=>`<button class="chip" data-dub="${k}" aria-pressed="${dub===k}">${v}</button>`).join('')}</div>`;
 const COLORS=['#2563eb','#0891b2','#ea580c','#ca8a04','#7c3aed','#b91c1c','#db2777','#059669','#4b5563'];
 const next=s=>s.eps.find(e=>e.d>new Date());
 const aired=s=>s.eps.filter(e=>e.d<=new Date()).length;
 const all=()=>{const m=new Map();for(const s of vis())for(const e of s.eps){const k=s.id+day(e.d).getTime();const o=m.get(k);if(o){o.e.last=e.n}else m.set(k,{s,e:{...e}})}return [...m.values()].sort((a,b)=>a.e.d-b.e.d)};
-const epn=e=>e.last?`${e.n}–${e.last} серии`:`${e.n} серия`;
+const isF=s=>s.type==='Кино';
+const epn0=e=>e.last?`${e.n}–${e.last} серии`:`${e.n} серия`;
+const epn=e=>epn0(e);
 const tm=e=>e.nt?'в течение дня':hm(e.d);
 
 let my=[];try{my=JSON.parse(localStorage.getItem('my')||'[]')}catch(e){}
 const save=()=>{try{localStorage.setItem('my',JSON.stringify(my))}catch(e){}};
 
 const ava=s=>`<img class="cov" src="${esc(s.poster||fake(s))}" alt="Обложка: ${esc(s.title)}" loading="lazy" data-fb="${esc(s.id)}">`;
-const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${e.nt?'<small>днём</small>':hm(e.d)}</span></a>`;
-const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></span><span class="rt">${e?`${e.n} серия<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:'<small>сезон<br>завершён</small>'}</span></a>`};
+const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${isF(s)?`Кино · премьера, ${esc(s.platform)}`:`${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}`}</span></span><span class="rt">${e.nt?`<small>${isF(s)?'в кино':'днём'}</small>`:hm(e.d)}</span></a>`;
+const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${isF(s)?`Кино · ${esc(s.platform)}`:`${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}`}</span></span><span class="rt">${e?`${isF(s)?'премьера':e.n+' серия'}<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:(isF(s)?`<small>вышел<br>${fmt(s.eps[0].d)}</small>`:'<small>сезон<br>завершён</small>')}</span></a>`};
 const AD='<div class="ad">Здесь будет реклама</div>';
 
 function grouped(items){
@@ -151,7 +153,7 @@ const V={
     const t=today(),tm=new Date(+t+864e5);
     const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<=tm);
     const td=it.filter(x=>dd(x.e.d,t)===0).filter((x,i,a)=>a.findIndex(y=>y.s.id===x.s.id)===i);
-    const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${e.nt?'сегодня':hm(e.d)}</span> · ${epn(e)}</span></a>`).join('')}</div>`:'';
+    const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${e.nt?'сегодня':hm(e.d)}</span> · ${isF(s)?'премьера':epn(e)}</span></a>`).join('')}</div>`:'';
     return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${fbar()}${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}`;
   },
   week(){
@@ -165,11 +167,11 @@ const V={
     if(wMode==='list')return head+grouped(it);
     const DN=['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'];
     return head+`<div class="wk${cw<110?' tiny':''}" style="--cw:${cw}px">${days.map((d,i)=>{const items=it.filter(x=>day(x.e.d).getTime()===d.getTime());const now=d.getTime()===t.getTime();
-      return `<div class="col${now?' now':''}"><h3><i class="dl">${DN[i]}</i><i class="ds">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'][i]}</i><span>${fmt(d)}${now?', сегодня':''}</span></h3>${items.map(({s,e})=>`<a class="tc" href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span><i class="sz">${s.season} сезон · </i><em>${epn(e)}</em>${e.nt?'':'<br>'+hm(e.d)}</span></a>`).join('')||'<span class="empty" style="padding:8px;text-align:center;font-size:13px">Нет серий</span>'}</div>`}).join('')}</div>`;
+      return `<div class="col${now?' now':''}"><h3><i class="dl">${DN[i]}</i><i class="ds">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'][i]}</i><span>${fmt(d)}${now?', сегодня':''}</span></h3>${items.map(({s,e})=>`<a class="tc" href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${isF(s)?'<em>Кино</em>':`<i class="sz">${s.season} сезон · </i><em>${epn(e)}</em>`}${e.nt?'':'<br>'+hm(e.d)}</span></a>`).join('')||'<span class="empty" style="padding:8px;text-align:center;font-size:13px">Ничего</span>'}</div>`}).join('')}</div>`;
   },
   all(q=''){
     const list=vis().filter(s=>(s.title+' '+(s.orig||'')).toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
-    return `<h1>${q?'Поиск':'Все сериалы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${fbar()}${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
+    return `<h1>${q?'Поиск':'Все сериалы и фильмы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${fbar()}${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
   },
   my(){
     const list=SERIES.filter(s=>my.includes(s.id));
@@ -178,6 +180,12 @@ const V={
   show(id){
     const s=SERIES.find(x=>x.id===id);if(!s)return V.today();
     const e=next(s),a=aired(s),on=my.includes(s.id);
+    if(isF(s)){const d=s.eps[0].d,fut=d>new Date();
+      return `<a class="back" href="#today">← Назад</a>
+<div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">Кино</span></div></div>
+<div class="box"><div class="lbl">${s.ru?(fut?'Премьера в России':'Вышел в России'):(fut?'Мировая премьера':'Мировая премьера прошла')}</div><div class="big">${when(d)==='Сегодня'||when(d)==='Завтра'?when(d)+', '+fmt(d):when(d)}, ${d.getFullYear()}</div>${fut?`<div class="cd" id="cd" data-t="${+d}"></div>`:''}
+<button class="btn${on?' on':''}" id="follow">${on?'✓ Жду этот фильм':'Жду фильм'}</button></div>
+<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Подробнее в Википедии</a></p>${AD}`}
     return `<a class="back" href="#today">← Назад</a>
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
 <div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)}${e.nt?'':' в '+hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}

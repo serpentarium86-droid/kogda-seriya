@@ -2,226 +2,271 @@
  {
   "tvmaze": 56778,
   "title": "Непослушная мартышка",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Bad Monkey"
  },
  {
   "tvmaze": 1852,
-  "title": "Shetland",
-  "type": "Сериал"
+  "title": "Шетланд",
+  "type": "Сериал",
+  "orig": "Shetland"
  },
  {
   "tvmaze": 66811,
-  "title": "Nocturne",
-  "type": "Сериал"
+  "title": "Ноктюрн",
+  "type": "Сериал",
+  "orig": "Nocturne"
  },
  {
   "tvmaze": 76568,
   "title": "Sheriff Country",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Sheriff Country"
  },
  {
   "tvmaze": 60339,
   "title": "Страна огня",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Fire Country"
  },
  {
   "tvmaze": 77768,
   "title": "Благодетель",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "The Rainmaker"
  },
  {
   "tvmaze": 82705,
-  "title": "Boston Blue",
-  "type": "Сериал"
+  "title": "Голубая кровь: Бостон",
+  "type": "Сериал",
+  "orig": "Boston Blue"
  },
  {
   "tvmaze": 77778,
-  "title": "The Institute",
-  "type": "Сериал"
+  "title": "Институт",
+  "type": "Сериал",
+  "orig": "The Institute"
  },
  {
   "tvmaze": 34685,
   "title": "Позолоченный век",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "The Gilded Age"
  },
  {
   "tvmaze": 76080,
   "title": "Bookish",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Bookish"
  },
  {
   "tvmaze": 82227,
   "title": "Клюшка",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Stick"
  },
  {
   "tvmaze": 49022,
   "title": "Mike Judge's Beavis and Butt-Head",
-  "type": "Мультсериал"
+  "type": "Мультсериал",
+  "orig": "Mike Judge's Beavis and Butt-Head"
  },
  {
   "tvmaze": 64815,
   "title": "Убийство на борту",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "The Good Ship Murder"
  },
  {
   "tvmaze": 84261,
   "title": "12 12 12",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "12 12 12"
  },
  {
   "tvmaze": 85216,
-  "title": "Frisco King",
-  "type": "Сериал"
+  "title": "Король Фриско",
+  "type": "Сериал",
+  "orig": "Frisco King"
  },
  {
   "tvmaze": 19678,
   "title": "Долина соблазна",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "P-Valley"
  },
  {
   "tvmaze": 67017,
   "title": "Монолог фармацевта",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "The Apothecary Diaries"
  },
  {
   "tvmaze": 31396,
   "title": "Чёрный клевер",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Black Clover"
  },
  {
   "tvmaze": 63266,
-  "title": "Animal Control",
-  "type": "Сериал"
+  "title": "Контроль за животными (телесериал)",
+  "type": "Сериал",
+  "orig": "Animal Control"
  },
  {
   "tvmaze": 63498,
-  "title": "St. Denis Medical",
-  "type": "Сериал"
+  "title": "Клиника святого Дэниса (телесериал)",
+  "type": "Сериал",
+  "orig": "St. Denis Medical"
  },
  {
   "tvmaze": 84605,
   "title": "The Fall and Rise of Reggie Dinkins",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "The Fall and Rise of Reggie Dinkins"
  },
  {
   "tvmaze": 49930,
   "title": "Зачистка",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "The Cleaner"
  },
  {
   "tvmaze": 81698,
   "title": "Homestead: The Series",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Homestead: The Series"
  },
  {
   "tvmaze": 63973,
-  "title": "Maxton Hall",
-  "type": "Сериал"
+  "title": "Макстон Холл — Мир между нами",
+  "type": "Сериал",
+  "orig": "Maxton Hall"
  },
  {
   "tvmaze": 80035,
   "title": "It's Florida, Man",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "It's Florida, Man"
  },
  {
   "tvmaze": 53689,
   "title": "Tokyo Revengers",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Tokyo Revengers"
  },
  {
   "tvmaze": 80059,
-  "title": "The Other Bennet Sister",
-  "type": "Сериал"
+  "title": "Другая сестра Беннет",
+  "type": "Сериал",
+  "orig": "The Other Bennet Sister"
  },
  {
   "tvmaze": 65072,
   "title": "Universal Basic Guys",
-  "type": "Мультсериал"
+  "type": "Мультсериал",
+  "orig": "Universal Basic Guys"
  },
  {
   "tvmaze": 58638,
-  "title": "Grimsburg",
-  "type": "Мультсериал"
+  "title": "Гримсбург",
+  "type": "Мультсериал",
+  "orig": "Grimsburg"
  },
  {
   "tvmaze": 46668,
   "title": "Tyler Perry's Ruthless",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Tyler Perry's Ruthless"
  },
  {
   "tvmaze": 63237,
   "title": "Reincarnated as a Sword",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Reincarnated as a Sword"
  },
  {
   "tvmaze": 44634,
   "title": "Tyler Perry's Sistas",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Tyler Perry's Sistas"
  },
  {
   "tvmaze": 84576,
-  "title": "Ted: The Animated Series",
-  "type": "Мультсериал"
+  "title": "Третий лишний",
+  "type": "Мультсериал",
+  "orig": "Ted: The Animated Series"
  },
  {
   "tvmaze": 79151,
   "title": "Ranma ½",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Ranma ½"
  },
  {
   "tvmaze": 52178,
   "title": "Пожиратель звёзд",
-  "type": "Дунхуа"
+  "type": "Дунхуа",
+  "orig": "Swallowed Star"
  },
  {
   "tvmaze": 84274,
-  "title": "Unaccustomed Earth",
-  "type": "Сериал"
+  "title": "На новой земле",
+  "type": "Сериал",
+  "orig": "Unaccustomed Earth"
  },
  {
   "tvmaze": 69696,
   "title": "Магия вернувшегося должна быть особенной",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "A Returner's Magic Should Be Special"
  },
  {
   "tvmaze": 83670,
   "title": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "The Exiled Heavy Knight Knows How to Game the System"
  },
  {
   "tvmaze": 77259,
   "title": "Тёмный демон",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Tougen Anki: Legend of the Cursed Blood"
  },
  {
   "tvmaze": 93969,
   "title": "Dragon Ball Super: Beerus",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Dragon Ball Super: Beerus"
  },
  {
   "tvmaze": 93302,
   "title": "Wentworth: Halfway Home",
-  "type": "Сериал"
+  "type": "Сериал",
+  "orig": "Wentworth: Halfway Home"
  },
  {
   "tvmaze": 73598,
   "title": "Sasaki and Peeps",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "Sasaki and Peeps"
  },
  {
   "tvmaze": 65593,
   "title": "Волшебник ледяного клинка правит миром",
-  "type": "Аниме"
+  "type": "Аниме",
+  "orig": "The Iceblade Sorcerer Shall Rule the World"
  },
  {
   "tvmaze": 90251,
-  "title": "The Ramparts of Ice",
-  "type": "Аниме"
+  "title": "Ледяная стена",
+  "type": "Аниме",
+  "orig": "The Ramparts of Ice"
  },
  {
   "tvmaze": 43708,
-  "title": "Spidey and His Amazing Friends",
-  "type": "Мультсериал"
+  "title": "Паучок и его удивительные друзья",
+  "type": "Мультсериал",
+  "orig": "Spidey and His Amazing Friends"
  }
 ]
