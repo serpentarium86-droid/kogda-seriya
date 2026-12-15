@@ -2,350 +2,337 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Древнетюркский язык</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Пасека</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, Roboto, sans-serif; background: #1a1a2e; color: #eee; padding: 16px; min-height: 100vh; }
-  h1 { font-size: 20px; text-align: center; margin-bottom: 16px; color: #e0c070; }
-  .tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
-  .tabs button { flex: 1; padding: 10px 4px; border: none; border-radius: 8px; background: #2a2a4a; color: #aaa; font-size: 13px; cursor: pointer; }
-  .tabs button.active { background: #e0c070; color: #1a1a2e; font-weight: bold; }
-  textarea, input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #3a3a5a; background: #0f0f1e; color: #eee; font-size: 16px; margin-bottom: 12px; }
-  textarea { min-height: 80px; resize: vertical; }
-  .btn { width: 100%; padding: 14px; border: none; border-radius: 8px; background: #e0c070; color: #1a1a2e; font-size: 16px; font-weight: bold; cursor: pointer; margin-bottom: 12px; }
-  .btn:active { background: #c0a050; }
-  .btn-speak { background: #4a7a9a; color: #fff; margin-top: -4px; }
-  .result-box { background: #0f0f1e; border: 1px solid #3a3a5a; border-radius: 8px; padding: 12px; min-height: 60px; margin-bottom: 12px; }
-  .result { font-size: 18px; word-wrap: break-word; line-height: 1.6; }
-  .rune { font-size: 24px; display: block; margin-bottom: 8px; color: #e0c070; }
-  .translit { font-size: 14px; color: #aaa; font-style: italic; }
-  .hint { font-size: 12px; color: #666; margin-top: 8px; text-align: center; }
-  .hidden { display: none; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(65px, 1fr)); gap: 8px; margin-bottom: 16px; }
-  .key { background: #2a2a4a; border: 1px solid #3a3a5a; border-radius: 8px; padding: 10px; text-align: center; cursor: pointer; transition: 0.1s; }
-  .key:active { background: #e0c070; }
-  .key .sym { font-size: 24px; display: block; color: #e0c070; margin-bottom: 4px; }
-  .key:active .sym { color: #1a1a2e; }
-  .key .snd { font-size: 11px; color: #aaa; }
-  .key:active .snd { color: #1a1a2e; }
-  .keyboard { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #3a3a5a; }
-  .keyboard .grid { grid-template-columns: repeat(auto-fill, minmax(45px, 1fr)); gap: 4px; }
-  .keyboard .key { padding: 6px; }
-  .keyboard .key .sym { font-size: 20px; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, sans-serif;
+    background: #f6efd9; color: #3b2f1a;
+    display: flex; justify-content: center;
+  }
+  .game { width: 100%; max-width: 440px; padding: 10px; }
+  h1 { text-align: center; margin: 2px 0 8px; font-size: 22px; }
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
+    background: #fff8e6; border-radius: 12px; padding: 6px; margin-bottom: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  }
+  .stat { text-align: center; font-size: 12px; }
+  .stat b { display: block; font-size: 17px; }
+  .weather { text-align: center; margin: 4px 0 8px; font-size: 15px; }
+
+  /* ===== Карта ===== */
+  .map {
+    display: grid; gap: 1px; background: #5f8a3a;
+    padding: 4px; border-radius: 10px;
+  }
+  .tile {
+    aspect-ratio: 1; border: none; padding: 0;
+    font-size: 20px; line-height: 1; position: relative;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .t-grass  { background: #9ccc65; }
+  .t-flower { background: #a5d16d; }
+  .t-tree   { background: #7cb342; }
+  .t-water  { background: #64b5f6; }
+  .t-house  { background: #c8a46b; }
+  .t-hive   { background: #f2cf6b; }
+  .tile.near::after {
+    content: ""; position: absolute; inset: 0;
+    background: rgba(255,255,255,.35);
+  }
+  .tile.selected { outline: 3px solid #3b2f1a; z-index: 2; }
+  .tile .bar {
+    position: absolute; bottom: 2px; left: 3px; right: 3px; height: 4px;
+    background: rgba(0,0,0,.2); border-radius: 2px; overflow: hidden;
+  }
+  .tile .bar i { display: block; height: 100%; background: #c0392b; }
+
+  .panel {
+    background: #fff8e6; border-radius: 12px; padding: 10px; margin-top: 8px;
+    min-height: 70px; font-size: 14px;
+  }
+  .panel button {
+    margin-top: 8px; width: 100%; padding: 12px; font-size: 15px;
+    border: none; border-radius: 10px; background: #d4a017; color: #fff; font-weight: 600;
+  }
+  .panel button:disabled { background: #c9bfa6; }
+  .buttons { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 8px; }
+  button.act {
+    padding: 14px 8px; font-size: 15px; border: none; border-radius: 10px;
+    background: #d4a017; color: #fff; font-weight: 600;
+  }
+  button.act:disabled { background: #c9bfa6; }
+  button.next { background: #4a7c2a; font-size: 17px; }
+  .log {
+    margin-top: 8px; font-size: 13px; background: #fff; border-radius: 10px;
+    padding: 8px; max-height: 130px; overflow-y: auto;
+  }
+  .log div { padding: 2px 0; border-bottom: 1px solid #f0e6cc; }
+  .reset { margin-top: 10px; width: 100%; background: none; border: none; color: #a08c64; font-size: 12px; }
 </style>
 </head>
 <body>
+<div class="game">
+  <h1>🐝 Пасека</h1>
 
-<h1>🗣️ Древнетюркский язык</h1>
-
-<div class="tabs">
-  <button id="tab-r2t" class="active" onclick="switchTab('r2t')">Рус → Тюрк</button>
-  <button id="tab-t2r" onclick="switchTab('t2r')">Тюрк → Рус</button>
-  <button id="tab-num" onclick="switchTab('num')">Числа</button>
-  <button id="tab-alpha" onclick="switchTab('alpha')">Алфавит</button>
-</div>
-
-<div id="panel-r2t">
-  <textarea id="input-r2t" placeholder="Введите предложение..." onclick="this.focus()"></textarea>
-  <button class="btn" onclick="перевестиР2Т()">Перевести</button>
-  <div class="result-box">
-    <div class="result" id="res-text-r2t"></div>
-    <div class="rune" id="res-rune-r2t"></div>
-    <div class="translit" id="res-translit-r2t"></div>
+  <div class="stats">
+    <div class="stat">День<b id="day">1</b></div>
+    <div class="stat">💰 Монеты<b id="money">0</b></div>
+    <div class="stat">🍯 Мёд, кг<b id="honey">0</b></div>
+    <div class="stat">Цена/кг<b id="price">0</b></div>
   </div>
-  <button class="btn btn-speak" onclick="озвучить('res-r2t')">🔊 Слушать звучание</button>
-</div>
 
-<div id="panel-t2r" class="hidden">
-  <textarea id="input-t2r" placeholder="Наберите руны..." onclick="this.focus()"></textarea>
-  <div class="keyboard"><div class="grid" id="kb-t2r"></div></div>
-  <button class="btn" onclick="перевестиТ2Р()">Перевести</button>
-  <div class="result-box"><div class="result" id="res-text-t2r"></div></div>
-  <button class="btn btn-speak" onclick="озвучить('res-t2r')">🔊 Слушать звучание</button>
-</div>
+  <div class="weather" id="weather"></div>
 
-<div id="panel-num" class="hidden">
-  <input id="input-num" type="number" placeholder="Введите число..." onclick="this.focus()" />
-  <button class="btn" onclick="перевестиЧисло()">Перевести</button>
-  <div class="result-box"><div class="rune" id="res-rune-num"></div><div class="translit" id="res-translit-num"></div></div>
-  <button class="btn btn-speak" onclick="озвучить('res-num')">🔊 Слушать звучание</button>
-</div>
+  <div class="map" id="map"></div>
 
-<div id="panel-alpha" class="hidden">
-  <p class="hint" style="text-align:left; margin-bottom:10px;">Нажмите на букву, чтобы услышать звук:</p>
-  <div class="grid" id="alphabet-grid"></div>
+  <div class="panel" id="panel"></div>
+
+  <div class="buttons">
+    <button class="act" id="sellBtn">Продать мёд</button>
+    <button class="act next" id="nextBtn">☀️ Следующий день</button>
+  </div>
+
+  <div class="log" id="log"></div>
+  <button class="reset" id="resetBtn">Начать заново (новая карта)</button>
 </div>
 
 <script>
-const СЛОВАРЬ = {
-  "небо":"𐱃𐰀𐰨𐰏𐰼𐰃", "тенгри":"𐱃𐰀𐰨𐰏𐰼𐰃", "земля":"𐰘𐰀𐰼", "вода":"𐰽𐰆𐰉", 
-  "огонь":"𐰆𐰆𐰆𐱅", "солнце":"𐰚𐰇𐰤", "луна":"𐰀𐰖", "звезда":"𐰖𐰃𐰞𐰑𐰃𐰔",
-  "гора":"𐱃𐰀𐰍", "степь":"𐰴𐰃𐰺", "лес":"𐰆𐰺𐰢𐰀𐰤", "ветер":"𐰘𐰀𐰞",
-  "река":"𐰇𐰏𐰇𐰔", "дорога":"𐰖𐰆𐰞", "человек":"𐰚𐰃𐰾𐰃", "люди":"𐰉𐰆𐰑𐰆𐰤",
-  "каган":"𐰴𐰀𐰍𐰀𐰤", "хан":"𐰴𐰀𐰤", "бек":"𐰋𐰀𐰚", "воин":"𐰀𐰞𐰯",
-  "богатырь":"𐰉𐰀𐰍𐰀𐱃𐰆𐰺", "муж":"𐰀𐰼", "мать":"𐰀𐰤𐰀", "отец":"𐰀𐱃𐰀",
-  "сын":"𐰆𐰍𐰆𐰞", "дочь":"𐰴𐰃𐰔", "брат":"𐰴𐰀𐰺𐰃𐰤𐰑𐰀𐰾", "сестра":"𐰾𐰃𐰨𐰃𐰞",
-  "друг":"𐰀𐰑𐰀𐰾", "враг":"𐰖𐰀𐰍𐰃", "семья":"𐰆𐰺𐰆𐰍", "ребёнок":"𐰉𐰀𐰞𐰀",
-  "дом":"𐰘𐰆𐰺𐱃", "юрта":"𐰘𐰆𐰺𐱃", "конь":"𐰀𐱃", "лошадь":"𐰀𐱃", "овца":"𐰴𐰆𐰖",
-  "еда":"𐰀𐰽", "молоко":"𐰽𐰇𐱅", "кумыс":"𐰴𐰃𐰢𐰃𐰔", "стрела":"𐰆𐰴",
-  "меч":"𐰴𐰃𐰞𐰃𐰲", "щит":"𐰴𐰀𐰞𐰴𐰀𐰤", "орда":"𐰆𐰺𐰑𐰆",
-  "сидеть":"𐰆𐰞𐰆𐰺", "стоять":"𐱃𐰆𐰺", "идти":"𐰉𐰀𐰺", "приходить":"𐰚𐰀𐰞",
-  "дать":"𐰉𐰃𐰼", "видеть":"𐰚𐰇𐰼", "знать":"𐰋𐰃𐰞", "говорить":"𐰀𐰖𐱃",
-  "любить":"𐰾𐰋", "побеждать":"𐰖𐰀𐰨", "быть":"𐰉𐰆𐰞",
-  "я":"𐰢𐰀𐰤", "ты":"𐰾𐰀𐰤", "он":"𐰆𐰞", "мы":"𐰉𐰃𐰔", "вы":"𐰾𐰃𐰔", "они":"𐰆𐰞𐰀𐰺"
-};
+// ===== Настройки игры =====
+const COLS = 10, ROWS = 14;  // размер карты в клетках
+const HIVE_COST = 40;        // цена улья
+const FEED_COST = 5;         // цена подкормки
+const MAX_STRENGTH = 10;     // максимальная сила семьи
+const RADIUS = 2;            // на сколько клеток летают пчёлы
 
-const ТРАНСЛИТ = {
-  "небо":"Tengri","тенгри":"Tengri","земля":"Yer","вода":"Sub","огонь":"Ot","солнце":"Kün",
-  "луна":"Ay","звезда":"Yyldyz","гора":"Tag","степь":"Qyr","лес":"Urmen","ветер":"Yel",
-  "река":"Ögüz","дорога":"Yol","человек":"Kişi","люди":"Bodun","каган":"Qagan","хан":"Qan",
-  "бек":"Bek","воин":"Alp","богатырь":"Bagatur","муж":"Er","мать":"Ana","отец":"Ata",
-  "сын":"Oğul","дочь":"Qyz","брат":"Qarındaş","сестра":"Siñil","друг":"Adaş","враг":"Yagı",
-  "семья":"Uruğ","ребёнок":"Bala","дом":"Yurt","юрта":"Yurt","конь":"At","лошадь":"At",
-  "овца":"Qoy","еда":"Aş","молоко":"Süt","кумыс":"Qymyz","стрела":"Oq","меч":"Qylyç",
-  "щит":"Qalqan","орда":"Ordu","сидеть":"Olur","стоять":"Tur","идти":"Bar","приходить":"Kel",
-  "дать":"Bir","видеть":"Kör","знать":"Bil","говорить":"Ayt","любить":"Seb","побеждать":"Yañ",
-  "быть":"Bol","я":"Men","ты":"Sen","он":"Ol","мы":"Biz","вы":"Siz","они":"Olar"
-};
-
-const ФОРМЫ = {
-  "сидел": "сидеть", "сидит": "сидеть", "сидят": "сидеть",
-  "шел": "идти", "идет": "идти", "идут": "идти", "иду": "идти",
-  "пришел": "приходить", "придет": "приходить", "приду": "приходить", "приходят": "приходить",
-  "стоял": "стоять", "стоит": "стоять", "стоят": "стоять",
-  "лошади": "лошадь", "лошадях": "лошадь", "лошадей": "лошадь", "лошадью": "лошадь",
-  "воины": "воин", "воинов": "воин", "воинами": "воин"
-};
-
-const ОБРАТНО = {}; for (const [k, v] of Object.entries(СЛОВАРЬ)) ОБРАТНО[v] = k;
-const ЦИФРЫ = {"0":"𐰶","1":"𐰃","2":"𐰅","3":"𐰇","4":"𐰉","5":"𐰍","6":"𐰏","7":"𐰑","8":"𐰕","9":"𐰗"};
-const ОБР_ЦИФР = {}; for (const [k, v] of Object.entries(ЦИФРЫ)) ОБР_ЦИФР[v] = k;
-
-let последнийТекст = {};
-
-function мягкоеЛи(word) {
-  const мягкие = "еиөү";
-  for (let char of word.toLowerCase()) { if (мягкие.includes(char)) return true; }
-  return false;
-}
-
-function падежОкончание(слово, падеж) {
-  const мягкое = мягкоеЛи(слово);
-  if (падеж === "местный") return мягкое ? "-te" : "-ta";
-  if (падеж === "исходный") return мягкое ? "-ten" : "-tan";
-  if (падеж === "дательный") return мягкое ? "-ke" : "-qa";
-  if (падеж === "множественное") return мягкое ? "-ler" : "-lar";
-  return "";
-}
-
-function найтиКорень(слово) {
-  if (СЛОВАРЬ[слово]) return слово;
-  if (ФОРМЫ[слово]) return ФОРМЫ[слово];
-  let w = слово.endsWith("ь") ? слово.slice(0, -1) : слово;
-  if (СЛОВАРЬ[w]) return w;
-  for (let len = 1; len <= 3; len++) {
-    if (w.length <= len) break;
-    let корень = w.slice(0, -len);
-    if (СЛОВАРЬ[корень]) return корень;
-  }
-  return null;
-}
-
-const АЛФАВИТ = [
-  { р: "𐰀", з: "А" }, { р: "𐰃", з: "И" }, { р: "𐰆", з: "О" }, { р: "𐰇", з: "У" },
-  { р: "𐰉", з: "Б" }, { р: "𐰋", з: "Бь" }, { р: "𐰑", з: "Д" }, { р: "𐰓", з: "Дь" },
-  { р: "𐰍", з: "Г" }, { р: "𐰏", з: "Гь" }, { р: "𐰴", з: "К" }, { р: "𐰜", з: "Кь" },
-  { р: "𐰞", з: "Л" }, { р: "𐰠", з: "Ль" }, { р: "𐰤", з: "Н" }, { р: "𐰨", з: "Нь" },
-  { р: "𐰺", з: "Р" }, { р: "𐰼", з: "Рь" }, { р: "𐰽", з: "С" }, { р: "𐰾", з: "Сь" },
-  { р: "𐱅", з: "Т" }, { р: "𐱃", з: "Ть" }, { р: "𐰖", з: "Й" }, { р: "𐰘", з: "Йь" },
-  { р: "𐰲", з: "Ч" }, { р: "𐰢", з: "М" }, { р: "𐰯", з: "П" }, { р: "𐱁", з: "Ш" },
-  { р: "𐰔", з: "З" }, { р: "𐰭", з: "Нг" }
+const WEATHERS = [
+  { name: "☀️ Солнечно", factor: 1.0 },
+  { name: "⛅ Облачно",  factor: 0.5 },
+  { name: "🌧️ Дождь",   factor: 0.0 },
 ];
 
-function init() {
-  const grid = document.getElementById("alphabet-grid");
-  АЛФАВИТ.forEach(b => {
-    const div = document.createElement("div"); div.className = "key";
-    div.innerHTML = `<span class="sym">${b.р}</span><span class="snd">${b.з}</span>`;
-    div.onclick = () => speakText(b.з); grid.appendChild(div);
-  });
-  const kb = document.getElementById("kb-t2r");
-  АЛФАВИТ.forEach(b => {
-    const div = document.createElement("div"); div.className = "key";
-    div.innerHTML = `<span class="sym">${b.р}</span>`;
-    div.onclick = () => { const inp = document.getElementById("input-t2r"); inp.value += b.р; speakText(b.з); };
-    kb.appendChild(div);
-  });
-}
-init();
+// Как выглядит каждая клетка и можно ли на неё ставить улей
+const TERRAIN = {
+  grass:  { icon: "",   name: "Трава",  canBuild: true },
+  flower: { icon: "🌼", name: "Цветы",  canBuild: true },
+  tree:   { icon: "🌳", name: "Дерево", canBuild: false },
+  water:  { icon: "",   name: "Пруд",   canBuild: false },
+  house:  { icon: "🏠", name: "Ваш дом", canBuild: false },
+};
 
-function switchTab(имя) {
-  for (const t of ["r2t", "t2r", "num", "alpha"]) {
-    document.getElementById("panel-" + t).classList.add("hidden");
-    document.getElementById("tab-" + t).classList.remove("active");
+let state;
+let selected = null; // номер выбранной клетки
+
+// ===== Создание карты =====
+function makeMap() {
+  const map = new Array(COLS * ROWS).fill("grass");
+  const set = (x, y, t) => {
+    if (x >= 0 && y >= 0 && x < COLS && y < ROWS) map[y * COLS + x] = t;
+  };
+
+  // Пруд: круглое пятно воды
+  const px = 1 + Math.floor(Math.random() * (COLS - 4));
+  const py = 1 + Math.floor(Math.random() * (ROWS - 4));
+  for (let y = -2; y <= 2; y++)
+    for (let x = -2; x <= 2; x++)
+      if (x * x + y * y <= 3 + Math.random() * 2) set(px + x, py + y, "water");
+
+  // Деревья: несколько рощиц
+  for (let g = 0; g < 4; g++) {
+    const gx = Math.floor(Math.random() * COLS), gy = Math.floor(Math.random() * ROWS);
+    for (let k = 0; k < 5; k++) {
+      const x = gx + Math.floor(Math.random() * 3) - 1, y = gy + Math.floor(Math.random() * 3) - 1;
+      if (map[y * COLS + x] === "grass") set(x, y, "tree");
+    }
   }
-  document.getElementById("panel-" + имя).classList.remove("hidden");
-  document.getElementById("tab-" + имя).classList.add("active");
+
+  // Цветы: поляны
+  for (let g = 0; g < 5; g++) {
+    const gx = Math.floor(Math.random() * COLS), gy = Math.floor(Math.random() * ROWS);
+    for (let k = 0; k < 7; k++) {
+      const x = gx + Math.floor(Math.random() * 5) - 2, y = gy + Math.floor(Math.random() * 5) - 2;
+      if (x >= 0 && y >= 0 && x < COLS && y < ROWS && map[y * COLS + x] === "grass") set(x, y, "flower");
+    }
+  }
+
+  // Дом внизу карты
+  set(Math.floor(COLS / 2), ROWS - 1, "house");
+  return map;
 }
 
-function перевестиР2Т() {
-  const текст = document.getElementById("input-r2t").value.toLowerCase().trim();
-  if (!текст) return;
-  
-  let words = текст.replace(/[.,!?;:()"'«»]/g, "").split(/\s+/).filter(s => s);
-  
-  let глагол = null;
-  let время = "настоящее";
-  let подлежащее = null;
-  let объект = null;
-  let обстоятельство = null;
-  let pendingПадеж = null; 
-  
-  for (let i = 0; i < words.length; i++) {
-    let w = words[i];
-    
-    if (w.endsWith("л") && ФОРМЫ[w]) время = "прошедшее";
-    if (w === "будет" || w.endsWith("ет") || w.endsWith("ит") || w === "приду") время = "будущее";
-    
-    if (w === "на" || w === "в") { pendingПадеж = "местный"; continue; }
-    if (w === "из" || w === "с") { pendingПадеж = "исходный"; continue; }
-    if (w === "к" || w === "ко") { pendingПадеж = "дательный"; continue; }
-    
-    let isPlural = false;
-    if (w.endsWith("ы") || w.endsWith("и") || w.endsWith("лар") || w.endsWith("лер")) {
-      let testW = w.replace(/ы$|и$|лар$|лер$/, "");
-      if (СЛОВАРЬ[testW] || ФОРМЫ[testW]) { w = testW; isPlural = true; }
+function newGame() {
+  return {
+    day: 1, money: 60, honey: 0, price: 3, weather: 0,
+    map: makeMap(),
+    hives: {}, // номер клетки -> { strength }
+    log: ["Вы получили участок земли. Выберите место и поставьте первый улей!"],
+  };
+}
+
+function save() {
+  try { localStorage.setItem("paseka2", JSON.stringify(state)); } catch (e) {}
+}
+function load() {
+  try {
+    const s = localStorage.getItem("paseka2");
+    if (s) return JSON.parse(s);
+  } catch (e) {}
+  return null;
+}
+function addLog(text) {
+  state.log.unshift("День " + state.day + ": " + text);
+  state.log = state.log.slice(0, 30);
+}
+
+// Сколько цветочных клеток рядом с клеткой i
+function flowersNear(i) {
+  const cx = i % COLS, cy = Math.floor(i / COLS);
+  let count = 0;
+  for (let y = cy - RADIUS; y <= cy + RADIUS; y++)
+    for (let x = cx - RADIUS; x <= cx + RADIUS; x++) {
+      if (x < 0 || y < 0 || x >= COLS || y >= ROWS) continue;
+      if (state.map[y * COLS + x] === "flower") count++;
     }
-    if (w === "воины") { w = "воин"; isPlural = true; }
-    
-    let корень = найтиКорень(w);
-    if (!корень) {
-       if (["я", "ты", "он", "мы", "вы", "они"].includes(w)) корень = w;
-       else { continue; }
-    }
-    
-    if (["сидеть", "стоять", "идти", "приходить", "дать", "видеть", "знать", "говорить", "любить", "побеждать", "быть"].includes(корень)) {
-      глагол = корень;
-    } else if (["я", "ты", "он", "мы", "вы", "они"].includes(корень)) {
-      подлежащее = корень;
-    } else if (pendingПадеж) {
-      обстоятельство = { слово: корень, падеж: pendingПадеж, множ: isPlural };
-      pendingПадеж = null;
-    } else if (!объект) {
-      объект = { слово: корень, падеж: "", множ: isPlural };
+  return count;
+}
+function isNear(i, j) {
+  const dx = Math.abs(i % COLS - j % COLS), dy = Math.abs(Math.floor(i / COLS) - Math.floor(j / COLS));
+  return dx <= RADIUS && dy <= RADIUS;
+}
+
+// Сколько мёда даёт улей в солнечный день
+function hiveYield(i) {
+  const h = state.hives[i];
+  const strength = h ? h.strength : 2;
+  return strength * 0.15 * (1 + flowersNear(i) * 0.12);
+}
+
+// ===== Действия игрока =====
+function clickTile(i) {
+  selected = (selected === i) ? null : i;
+  render();
+}
+
+function buildHive() {
+  if (selected === null) return;
+  const t = state.map[selected];
+  if (!TERRAIN[t].canBuild || state.hives[selected] || state.money < HIVE_COST) return;
+  state.money -= HIVE_COST;
+  state.hives[selected] = { strength: 2 };
+  addLog("Поставлен улей, рядом цветов: " + flowersNear(selected) + " (−" + HIVE_COST + " 💰)");
+  save(); render();
+}
+
+function feedHive() {
+  const h = state.hives[selected];
+  if (!h || state.money < FEED_COST || h.strength >= MAX_STRENGTH) return;
+  state.money -= FEED_COST;
+  h.strength = Math.min(MAX_STRENGTH, h.strength + 2);
+  addLog("Улей подкормлен сиропом, семья окрепла");
+  save(); render();
+}
+
+function sellHoney() {
+  if (state.honey <= 0) return;
+  const earned = Math.round(state.honey * state.price);
+  addLog("Продано " + state.honey.toFixed(1) + " кг мёда за " + earned + " 💰");
+  state.money += earned;
+  state.honey = 0;
+  save(); render();
+}
+
+function nextDay() {
+  const w = WEATHERS[state.weather];
+  let collected = 0;
+  for (const i in state.hives) collected += hiveYield(Number(i)) * w.factor;
+  state.honey += collected;
+
+  if (Object.keys(state.hives).length === 0) addLog("Ульев пока нет — поставьте первый на карте");
+  else if (collected > 0) addLog("Пчёлы принесли " + collected.toFixed(1) + " кг мёда");
+  else addLog("Пчёлы сидели в ульях из-за дождя");
+
+  for (const i in state.hives) {
+    const h = state.hives[i];
+    if (h.strength < MAX_STRENGTH && Math.random() < 0.5) h.strength++;
+  }
+
+  state.day++;
+  const r = Math.random();
+  state.weather = r < 0.55 ? 0 : r < 0.85 ? 1 : 2;
+  state.price = 2 + Math.floor(Math.random() * 4);
+  save(); render();
+}
+
+// ===== Отрисовка =====
+function render() {
+  document.getElementById("day").textContent = state.day;
+  document.getElementById("money").textContent = state.money;
+  document.getElementById("honey").textContent = state.honey.toFixed(1);
+  document.getElementById("price").textContent = state.price;
+  document.getElementById("weather").textContent = "Погода: " + WEATHERS[state.weather].name;
+
+  // Карта
+  const mapEl = document.getElementById("map");
+  mapEl.style.gridTemplateColumns = "repeat(" + COLS + ", 1fr)";
+  mapEl.innerHTML = "";
+  state.map.forEach((t, i) => {
+    const b = document.createElement("button");
+    const hive = state.hives[i];
+    let cls = "tile " + (hive ? "t-hive" : "t-" + t);
+    if (selected !== null && i !== selected && isNear(i, selected) && TERRAIN[state.map[selected]].canBuild) cls += " near";
+    if (i === selected) cls += " selected";
+    b.className = cls;
+    if (hive) {
+      b.innerHTML = "🐝<div class='bar'><i style='width:" + hive.strength * 10 + "%'></i></div>";
     } else {
-      обстоятельство = { слово: корень, падеж: "", множ: isPlural };
+      b.textContent = TERRAIN[t].icon;
     }
-  }
-  
-  let руны = [], транслит = [];
-  
-  // 1. Подлежащее
-  if (подлежащее) { руны.push(СЛОВАРЬ[подлежащее]); транслит.push(ТРАНСЛИТ[подлежащее]); }
-  
-  // 2. Объект
-  if (объект && СЛОВАРЬ[объект.слово]) {
-    let тТ = ТРАНСЛИТ[объект.слово], тР = СЛОВАРЬ[объект.слово];
-    if (объект.множ) {
-      let ок = падежОкончание(тТ, "множественное");
-      тТ += ок; тР += (мягкоеЛи(тТ) ? " 𐰠𐰀𐰼" : " 𐰞𐰀𐰺");
-    }
-    if (объект.падеж) {
-      let ок = падежОкончание(тТ, объект.падеж);
-      тТ += ок; тР += " " + ок.replace("-", "");
-    }
-    руны.push(тР); транслит.push(тТ);
-  }
-  
-  // 3. Обстоятельство
-  if (обстоятельство && СЛОВАРЬ[обстоятельство.слово]) {
-    let тТ = ТРАНСЛИТ[обстоятельство.слово], тР = СЛОВАРЬ[обстоятельство.слово];
-    if (обстоятельство.множ) {
-      let ок = падежОкончание(тТ, "множественное");
-      тТ += ок; тР += (мягкоеЛи(тТ) ? " 𐰠𐰀𐰼" : " 𐰞𐰀𐰺");
-    }
-    if (обстоятельство.падеж) {
-      let ок = падежОкончание(тТ, обстоятельство.падеж);
-      тТ += ок; тР += " " + ок.replace("-", "");
-    }
-    руны.push(тР); транслит.push(тТ);
-  }
-  
-  // 4. Глагол (Спряжение по лицам)
-  if (глагол) {
-    let лицо = подлежащее || "он";
-    let мягкое = мягкоеЛи(ТРАНСЛИТ[глагол]);
-    let окончаниеВремени = "";
-    
-    if (время === "прошедшее") {
-      окончаниеВремени = мягкое ? "di" : "dy";
-      if (лицо === "я") окончаниеВремени += "m";
-      if (лицо === "ты") окончаниеВремени += "ñ";
-      if (лицо === "мы") окончаниеВремени += "q";
-      if (лицо === "вы") окончаниеВремени += "ñyz";
-      if (лицо === "они") окончаниеВремени += "lar";
-    } else if (время === "будущее") {
-      окончаниеВремени = мягкое ? "er" : "ar";
-      if (лицо === "я") окончаниеВремени += " men";
-      if (лицо === "ты") окончаниеВремени += " sen";
-      if (лицо === "мы") окончаниеВремени += " biz";
-      if (лицо === "вы") окончаниеВремени += " siz";
-      if (лицо === "они") окончаниеВремени += " lar";
-    } else {
-      окончаниеВремени = мягкое ? "ür" : "ur";
-      if (лицо === "я") окончаниеВремени += " men";
-      if (лицо === "ты") окончаниеВремени += " sen";
-      if (лицо === "мы") окончаниеВремени += " biz";
-      if (лицо === "вы") окончаниеВремени += " siz";
-      if (лицо === "они") окончаниеВремени += " lar";
-    }
-    
-    let тТ = ТРАНСЛИТ[глагол] + окончаниеВремени;
-    let тР = СЛОВАРЬ[глагол] + " [" + окончаниеВремени + "]";
-    руны.push(тР); транслит.push(тТ);
-  }
-  
-  document.getElementById("res-text-r2t").textContent = "Древнетюркский (SOV):";
-  document.getElementById("res-rune-r2t").textContent = руны.join(" ");
-  document.getElementById("res-translit-r2t").textContent = "Звучит как: " + транслит.join(" ");
-  последнийТекст["res-r2t"] = транслит.join(" ");
-}
-
-function перевестиТ2Р() {
-  const текст = document.getElementById("input-t2r").value;
-  const рез = текст.split(/\s+/).filter(s => s).map(s => {
-    const ч = s.replace(/[.,!?;:()"'«»]/g, "");
-    if (/^[𐰶𐰃𐰅𐰇𐰉𐰍𐰏𐰑𐰕𐰗]+$/.test(ч)) return ч.split("").map(c => ОБР_ЦИФР[c] || "?").join("");
-    if (ОБРАТНО[ч]) return ОБРАТНО[ч];
-    return "[?" + s + "]";
+    b.onclick = () => clickTile(i);
+    mapEl.appendChild(b);
   });
-  document.getElementById("res-text-t2r").textContent = "Перевод: " + (рез.join(" ") || "—");
-  последнийТекст["res-t2r"] = рез.join(" ");
+
+  // Панель с информацией о выбранной клетке
+  const panel = document.getElementById("panel");
+  if (selected === null) {
+    panel.innerHTML = "Нажмите на любую клетку карты.<br>Улей можно поставить на траву или цветы. " +
+      "Чем больше 🌼 вокруг (подсвеченная зона), тем больше мёда.";
+  } else if (state.hives[selected]) {
+    const h = state.hives[selected];
+    panel.innerHTML = "<b>🐝 Улей</b><br>Сила семьи: " + h.strength + " / " + MAX_STRENGTH +
+      "<br>Цветов рядом: " + flowersNear(selected) +
+      "<br>Мёда в солнечный день: " + hiveYield(selected).toFixed(2) + " кг" +
+      "<button id='feedBtn'>Подкормить (" + FEED_COST + " 💰)</button>";
+    document.getElementById("feedBtn").disabled = state.money < FEED_COST || h.strength >= MAX_STRENGTH;
+    document.getElementById("feedBtn").onclick = feedHive;
+  } else {
+    const t = TERRAIN[state.map[selected]];
+    if (t.canBuild) {
+      panel.innerHTML = "<b>" + t.name + "</b><br>Цветов рядом: " + flowersNear(selected) +
+        "<br>Новый улей здесь даст ~" + hiveYield(selected).toFixed(2) + " кг в солнечный день (и больше, когда семья окрепнет)" +
+        "<button id='buildBtn'>Поставить улей (" + HIVE_COST + " 💰)</button>";
+      document.getElementById("buildBtn").disabled = state.money < HIVE_COST;
+      document.getElementById("buildBtn").onclick = buildHive;
+    } else {
+      panel.innerHTML = "<b>" + t.name + "</b><br>Здесь улей поставить нельзя.";
+    }
+  }
+
+  document.getElementById("sellBtn").disabled = state.honey <= 0;
+  document.getElementById("log").innerHTML = state.log.map(t => "<div>" + t + "</div>").join("");
 }
 
-function перевестиЧисло() {
-  const n = document.getElementById("input-num").value.trim();
-  if (!/^\d+$/.test(n)) { document.getElementById("res-rune-num").textContent = "Введите число"; return; }
-  document.getElementById("res-rune-num").textContent = число(n);
-  document.getElementById("res-translit-num").textContent = "Звучит как: " + n;
-  последнийТекст["res-num"] = n;
-}
-function число(n) { return String(n).split("").map(d => ЦИФРЫ[d] || d).join(""); }
-function озвучить(id) { const текст = последнийТекст[id]; if (!текст) { alert("Сначала сделайте перевод!"); return; } speakText(текст); }
+document.getElementById("sellBtn").onclick = sellHoney;
+document.getElementById("nextBtn").onclick = nextDay;
+document.getElementById("resetBtn").onclick = () => {
+  if (confirm("Начать заново? Прогресс пропадёт.")) {
+    state = newGame(); selected = null; save(); render();
+  }
+};
 
-function speakText(текст) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(текст);
-    utterance.lang = 'ru-RU'; utterance.rate = 0.9;
-    window.speechSynthesis.speak(utterance);
-  } else { alert("Браузер не поддерживает озвучку."); }
-}
-document.querySelectorAll('textarea, input').forEach(el => {
-  el.addEventListener('click', function() { this.focus(); });
-  el.addEventListener('touchstart', function(e) { e.preventDefault(); this.focus(); });
-});
+state = load() || newGame();
+render();
 </script>
 </body>
 </html>
