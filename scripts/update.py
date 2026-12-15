@@ -1,7 +1,7 @@
 # Собирает data.json с датами серий из TVmaze (tvmaze.com, данные CC BY-SA).
 #   python scripts/update.py             — обновить даты
 #   python scripts/update.py --discover  — ещё и подобрать новые сериалы на ближайшую неделю (auto.json)
-import json, re, sys, time, html, datetime, urllib.request, urllib.parse
+import json, os, re, sys, time, html, datetime, urllib.request, urllib.parse
 
 def get(url):
     for i in range(5):
@@ -28,7 +28,7 @@ def wget(url, params):
             with urllib.request.urlopen(req, timeout=70) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            time.sleep(max(int(e.headers.get('retry-after') or 0), 65 if e.code == 429 else 10))
+            time.sleep(min(max(int(e.headers.get('retry-after') or 0), 65 if e.code == 429 else 10), 120))
         except Exception:
             time.sleep(10 * (i + 1))
     return None
@@ -136,13 +136,16 @@ def describe(keys):
     # keys: ['tv:123', 'film:Q42'] -> {key: русское описание}. Сначала Википедия, иначе собираем из Викиданных.
     tv = [k[3:] for k in keys if k.startswith('tv:')]
     films = [k[5:] for k in keys if k.startswith('film:')]
+    kps = [k[3:] for k in keys if k.startswith('kp:')]
     parts = []
     if tv: parts.append('{ VALUES ?key { %s } ?item wdt:P8600 ?key . }' % ' '.join(f'"{x}"' for x in tv))
+    if kps: parts.append('{ VALUES ?kp { %s } ?item wdt:P2603 ?kp . BIND(CONCAT("kp", ?kp) AS ?key) }' % ' '.join(f'"{x}"' for x in kps))
     if films: parts.append('{ VALUES ?item { %s } BIND(STRAFTER(STR(?item), "entity/") AS ?key) }' % ' '.join(f'wd:{x}' for x in films))
     rows = sparql(DESC_Q % ' UNION '.join(parts)) if parts else []
     info = {}
     for b in rows:
-        k = ('tv:' if b['key']['value'].isdigit() else 'film:') + b['key']['value']
+        v = b['key']['value']
+        k = 'kp:' + v[2:] if v.startswith('kp') else ('tv:' if v.isdigit() else 'film:') + v
         info[k] = b
     titles = {urllib.parse.unquote(b['ruwiki']['value'].split('/wiki/')[1]).replace('_', ' '): k for k, b in info.items() if 'ruwiki' in b}
     ext = wiki_extracts('ru.wikipedia.org', list(titles))
@@ -167,6 +170,39 @@ def describe(keys):
         if a: parts.append('В ролях: ' + ', '.join(a) + '.')
         if len(parts) >= 2 or (parts and len(parts[0]) > 40):
             out[k] = {'text': ' '.join(parts), 'src': b['item']['value'].replace('http://', 'https://')}
+    return out
+
+MONTHS = ['JANUARY', 'FEBRUARY', 'MARCH', 'APRIL', 'MAY', 'JUNE', 'JULY', 'AUGUST', 'SEPTEMBER', 'OCTOBER', 'NOVEMBER', 'DECEMBER']
+
+def kp_premieres():
+    # Премьеры в кинотеатрах России (kinopoiskapiunofficial.tech). Ключ берётся из секрета KP_API_KEY.
+    key = os.environ.get('KP_API_KEY')
+    if not key:
+        return None
+    today = datetime.date.today()
+    lo, hi = (today - datetime.timedelta(days=14)).isoformat(), (today + datetime.timedelta(days=92)).isoformat()
+    out, seen = [], set()
+    for m in range(-1, 3):
+        y, mo = today.year + (today.month - 1 + m) // 12, (today.month - 1 + m) % 12
+        req = urllib.request.Request(f'https://kinopoiskapiunofficial.tech/api/v2.2/films/premieres?year={y}&month={MONTHS[mo]}',
+                                     headers={'X-API-KEY': key, 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                items = json.load(r).get('items', [])
+        except Exception as e:
+            print('kinopoisk error:', e); return None
+        for x in items:
+            d = x.get('premiereRu') or ''
+            if not (lo <= d <= hi) or not x.get('posterUrlPreview') or x['kinopoiskId'] in seen:
+                continue
+            seen.add(x['kinopoiskId'])
+            genres = [g['genre'] for g in x.get('genres', [])]
+            out.append({'id': f"kp-{x['kinopoiskId']}", 'kp': x['kinopoiskId'], 'title': x.get('nameRu') or x.get('nameEn'),
+                        'orig': x.get('nameEn') or '', 'type': 'Кино', 'platform': 'в кинотеатрах России', 'season': 0,
+                        'poster': x['posterUrlPreview'], 'about': '', 'ru': True, 'genres': genres[:3],
+                        'url': f"https://www.kinopoisk.ru/film/{x['kinopoiskId']}/",
+                        'eps': [{'n': 0, 'at': d + 'T09:00:00+00:00', 'nt': 1}]})
+        time.sleep(0.5)
     return out
 
 def ru_labels(tvmaze_ids):
@@ -271,10 +307,17 @@ for cfg in cfgs:
                      **({} if (e.get('airtime') or has_time) else {'nt': 1}))
                 for i, e in enumerate(eps)],
     })
-out += [m for m in load('movies.json', []) if m['eps'][0]['at'] >= cutoff]
+kp = kp_premieres()
+if kp is not None:
+    json.dump(kp, open('premieres.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+kp = [m for m in load('premieres.json', []) if m['eps'][0]['at'] >= cutoff]
+norm = lambda t: re.sub(r'[^а-яёa-z0-9]', '', (t or '').lower())
+kp_names = {norm(m['title']) for m in kp} | {norm(m['orig']) for m in kp if m['orig']}
+out += kp + [m for m in load('movies.json', []) if m['eps'][0]['at'] >= cutoff
+             and norm(m['title']) not in kp_names and norm(m['orig']) not in kp_names]
 # Описания на русском: кэш about.json, новые ищем в Википедии/Викиданных
 cache = load('about.json', {})
-need = [('film:' + x['id'][5:].upper()) if x['type'] == 'Кино' else f"tv:{x['tvmaze']}" for x in out]
+need = [f"kp:{x['kp']}" if x.get('kp') else ('film:' + x['id'][5:].upper()) if x['type'] == 'Кино' else f"tv:{x['tvmaze']}" for x in out]
 missing = [k for k in need if k not in cache or (cache[k] is None and '--discover' in sys.argv)]
 if missing:
     found = describe(missing)
