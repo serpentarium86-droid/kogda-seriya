@@ -38,6 +38,25 @@ h2.today{color:var(--acc)}
 .strip b{display:block;font-size:14px;line-height:1.25;margin-top:8px}
 .strip span{font-size:13px;color:var(--mute)}
 .strip .t{color:var(--acc);font-weight:800}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:8px 0 4px}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);font-weight:700;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+b .ru{display:inline-block;font-size:11px!important;font-weight:800;background:#16a34a;color:#fff!important;line-height:1.5;border-radius:6px;padding:1px 6px;vertical-align:2px;margin-inline-start:6px}
+.wkbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 8px}
+.wkbar .chips{margin:0}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(var(--cw,150px),1fr));touch-action:pan-x pan-y;gap:8px;overflow-x:auto;margin:0 -16px;padding:0 16px 12px;scroll-snap-type:x mandatory;scroll-padding-inline:16px}
+.col h3 i,.tc i{font-style:normal}.ds{display:none}.wk.tiny .ds{display:inline}.wk.tiny .dl,.wk.tiny .sz{display:none}.wk.tiny .tc b{font-size:11px;overflow-wrap:anywhere}.wk.tiny .tc span{font-size:10px}.wk.tiny .col h3{font-size:11px}.wk.tiny .col h3 span{font-size:10px}.wk.tiny .tc{padding:3px}.wk.tiny .col{padding:4px;gap:4px}.wk.tiny{gap:4px}
+.zoom{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.col{scroll-snap-align:start;background:var(--bg2);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:8px}
+.col h3{margin:0;font-size:14px;text-align:center;padding:6px 0;border-radius:10px;background:var(--ink);color:var(--bg)}
+.col h3 span{display:block;font-weight:600;font-size:12px;opacity:.8}
+.col.now h3{background:var(--acc);color:#fff}
+.tc{display:block;text-decoration:none;color:inherit;background:var(--bg);border-radius:10px;padding:6px;text-align:center}
+.tc .cov{width:100%;border-radius:8px}
+.tc b{display:block;font-size:14px;line-height:1.2;margin-top:6px}
+.tc span{font-size:12px;color:var(--mute)}
+.tc em{font-style:normal;color:var(--acc);font-weight:800}
+@media(min-width:1000px){.wrap.widen{max-width:1240px}}
 .mid{flex:1}
 .mid b{display:block;font-size:16px;line-height:1.25}
 .mid span{font-size:14px;color:var(--mute)}
@@ -95,10 +114,14 @@ const fake=s=>{const t=s.title.split(' '),lines=[];let cur='';for(const w of t){
 const initials=t=>t.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
 let SERIES=[];
+let dub='all',wOff=0,wMode='grid',cw=150;try{dub=localStorage.getItem('dub')||'all';wMode=localStorage.getItem('wmode')||'grid';cw=Number(localStorage.getItem('cw'))||150}catch(e){}
+const setCw=v=>{cw=Math.max(60,Math.min(240,Math.round(v)));const w=document.querySelector('.wk');if(w){w.style.setProperty('--cw',cw+'px');w.classList.toggle('tiny',cw<110)}try{localStorage.setItem('cw',cw)}catch(e){}};
+const vis=()=>SERIES.filter(s=>dub==='all'||(dub==='ru'?s.ru:!s.ru));
+const fbar=()=>`<div class="chips" role="group" aria-label="Озвучка">${[['all','Все'],['ru','С русской озвучкой'],['orig','Без озвучки']].map(([k,v])=>`<button class="chip" data-dub="${k}" aria-pressed="${dub===k}">${v}</button>`).join('')}</div>`;
 const COLORS=['#2563eb','#0891b2','#ea580c','#ca8a04','#7c3aed','#b91c1c','#db2777','#059669','#4b5563'];
 const next=s=>s.eps.find(e=>e.d>new Date());
 const aired=s=>s.eps.filter(e=>e.d<=new Date()).length;
-const all=()=>{const m=new Map();for(const s of SERIES)for(const e of s.eps){const k=s.id+day(e.d).getTime();const o=m.get(k);if(o){o.e.last=e.n}else m.set(k,{s,e:{...e}})}return [...m.values()].sort((a,b)=>a.e.d-b.e.d)};
+const all=()=>{const m=new Map();for(const s of vis())for(const e of s.eps){const k=s.id+day(e.d).getTime();const o=m.get(k);if(o){o.e.last=e.n}else m.set(k,{s,e:{...e}})}return [...m.values()].sort((a,b)=>a.e.d-b.e.d)};
 const epn=e=>e.last?`${e.n}–${e.last} серии`:`${e.n} серия`;
 const tm=e=>e.nt?'в течение дня':hm(e.d);
 
@@ -106,8 +129,8 @@ let my=[];try{my=JSON.parse(localStorage.getItem('my')||'[]')}catch(e){}
 const save=()=>{try{localStorage.setItem('my',JSON.stringify(my))}catch(e){}};
 
 const ava=s=>`<img class="cov" src="${esc(s.poster||fake(s))}" alt="Обложка: ${esc(s.title)}" loading="lazy" data-fb="${esc(s.id)}">`;
-const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${e.nt?'<small>днём</small>':hm(e.d)}</span></a>`;
-const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></span><span class="rt">${e?`${e.n} серия<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:'<small>сезон<br>завершён</small>'}</span></a>`};
+const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${e.nt?'<small>днём</small>':hm(e.d)}</span></a>`;
+const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></span><span class="rt">${e?`${e.n} серия<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:'<small>сезон<br>завершён</small>'}</span></a>`};
 const AD='<div class="ad">Здесь будет реклама</div>';
 
 function grouped(items){
@@ -126,16 +149,24 @@ const V={
     const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<=tm);
     const td=it.filter(x=>dd(x.e.d,t)===0).filter((x,i,a)=>a.findIndex(y=>y.s.id===x.s.id)===i);
     const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${e.nt?'сегодня':hm(e.d)}</span> · ${epn(e)}</span></a>`).join('')}</div>`:'';
-    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}`;
+    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${fbar()}${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}`;
   },
   week(){
-    const t=today(),end=new Date(+t+7*864e5);
-    const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<end);
-    return `<h1>Расписание на 7 дней</h1><p class="sub">С ${fmt(t)} по ${fmt(new Date(+end-864e5))}</p>${it.length?grouped(it):'<p class="empty">На этой неделе новых серий нет.</p>'}`;
+    const t=today(),mon=new Date(+t-((t.getDay()+6)%7)*864e5+wOff*7*864e5);mon.setHours(0,0,0,0);
+    const days=Array.from({length:7},(_,i)=>{const d=new Date(mon);d.setDate(d.getDate()+i);return d});
+    const end=new Date(days[6]);end.setDate(end.getDate()+1);
+    const it=all().filter(x=>x.e.d>=mon&&x.e.d<end);
+    const nav=`<div class="wkbar"><div class="chips"><button class="chip" data-w="-1" aria-label="Прошлая неделя">←</button><button class="chip" data-w="0" aria-pressed="${wOff===0}">Эта неделя</button><button class="chip" data-w="1" aria-label="Следующая неделя">→</button></div><div class="chips"><button class="chip" data-m="grid" aria-pressed="${wMode==='grid'}">Таблица</button><button class="chip" data-m="list" aria-pressed="${wMode==='list'}">Список</button></div>${wMode==='grid'?'<div class="zoom"><button class="chip" data-z="-30" aria-label="Мельче">−</button><button class="chip" data-z="30" aria-label="Крупнее">+</button><span>или сведите пальцы на таблице</span></div>':''}</div>`;
+    const head=`<h1>Расписание серий</h1><p class="sub">С ${fmt(days[0])} по ${fmt(days[6])}</p>${fbar()}${nav}`;
+    if(!it.length)return head+'<p class="empty">На этой неделе новых серий нет.</p>';
+    if(wMode==='list')return head+grouped(it);
+    const DN=['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'];
+    return head+`<div class="wk${cw<110?' tiny':''}" style="--cw:${cw}px">${days.map((d,i)=>{const items=it.filter(x=>day(x.e.d).getTime()===d.getTime());const now=d.getTime()===t.getTime();
+      return `<div class="col${now?' now':''}"><h3><i class="dl">${DN[i]}</i><i class="ds">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'][i]}</i><span>${fmt(d)}${now?', сегодня':''}</span></h3>${items.map(({s,e})=>`<a class="tc" href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span><i class="sz">${s.season} сезон · </i><em>${epn(e)}</em>${e.nt?'':'<br>'+hm(e.d)}</span></a>`).join('')||'<span class="empty" style="padding:8px;text-align:center;font-size:13px">Нет серий</span>'}</div>`}).join('')}</div>`;
   },
   all(q=''){
-    const list=SERIES.filter(s=>(s.title+' '+(s.orig||'')).toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
-    return `<h1>${q?'Поиск':'Все сериалы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
+    const list=vis().filter(s=>(s.title+' '+(s.orig||'')).toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
+    return `<h1>${q?'Поиск':'Все сериалы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${fbar()}${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
   },
   my(){
     const list=SERIES.filter(s=>my.includes(s.id));
@@ -171,13 +202,25 @@ function route(){
   else if(h.startsWith('s-'))app.innerHTML=V.show(h.slice(2));
   else app.innerHTML=(V[h]||V.today)();
   for(const a of document.querySelectorAll('#tabs a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+tab),a.getAttribute('href')==='#'+tab&&a.setAttribute('aria-current','page');
+  app.classList.toggle('widen',tab==='week'&&wMode==='grid');
   tick();
 }
 app.addEventListener('click',ev=>{
+  const z=ev.target.closest('[data-z]');if(z){setCw(cw+Number(z.dataset.z));return}
+  const c=ev.target.closest('[data-dub],[data-w],[data-m]');
+  if(c){if(c.dataset.dub){dub=c.dataset.dub;try{localStorage.setItem('dub',dub)}catch(e){}}
+    if(c.dataset.w!==undefined){wOff=c.dataset.w==='0'?0:wOff+Number(c.dataset.w)}
+    if(c.dataset.m){wMode=c.dataset.m;try{localStorage.setItem('wmode',wMode)}catch(e){}}
+    route();return}
   if(ev.target.id!=='follow')return;
   const id=location.hash.slice(3);my=my.includes(id)?my.filter(x=>x!==id):[...my,id];save();route();
 });
 document.addEventListener('error',ev=>{const im=ev.target;if(im.tagName==='IMG'&&im.dataset.fb&&!im.dataset.done){im.dataset.done=1;im.src=fake(SERIES.find(x=>x.id===im.dataset.fb))}},true);
+let pinch=null;
+const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+app.addEventListener('touchstart',ev=>{if(ev.touches.length===2&&ev.target.closest('.wk'))pinch={d:dist(ev.touches),w:cw}},{passive:true});
+app.addEventListener('touchmove',ev=>{if(pinch&&ev.touches.length===2){ev.preventDefault();setCw(pinch.w*dist(ev.touches)/pinch.d)}},{passive:false});
+app.addEventListener('touchend',ev=>{if(ev.touches.length<2)pinch=null});
 addEventListener('hashchange',()=>{q.value='';route();scrollTo(0,0)});
 q.addEventListener('input',route);
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{

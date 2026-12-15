@@ -24,7 +24,7 @@ def load(path, default):
 
 def kind(s):
     if s.get('type') == 'Animation':
-        return 'Аниме' if s.get('language') == 'Japanese' else 'Мультсериал'
+        return {'Japanese': 'Аниме', 'Chinese': 'Дунхуа'}.get(s.get('language'), 'Мультсериал')
     return 'Сериал'
 
 def ru_title(sid, fallback):
@@ -42,11 +42,13 @@ def popular_enough(s):
         return False  # ежедневные мыльные оперы и ток-шоу пропускаем
     w, lang = s.get('weight') or 0, s.get('language')
     if lang == 'Russian': return w >= 30
-    if lang == 'Japanese': return s['type'] == 'Animation' and w >= 80
+    if lang == 'Japanese': return s['type'] == 'Animation' and w >= 70
+    if lang == 'Chinese': return s['type'] == 'Animation' and w >= 60
+    if lang == 'Korean': return w >= 90
     if lang == 'English': return w >= 95
     return w >= 97
 
-def discover(manual_ids, limit=30):
+def discover(manual_ids, limit=45):
     today = datetime.date.today()
     found = {}
     for d in range(8):
@@ -55,7 +57,8 @@ def discover(manual_ids, limit=30):
                     f'https://api.tvmaze.com/schedule?country=US&date={day}',
                     f'https://api.tvmaze.com/schedule?country=GB&date={day}',
                     f'https://api.tvmaze.com/schedule?country=RU&date={day}',
-                    f'https://api.tvmaze.com/schedule?country=JP&date={day}'):
+                    f'https://api.tvmaze.com/schedule?country=JP&date={day}',
+                    f'https://api.tvmaze.com/schedule?country=CN&date={day}'):
             for e in get(url) or []:
                 s = e.get('show') or (e.get('_embedded') or {}).get('show')
                 if s and s['id'] not in manual_ids and popular_enough(s):
@@ -99,6 +102,7 @@ for cfg in cfgs:
         'type': cfg.get('type') or kind(s), 'platform': cfg.get('platform') or ch.get('name', ''),
         'season': season, 'poster': cfg.get('poster') or (s.get('image') or {}).get('medium') or '',
         'about': cfg.get('about', ''),
+        'ru': bool(cfg.get('dub')) or s.get('language') == 'Russian',
         'eps': [dict({'n': e['number'] or i + 1, 'at': e['airstamp']},
                      **({} if (e.get('airtime') or has_time) else {'nt': 1}))
                 for i, e in enumerate(eps)],
