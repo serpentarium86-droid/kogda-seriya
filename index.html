@@ -4,297 +4,214 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Когда серия</title>
-<meta name="claude:search" content="Русскоязычный сайт-прототип с датами выхода новых серий сериалов, аниме и мультсериалов. Можно посмотреть ближайшие премьеры с обратным отсчётом, недельное расписание, каталог с поиском и фильтрами, полный список эпизодов с датами и добавить сериалы в избранное. Тёмная кинотеатральная тема с яркими цветными постерами, похоже на календарь релизов или трекер сериалов.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Русскоязычный сайт с датами выхода новых серий сериалов и аниме, сделанный в первую очередь для телефона. Вкладки Сегодня, Неделя, Все сериалы и Мои показывают простой список: какой сериал, какая серия и во сколько выходит. По нажатию открывается страница сериала с обратным отсчётом и всеми сериями. Похоже на календарь релизов или ТВ-программу.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--bg2:light-dark(#f2f3f5,#181c22);--ink:light-dark(#14171c,#f1f2f4);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e1e4e8,#262c35);--acc:#ff3d64;--sup:#18b8a8;--band:#ff3d64}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--bg2:light-dark(#f3f4f6,#1b1f25);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#646b78,#9aa3b2);--line:light-dark(#e6e8ec,#272c34);--acc:#e8173f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-h1,h2,h3,.logo{font-family:Unbounded,Manrope,sans-serif;line-height:1.05;margin:0}
-h2{font-size:clamp(24px,4vw,34px);margin-bottom:20px}
-a{color:inherit}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--sup);outline-offset:2px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap;padding-block:8px}
-.logo{font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px}
-.logo i{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
-nav{display:flex;gap:4px;flex-wrap:wrap}
-nav a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--mute)}
-nav a:hover{color:var(--ink);background:var(--bg2)}
-.search{margin-inline-start:auto;flex:1 1 220px;max-width:320px}
-.search input,select{width:100%;min-height:44px;font-size:16px;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:0 14px}
-/* hero */
-.hero{background:var(--band);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);padding-block:clamp(28px,5vw,56px);align-items:center}
-.hero h1{font-size:clamp(32px,5.4vw,52px)}
-.hero p{font-size:17px;max-width:46ch;opacity:.92}
-.next{background:#0f1216;color:#f1f2f4;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.next .pst{min-height:300px;border-radius:0}
-.next .info{padding:22px;display:flex;flex-direction:column;gap:10px}
-.next .lbl{color:#ff8aa1;font-weight:700;font-size:14px}
-.next h3{font-size:clamp(20px,2.6vw,28px)}
-.cd{display:flex;gap:8px;margin-top:auto}
-.cd div{background:#1f252d;border-radius:12px;padding:10px 6px;flex:1;text-align:center}
-.cd b{display:block;font:700 clamp(22px,3vw,30px)/1 Unbounded,sans-serif}
-.cd span{font-size:13px;color:#9aa3b2}
-.btn{border:0;border-radius:12px;min-height:44px;padding:0 18px;font-weight:700;background:var(--acc);color:#fff}
-.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
-.hero .btn{background:#fff;color:#14171c}.hero .btn.ghost{background:transparent;color:#fff}
-.ad{border:2px dashed var(--line);border-radius:16px;min-height:110px;display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:16px;margin-top:32px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-/* poster */
-.pst{position:relative;border-radius:14px;aspect-ratio:2/3;display:flex;align-items:flex-end;padding:14px;color:#fff;overflow:hidden;font:700 18px/1.1 Unbounded,sans-serif}
-.pst::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 20%,rgba(255,255,255,.35) 0 18%,transparent 19%),linear-gradient(transparent 50%,rgba(0,0,0,.55))}
-.pst::after{content:attr(data-s);position:absolute;top:10px;left:10px;font:600 12px Manrope,sans-serif;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:8px}
-.pst span{position:relative}
-section{padding-block:clamp(36px,6vw,64px)}
-/* upcoming strip */
-.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.strip>*{flex:0 0 clamp(150px,18vw,190px);scroll-snap-align:start}
-.card{background:none;border:0;padding:0;text-align:start;display:flex;flex-direction:column;gap:8px}
-.card .meta{font-size:14px;color:var(--mute)}
-.card .when{font-weight:700;color:var(--acc)}
-.card b{font-size:15px;line-height:1.25}
-/* week */
-.weekhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-.weekhead h2{margin:0}
-.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
-.day{background:var(--bg2);border-radius:16px;padding:12px;min-height:160px;display:flex;flex-direction:column;gap:8px}
-.day h3{font:700 14px Manrope,sans-serif;color:var(--mute);display:flex;justify-content:space-between}
-.day.today{outline:2px solid var(--acc)}
-.day.today h3{color:var(--acc)}
-.ep{background:var(--bg);border:0;border-radius:10px;padding:8px 10px;text-align:start;border-inline-start:4px solid var(--c);font-size:14px;line-height:1.3}
-.ep small{display:block;color:var(--mute);font-size:13px}
-.empty{color:var(--mute);font-size:14px}
-@media(max-width:900px){.week{grid-template-columns:minmax(0,1fr)}.day{min-height:0}.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.next{grid-template-columns:minmax(0,1fr)}.next .pst{min-height:180px;aspect-ratio:auto}}
-/* catalog */
-.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px;margin-bottom:24px}
-@media(max-width:700px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters .chips{grid-column:1/-1}}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{min-height:44px;border-radius:12px;padding:0 14px;border:1px solid var(--line);background:none;font-weight:600}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 16px}
-.fav{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:18px;display:grid;place-items:center}
-.fav[aria-pressed=true]{background:var(--acc)}
-.cardwrap{position:relative}
-.bandsup{background:var(--sup);color:#06201d}
-.bandsup h2{color:#06201d}
-.bandsup .card .meta{color:#0b3d38}.bandsup .card .when{color:#06201d}
-.note{font-size:13px;color:var(--mute)}
-/* modal */
-dialog{border:0;border-radius:22px;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-.mhead{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:22px}
-@media(max-width:520px){.mhead{grid-template-columns:96px minmax(0,1fr)}}
-.mhead h3{font-size:clamp(20px,3vw,28px);margin-bottom:6px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-.tags span{background:var(--bg2);border-radius:8px;padding:3px 9px;font-size:13px;font-weight:600}
-.prog{height:8px;background:var(--bg2);border-radius:8px;overflow:hidden;margin:6px 0}
-.prog i{display:block;height:100%;background:var(--sup)}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:start;padding:10px 22px;border-top:1px solid var(--line)}
-th{font-size:13px;color:var(--mute);font-weight:600}
-tr.aired td{color:var(--mute)}
-tr.nx td{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:700}
-.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg2);font-size:20px}
-footer{background:#0f1216;color:#9aa3b2;padding-block:32px;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer b{color:#f1f2f4}
-@media(max-width:600px){table{font-size:13px}th,td{padding:8px 14px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Manrope,system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;height:56px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:inherit;white-space:nowrap}
+.logo b{color:var(--acc)}
+.top input{flex:1;height:40px;border-radius:20px;border:0;background:var(--bg2);padding:0 16px;font-size:16px}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;padding:10px 10px 12px;text-decoration:none;color:var(--mute);font-weight:700;border-bottom:3px solid transparent}
+.tabs a[aria-current=page]{color:var(--ink);border-color:var(--acc)}
+main{padding-bottom:40px}
+h1{font-size:26px;line-height:1.15;margin:20px 0 4px}
+.sub{color:var(--mute);margin:0 0 8px}
+h2{font-size:15px;font-weight:800;margin:24px 0 4px;color:var(--mute)}
+h2.today{color:var(--acc)}
+.item{display:flex;align-items:center;gap:12px;width:100%;padding:12px 0;border-bottom:1px solid var(--line);min-height:64px;text-decoration:none;color:inherit}
+.ava{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px}
+.cov{flex:none;width:56px;aspect-ratio:2/3;border-radius:8px;object-fit:cover;background:var(--bg2);display:block}
+.hero .cov{width:120px;border-radius:12px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 8px;margin:0 -16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none}
+.strip a{flex:0 0 132px;scroll-snap-align:start;text-decoration:none;color:inherit}
+.strip .cov{width:100%;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.strip b{display:block;font-size:14px;line-height:1.25;margin-top:8px}
+.strip span{font-size:13px;color:var(--mute)}
+.strip .t{color:var(--acc);font-weight:800}
+.mid{flex:1}
+.mid b{display:block;font-size:16px;line-height:1.25}
+.mid span{font-size:14px;color:var(--mute)}
+.rt{flex:none;text-align:end;font-weight:800}
+.rt small{display:block;font-weight:600;font-size:13px;color:var(--mute)}
+.new{color:var(--acc)}
+.empty{color:var(--mute);padding:24px 0}
+.ad{margin:20px 0;border:2px dashed var(--line);border-radius:12px;padding:20px;text-align:center;color:var(--mute);font-size:13px}
+/* series page */
+.back{display:inline-flex;align-items:center;gap:6px;margin-top:14px;min-height:44px;font-weight:700;color:var(--mute);text-decoration:none}
+.hero{display:flex;gap:16px;align-items:flex-end;margin-top:4px}
+.hero .ava{width:72px;height:72px;font-size:24px;border-radius:16px}
+.hero h1{margin:0 0 4px}
+.box{background:var(--bg2);border-radius:16px;padding:16px;margin:18px 0}
+.box .lbl{font-size:14px;color:var(--mute)}
+.box .big{font-size:22px;font-weight:800;line-height:1.2;margin:2px 0 12px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.cd div{background:var(--bg);border-radius:10px;padding:8px 0}
+.cd b{display:block;font-size:24px;line-height:1.1}
+.cd span{font-size:13px;color:var(--mute)}
+.btn{width:100%;min-height:48px;border-radius:12px;background:var(--acc);color:#fff;font-weight:800;text-align:center;margin-top:12px}
+.btn.on{background:var(--bg);color:var(--ink);border:2px solid var(--line)}
+.eps .item{min-height:52px;padding:10px 0}
+.eps .done{color:var(--mute)}
+.eps .nx{font-weight:800;color:var(--acc)}
+.desc{margin:0}
+.note{font-size:13px;color:var(--mute);margin-top:24px}
+footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="wrap bar">
-<a class="logo" href="#top"><i>▶</i>Когда серия</a>
-<nav><a href="#soon">Скоро</a><a href="#week">Расписание</a><a href="#catalog">Каталог</a><a href="#favs">Избранное</a></nav>
-<label class="search"><input id="q" type="search" placeholder="Найти сериал…" aria-label="Поиск сериала"></label>
+<header><div class="wrap">
+<div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Поиск сериала" aria-label="Поиск сериала"></div>
+<nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все сериалы</a><a href="#my">Мои</a></nav>
 </div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">Когда серия · даты выхода серий. Время московское. Сейчас на сайте демонстрационные данные.</div></footer>
 
-<main id="top">
-<div class="hero"><div class="wrap">
-<div>
-<h1>Даты выхода новых серий без догадок</h1>
-<p>Точные даты и время выхода каждой серии, обратный отсчёт до премьеры и расписание на неделю. Добавьте сериалы в избранное, чтобы видеть только свои.</p>
-<div class="row"><a class="btn" href="#week" style="display:inline-grid;place-items:center;text-decoration:none">Расписание недели</a><a class="btn ghost" href="#catalog" style="display:inline-grid;place-items:center;text-decoration:none">Все сериалы</a></div>
-</div>
-<div class="next" id="next"></div>
-</div></div>
-
-<section id="soon"><div class="wrap">
-<h2>Ближайшие серии</h2>
-<div class="strip" id="strip"></div>
-<div class="ad">Место для рекламного баннера (РСЯ или AdSense)</div>
-</div></section>
-
-<section id="week" style="background:var(--bg2)"><div class="wrap">
-<div class="weekhead"><h2 id="wtitle">Расписание</h2>
-<div class="row"><button class="chip" id="wprev" aria-label="Предыдущая неделя">←</button><button class="chip" id="wnow">Эта неделя</button><button class="chip" id="wnext" aria-label="Следующая неделя">→</button></div></div>
-<div class="week" id="weekgrid"></div>
-</div></section>
-
-<section id="catalog"><div class="wrap">
-<h2>Каталог</h2>
-<div class="filters">
-<div class="chips" id="types"></div>
-<select id="fplat" aria-label="Платформа"></select>
-<select id="fgenre" aria-label="Жанр"></select>
-<select id="fsort" aria-label="Сортировка"><option value="next">Сначала ближайшие</option><option value="az">По алфавиту</option><option value="new">Новые сезоны</option></select>
-</div>
-<div class="grid" id="grid"></div>
-<div class="ad">Место для рекламного блока в каталоге</div>
-<p class="note" style="margin-top:24px">Сериалы и даты на этой странице демонстрационные: так будет выглядеть сайт с настоящими данными.</p>
-</div></section>
-
-<section id="favs" class="bandsup"><div class="wrap">
-<h2>Избранное</h2>
-<div class="strip" id="favstrip"></div>
-</div></section>
-</main>
-
-<footer><div class="wrap"><div><b>Когда серия</b> · даты выхода серий сериалов, аниме и мультсериалов</div><div>Время указано по Москве</div></div></footer>
-
-<dialog id="dlg"></dialog>
+<script>
+/* =====================================================
+   ДАННЫЕ. Чтобы добавить сериал, скопируйте любой блок {...}
+   и поменяйте значения.
+   start  — дата выхода 1-й серии сезона (ГГГГ-ММ-ДД)
+   every  — через сколько дней выходит следующая серия
+            (7 = раз в неделю, 0 = все серии в один день)
+   count  — сколько серий в сезоне
+   time   — время выхода по Москве
+   poster — обложка: ссылка на картинку или файл из папки
+            posters, например 'posters/kod-dostupa.jpg'.
+            Если не указать, нарисуется обложка с названием.
+   dates  — (необязательно) точные даты серий списком,
+            если график неровный: ['2026-12-01','2026-12-09']
+   ===================================================== */
+const SERIES = [
+  {id:'kod-dostupa', title:'Код доступа', season:1, type:'Сериал', platform:'Okko', start:'2026-12-12', every:7, count:10, time:'21:00', color:'#2563eb', about:'Хакер-самоучка находит уязвимость в системе крупного банка и становится мишенью для всех сторон.'},
+  {id:'severnyj-veter', title:'Северный ветер', season:2, type:'Сериал', platform:'Кинопоиск', start:'2026-11-24', every:7, count:8, time:'20:00', color:'#0891b2', about:'Семья смотрителей маяка хранит тайну затонувшего судна.'},
+  {id:'lisya-tropa', title:'Лисья тропа', season:3, type:'Аниме', platform:'Crunchyroll', start:'2026-11-03', every:7, count:12, time:'17:30', color:'#ea580c', about:'Юная лиса-оборотень ищет дорогу домой через мир духов.'},
+  {id:'dom-na-sadovoj', title:'Дом на Садовой', season:4, type:'Сериал', platform:'Start', start:'2026-12-01', every:3.5, count:16, time:'19:00', color:'#ca8a04', about:'Соседи по коммуналке в центре Москвы и их бытовые войны. Новые серии дважды в неделю.'},
+  {id:'orbita', title:'Орбита', season:1, type:'Сериал', platform:'Netflix', start:'2026-12-20', every:0, count:8, time:'10:00', color:'#7c3aed', about:'Экипаж станции на орбите Юпитера теряет связь с Землёй. Все серии выходят в один день.'},
+  {id:'zheleznaya-korona', title:'Железная корона', season:3, type:'Сериал', platform:'HBO', start:'2026-12-08', every:7, count:8, time:'04:00', color:'#b91c1c', about:'Борьба великих домов за трон продолжается.'},
+  {id:'shkola-magov', title:'Школа магов', season:1, type:'Аниме', platform:'Wink', start:'2026-12-17', every:7, count:12, time:'17:00', color:'#db2777', about:'Первокурсник без магического дара поступает в академию волшебства.'},
+  {id:'skoraya', title:'Скорая', season:6, type:'Сериал', platform:'Первый', start:'2026-10-27', every:3.5, count:24, time:'21:00', color:'#dc2626', about:'Будни бригады скорой помощи в мегаполисе.'},
+  {id:'ten-klana', title:'Тень клана', season:4, type:'Аниме', platform:'Crunchyroll', start:'2026-10-20', every:7, count:13, time:'19:30', color:'#4b5563', about:'Последний ниндзя клана Тени выходит на охоту за предателями.'},
+  {id:'sad-kamnej', title:'Сад камней', season:2, type:'Сериал', platform:'Apple TV', start:'2026-12-27', every:7, count:10, time:'05:00', color:'#059669', about:'Японский архитектор переезжает в Исландию и строит дом, который меняет жизнь деревни.'},
+  {id:'tihie-vody', title:'Тихие воды', season:1, type:'Сериал', platform:'Кинопоиск', start:'2027-01-04', every:7, count:6, time:'20:00', color:'#0369a1', about:'Дайвер находит на дне озера машину, пропавшую двадцать лет назад.'},
+  {id:'kapitan-kot', title:'Капитан Кот', season:5, type:'Мультсериал', platform:'Иви', start:'2026-11-17', every:7, count:26, time:'09:00', color:'#d97706', about:'Кот-мореплаватель и его команда ищут сокровища. Для всей семьи.'}
+];
+</script>
 
 <script>
 {
-const T={s:'Сериал',a:'Аниме',m:'Мультсериал'};
-// demo data: start = days from today for episode 1, step = days between episodes
-const S=[
-['sever','Северный ветер','s','Кинопоиск','Драма',2,8,-21,7,'20:00',350,'Семья смотрителей маяка хранит тайну затонувшего судна. Второй сезон начинается через год после шторма.'],
-['koder','Код доступа','s','Okko','Триллер',1,10,-3,7,'21:00',210,'Хакер-самоучка находит уязвимость в системе крупного банка и становится мишенью для всех сторон.'],
-['lis','Лисья тропа','a','Crunchyroll','Фэнтези',3,12,-42,7,'17:30',25,'Юная лиса-оборотень ищет дорогу домой через мир духов. Третий сезон закрывает арку горного храма.'],
-['dom','Дом на Садовой','s','Start','Комедия',4,16,-14,3.5,'19:00',45,'Соседи по коммуналке в центре Москвы и их бесконечные бытовые войны. Новые серии дважды в неделю.'],
-['orbita','Орбита','s','Netflix','Фантастика',1,8,5,0,'10:00',265,'Экипаж станции на орбите Юпитера теряет связь с Землёй. Все серии сезона выходят в один день.'],
-['meha','Стальные сердца','a','Crunchyroll','Экшен',2,24,-70,7,'18:00',0,'Пилоты гигантских роботов защищают последний город на побережье.'],
-['kot','Капитан Кот','m','Иви','Приключения',5,26,-28,7,'09:00',40,'Кот-мореплаватель и его команда исследуют острова в поисках сокровищ. Для всей семьи.'],
-['sled','Следователь Громова','s','НТВ','Детектив',3,20,-35,1.75,'21:20',190,'Майор Громова расследует самые запутанные дела Петербурга.'],
-['korona','Железная корона','s','HBO','Фэнтези',3,8,-7,7,'04:00',15,'Борьба великих домов за трон продолжается. Третий сезон возвращает драконов.'],
-['shkola','Школа магов','a','Wink','Фэнтези',1,12,2,7,'17:00',290,'Первокурсник без магического дара поступает в престижную академию волшебства.'],
-['sad','Сад камней','s','Apple TV','Драма',2,10,12,7,'05:00',150,'Японский архитектор переезжает в Исландию и строит дом, который меняет жизнь деревни.'],
-['robo','Робокоманда','m','Disney+','Комедия',2,20,-10,7,'10:00',195,'Компания маленьких роботов чинит всё подряд в огромном городе.'],
-['tihie','Тихие воды','s','Кинопоиск','Триллер',1,6,20,7,'20:00',230,'Дайвер находит на дне озера машину, пропавшую двадцать лет назад.'],
-['ninja','Тень клана','a','Crunchyroll','Экшен',4,13,-56,7,'19:30',330,'Последний ниндзя клана Тени выходит на охоту за предателями.'],
-['vrachi','Скорая','s','Первый','Драма',6,24,-49,3.5,'21:00',5,'Будни бригады скорой помощи в мегаполисе. Шестой сезон.'],
-['planeta','Планета снов','m','Netflix','Фантастика',1,10,30,0,'11:00',300,'Девочка попадает в мир, построенный из её собственных снов.']
-].map(([id,t,type,plat,genre,season,n,start,step,time,hue,desc])=>({id,t,type,plat,genre,season,n,start,step,time,hue,desc}));
-
-const day0=new Date();day0.setHours(0,0,0,0);
-const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+Math.floor(n));return x};
-for(const s of S){
-  const [h,m]=s.time.split(':').map(Number);
-  s.eps=Array.from({length:s.n},(_,i)=>{const d=addD(day0,s.start+i*s.step);d.setHours(h,m,0,0);return{no:i+1,d}});
-}
-const now=()=>new Date();
-const nextEp=s=>s.eps.find(e=>e.d>now());
-const aired=s=>s.eps.filter(e=>e.d<=now()).length;
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MON=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
-const WD=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
-const WDL=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const WD=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const parse=(s,t)=>{const [y,m,d]=s.split('-').map(Number),[h,mi]=(t||'00:00').split(':').map(Number);return new Date(y,m-1,d,h,mi)};
+const day=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
+const today=()=>day(new Date());
+const dd=(a,b)=>Math.round((day(a)-day(b))/864e5);
 const fmt=d=>`${d.getDate()} ${MON[d.getMonth()]}`;
-const hm=d=>d.toTimeString().slice(0,5);
-const rel=d=>{const a=new Date(d);a.setHours(0,0,0,0);const n=Math.round((a-day0)/864e5);return n===0?'Сегодня':n===1?'Завтра':n===-1?'Вчера':n>1&&n<7?WDL[d.getDay()][0].toUpperCase()+WDL[d.getDay()].slice(1):fmt(d)};
-const color=s=>`hsl(${s.hue} 70% 45%)`;
-const poster=(s,extra='')=>`<div class="pst ${extra}" data-s="${esc(s.season)} сезон" style="background:linear-gradient(160deg,hsl(${s.hue} 75% 55%),hsl(${(s.hue+40)%360} 65% 25%))"><span>${esc(s.t)}</span></div>`;
+const hm=d=>`${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+const when=d=>{const n=dd(d,today());return n===0?'Сегодня':n===1?'Завтра':n===-1?'Вчера':`${fmt(d)}, ${WD[d.getDay()]}`};
+const fake=s=>{const t=s.title.split(' '),lines=[];let cur='';for(const w of t){if((cur+' '+w).trim().length>10){if(cur)lines.push(cur);cur=w}else cur=(cur+' '+w).trim()}lines.push(cur);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300"><defs><linearGradient id="g" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="${s.color}"/><stop offset="1" stop-color="#0b0d10"/></linearGradient></defs><rect width="200" height="300" fill="url(#g)"/><circle cx="150" cy="70" r="46" fill="#fff" opacity=".18"/><circle cx="40" cy="150" r="80" fill="#000" opacity=".12"/>${lines.map((l,i)=>`<text x="16" y="${250-(lines.length-1-i)*26}" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="24" fill="#fff">${esc(l)}</text>`).join('')}<text x="16" y="282" font-family="Manrope,Arial,sans-serif" font-size="13" fill="#fff" opacity=".75">${s.season} сезон</text></svg>`;
+  return 'data:image/svg+xml,'+encodeURIComponent(svg)};
+const initials=t=>t.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
-let favs=[];try{favs=JSON.parse(localStorage.getItem('favs')||'[]')}catch(e){}
-const saveFavs=()=>{try{localStorage.setItem('favs',JSON.stringify(favs))}catch(e){}};
-const isFav=id=>favs.includes(id);
-
-const card=(s,showFav=true)=>{const e=nextEp(s);return `<div class="cardwrap">${showFav?`<button class="fav" data-fav="${s.id}" aria-pressed="${isFav(s.id)}" aria-label="В избранное">${isFav(s.id)?'♥':'♡'}</button>`:''}<button class="card" data-open="${s.id}">${poster(s)}<b>${esc(s.t)}</b><span class="meta">${e?`<span class="when">${rel(e.d)}, ${hm(e.d)}</span> · ${e.no} серия`:'Сезон завершён'}</span></button></div>`};
-
-// hero next
-const upcoming=()=>S.flatMap(s=>s.eps.filter(e=>e.d>now()).map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
-let hero;
-function renderHero(){
-  hero=upcoming()[0];if(!hero)return;
-  const {s,e}=hero;
-  document.getElementById('next').innerHTML=`${poster(s)}<div class="info"><span class="lbl">Следующая премьера</span><h3>${esc(s.t)}</h3><div>${esc(s.season)} сезон, ${e.no} серия · ${esc(s.plat)}</div><div style="color:#9aa3b2">${rel(e.d)}, ${fmt(e.d)} в ${hm(e.d)}</div><div class="cd" id="cd"></div><button class="btn" data-open="${s.id}">Все серии</button></div>`;
-  tick();
+for(const s of SERIES){
+  const list=s.dates?s.dates:Array.from({length:s.count},(_,i)=>{const d=parse(s.start);d.setDate(d.getDate()+Math.floor(i*s.every));return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`});
+  s.eps=list.map((x,i)=>({n:i+1,d:parse(x,s.time)}));
+  s.count=s.eps.length;
 }
+const next=s=>s.eps.find(e=>e.d>new Date());
+const aired=s=>s.eps.filter(e=>e.d<=new Date()).length;
+const all=()=>SERIES.flatMap(s=>s.eps.map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
+
+let my=[];try{my=JSON.parse(localStorage.getItem('my')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('my',JSON.stringify(my))}catch(e){}};
+
+const ava=s=>`<img class="cov" src="${esc(s.poster||fake(s))}" alt="Обложка: ${esc(s.title)}" loading="lazy" data-fb="${esc(s.id)}">`;
+const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон, ${e.n} серия${e.n===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${hm(e.d)}</span></a>`;
+const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></span><span class="rt">${e?`${e.n} серия<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:'<small>сезон<br>завершён</small>'}</span></a>`};
+const AD='<div class="ad">Здесь будет реклама</div>';
+
+function grouped(items){
+  let out='',last='',k=0;
+  for(const it of items){
+    const key=day(it.e.d).getTime();
+    if(key!==last){last=key;const isT=dd(it.e.d,today())===0;out+=`<h2 class="${isT?'today':''}">${when(it.e.d)}${dd(it.e.d,today())<2?', '+fmt(it.e.d):''}</h2>`;if(++k===3)out+=AD}
+    out+=epRow(it);
+  }
+  return out;
+}
+
+const V={
+  today(){
+    const t=today(),tm=new Date(+t+864e5);
+    const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<=tm);
+    const td=it.filter(x=>dd(x.e.d,t)===0);
+    const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${hm(e.d)}</span> · ${e.n} серия</span></a>`).join('')}</div>`:'';
+    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Новые серии по московскому времени</p>${strip}${it.length?grouped(it):'<p class="empty">Сегодня и завтра новых серий нет. Загляните во вкладку «Неделя».</p>'}`;
+  },
+  week(){
+    const t=today(),end=new Date(+t+7*864e5);
+    const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<end);
+    return `<h1>Расписание на 7 дней</h1><p class="sub">С ${fmt(t)} по ${fmt(new Date(+end-864e5))}</p>${it.length?grouped(it):'<p class="empty">На этой неделе новых серий нет.</p>'}`;
+  },
+  all(q=''){
+    const list=SERIES.filter(s=>s.title.toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
+    return `<h1>${q?'Поиск':'Все сериалы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
+  },
+  my(){
+    const list=SERIES.filter(s=>my.includes(s.id));
+    return `<h1>Мои сериалы</h1><p class="sub">Сериалы, на которые вы нажали «Слежу»</p>${list.map(showRow).join('')||'<p class="empty">Пока пусто. Откройте любой сериал и нажмите «Слежу за сериалом».</p>'}`;
+  },
+  show(id){
+    const s=SERIES.find(x=>x.id===id);if(!s)return V.today();
+    const e=next(s),a=aired(s),on=my.includes(s.id);
+    return `<a class="back" href="#today">← Назад</a>
+<div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1><span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
+<div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)} в ${hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
+<button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button></div>
+<p class="desc">${esc(s.about)}</p>
+<h2>Все серии · вышло ${a} из ${s.count}</h2>
+<div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+', '+hm(x.d)}</small></span></div>`}).join('')}</div>
+${AD}`;
+  }
+};
+
+const app=document.getElementById('app'),q=document.getElementById('q');
 function tick(){
-  const el=document.getElementById('cd');if(!el||!hero)return;
-  let t=Math.max(0,hero.e.d-now());if(t===0){renderHero();renderAll();return}
+  const el=document.getElementById('cd');if(!el)return;
+  const t=Math.max(0,+el.dataset.t-Date.now());
   const p=[Math.floor(t/864e5),Math.floor(t/36e5)%24,Math.floor(t/6e4)%60,Math.floor(t/1e3)%60];
-  el.innerHTML=p.map((v,i)=>`<div><b>${String(v).padStart(2,'0')}</b><span>${['дн','ч','мин','сек'][i]}</span></div>`).join('');
+  el.innerHTML=p.map((v,i)=>`<div><b>${v}</b><span>${['дн','ч','мин','сек'][i]}</span></div>`).join('');
 }
 setInterval(tick,1000);
-
-function renderStrip(){
-  const seen=new Set(),list=[];
-  for(const u of upcoming()){if(!seen.has(u.s.id)){seen.add(u.s.id);list.push(u.s)}if(list.length>=10)break}
-  document.getElementById('strip').innerHTML=list.map(s=>card(s)).join('');
+function route(){
+  const h=location.hash.slice(1)||'today';
+  const qs=q.value.trim().toLowerCase();
+  let tab=h.startsWith('s-')?'':h;
+  if(qs){app.innerHTML=V.all(qs);tab='all'}
+  else if(h.startsWith('s-'))app.innerHTML=V.show(h.slice(2));
+  else app.innerHTML=(V[h]||V.today)();
+  for(const a of document.querySelectorAll('#tabs a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+tab),a.getAttribute('href')==='#'+tab&&a.setAttribute('aria-current','page');
+  tick();
 }
-
-// week
-let wOff=0;
-function renderWeek(){
-  const mon=addD(day0,-((day0.getDay()+6)%7)+wOff*7);
-  const sun=addD(mon,6);
-  document.getElementById('wtitle').textContent=`Расписание: ${fmt(mon)} – ${fmt(sun)}`;
-  const days=Array.from({length:7},(_,i)=>addD(mon,i));
-  document.getElementById('weekgrid').innerHTML=days.map(d=>{
-    const items=S.flatMap(s=>s.eps.filter(e=>e.d.toDateString()===d.toDateString()).map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
-    const today=d.getTime()===day0.getTime();
-    return `<div class="day${today?' today':''}"><h3><span>${WD[d.getDay()]}, ${d.getDate()}</span>${today?'<span>сегодня</span>':''}</h3>${items.length?items.map(({s,e})=>`<button class="ep" style="--c:${color(s)}" data-open="${s.id}">${esc(s.t)}<small>${hm(e.d)} · S${s.season}E${e.no}</small></button>`).join(''):'<span class="empty">Нет серий</span>'}</div>`;
-  }).join('');
-}
-document.getElementById('wprev').onclick=()=>{wOff--;renderWeek()};
-document.getElementById('wnext').onclick=()=>{wOff++;renderWeek()};
-document.getElementById('wnow').onclick=()=>{wOff=0;renderWeek()};
-
-// catalog
-let fType='';
-const types=[['','Все'],...Object.entries(T)];
-const uniq=k=>[...new Set(S.map(s=>s[k]))].sort((a,b)=>a.localeCompare(b,'ru'));
-document.getElementById('fplat').innerHTML='<option value="">Все платформы</option>'+uniq('plat').map(p=>`<option>${esc(p)}</option>`).join('');
-document.getElementById('fgenre').innerHTML='<option value="">Все жанры</option>'+uniq('genre').map(p=>`<option>${esc(p)}</option>`).join('');
-function renderTypes(){document.getElementById('types').innerHTML=types.map(([k,v])=>`<button class="chip" data-type="${k}" aria-pressed="${fType===k}">${({'':'Все',s:'Сериалы',a:'Аниме',m:'Мультсериалы'})[k]}</button>`).join('')}
-function renderGrid(){
-  const q=document.getElementById('q').value.trim().toLowerCase();
-  const p=document.getElementById('fplat').value,g=document.getElementById('fgenre').value,so=document.getElementById('fsort').value;
-  let list=S.filter(s=>(!fType||s.type===fType)&&(!p||s.plat===p)&&(!g||s.genre===g)&&(!q||s.t.toLowerCase().includes(q)));
-  const nx=s=>nextEp(s)?.d??Infinity;
-  list.sort(so==='az'?(a,b)=>a.t.localeCompare(b.t,'ru'):so==='new'?(a,b)=>a.season-b.season||nx(a)-nx(b):(a,b)=>nx(a)-nx(b));
-  document.getElementById('grid').innerHTML=list.length?list.map(s=>card(s)).join(''):'<p class="empty">Ничего не нашлось. Попробуйте другое название или сбросьте фильтры.</p>';
-}
-document.getElementById('types').addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;fType=b.dataset.type;renderTypes();renderGrid()});
-['fplat','fgenre','fsort'].forEach(id=>document.getElementById(id).onchange=renderGrid);
-document.getElementById('q').addEventListener('input',()=>{renderGrid();if(document.getElementById('q').value)document.getElementById('catalog').scrollIntoView()});
-
-function renderFavs(){
-  const list=S.filter(s=>isFav(s.id));
-  document.getElementById('favstrip').innerHTML=list.length?list.map(s=>card(s)).join(''):'<p style="margin:0">Нажмите ♡ на постере, и сериал появится здесь вместе с датой следующей серии.</p>';
-}
-
-// modal
-const dlg=document.getElementById('dlg');
-function openShow(id){
-  const s=S.find(x=>x.id===id);if(!s)return;
-  const e=nextEp(s),a=aired(s);
-  dlg.innerHTML=`<button class="x" id="x" aria-label="Закрыть">✕</button><div class="mhead">${poster(s)}<div><h3>${esc(s.t)}</h3><div class="tags"><span>${T[s.type]}</span><span>${esc(s.genre)}</span><span>${esc(s.plat)}</span><span>${s.season} сезон</span></div><p style="margin:0 0 10px">${esc(s.desc)}</p><div class="prog"><i style="width:${a/s.n*100}%"></i></div><div class="note">Вышло ${a} из ${s.n} серий${e?` · следующая ${rel(e.d).toLowerCase()} в ${hm(e.d)}`:''}</div><div class="row" style="margin-top:12px"><button class="btn" data-fav="${s.id}" aria-pressed="${isFav(s.id)}">${isFav(s.id)?'♥ В избранном':'♡ В избранное'}</button></div></div></div>
-  <div style="max-height:45vh;overflow:auto"><table><thead><tr><th>Серия</th><th>Дата</th><th>Время</th><th>Статус</th></tr></thead><tbody>${s.eps.map(x=>`<tr class="${x.d<=now()?'aired':''}${e&&x.no===e.no?' nx':''}"><td>${x.no} серия</td><td>${fmt(x.d)} ${x.d.getFullYear()}, ${WD[x.d.getDay()].toLowerCase()}</td><td>${hm(x.d)}</td><td>${x.d<=now()?'Вышла':e&&x.no===e.no?'Следующая':'Ожидается'}</td></tr>`).join('')}</tbody></table></div>`;
-  dlg.showModal();
-  document.getElementById('x').onclick=()=>dlg.close();
-}
-dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-
-document.addEventListener('click',e=>{
-  const f=e.target.closest('[data-fav]');
-  if(f){const id=f.dataset.fav;favs=isFav(id)?favs.filter(x=>x!==id):[...favs,id];saveFavs();renderAll();if(dlg.open)openShow(id);return}
-  const o=e.target.closest('[data-open]');if(o)openShow(o.dataset.open);
+app.addEventListener('click',ev=>{
+  if(ev.target.id!=='follow')return;
+  const id=location.hash.slice(3);my=my.includes(id)?my.filter(x=>x!==id):[...my,id];save();route();
 });
-
-function renderAll(){renderStrip();renderGrid();renderFavs()}
-renderHero();renderTypes();renderWeek();renderAll();
+document.addEventListener('error',ev=>{const im=ev.target;if(im.tagName==='IMG'&&im.dataset.fb&&!im.dataset.done){im.dataset.done=1;im.src=fake(SERIES.find(x=>x.id===im.dataset.fb))}},true);
+addEventListener('hashchange',()=>{q.value='';route();scrollTo(0,0)});
+q.addEventListener('input',route);
+route();
 }
 </script>
 </body>
