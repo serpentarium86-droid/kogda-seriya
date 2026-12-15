@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Когда серия</title>
-<meta name="claude:search" content="Русскоязычный сайт с датами выхода новых серий сериалов и аниме, сделанный в первую очередь для телефона. Вкладки Сегодня, Неделя, Все сериалы и Мои показывают простой список: какой сериал, какая серия и во сколько выходит. По нажатию открывается страница сериала с обратным отсчётом и всеми сериями. Похоже на календарь релизов или ТВ-программу.">
+<meta name="claude:search" content="Русскоязычный сайт с датами выхода новых серий популярных сериалов и аниме, сделанный в первую очередь для телефона. Вкладки Сегодня, Неделя, Все сериалы и Мои показывают простой список: какой сериал, какая серия и во сколько выходит. По нажатию открывается страница сериала с обратным отсчётом и всеми сериями. Похоже на календарь релизов или ТВ-программу.">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--bg2:light-dark(#f3f4f6,#1b1f25);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#646b78,#9aa3b2);--line:light-dark(#e6e8ec,#272c34);--acc:#e8173f}
@@ -73,39 +73,9 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
 <div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Поиск сериала" aria-label="Поиск сериала"></div>
 <nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все сериалы</a><a href="#my">Мои</a></nav>
 </div></header>
-<main class="wrap" id="app"></main>
-<footer><div class="wrap">Когда серия · даты выхода серий. Время московское. Сейчас на сайте демонстрационные данные.</div></footer>
+<main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
+<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные о сериях: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA).<span id="upd"></span></div></footer>
 
-<script>
-/* =====================================================
-   ДАННЫЕ. Чтобы добавить сериал, скопируйте любой блок {...}
-   и поменяйте значения.
-   start  — дата выхода 1-й серии сезона (ГГГГ-ММ-ДД)
-   every  — через сколько дней выходит следующая серия
-            (7 = раз в неделю, 0 = все серии в один день)
-   count  — сколько серий в сезоне
-   time   — время выхода по Москве
-   poster — обложка: ссылка на картинку или файл из папки
-            posters, например 'posters/kod-dostupa.jpg'.
-            Если не указать, нарисуется обложка с названием.
-   dates  — (необязательно) точные даты серий списком,
-            если график неровный: ['2026-12-01','2026-12-09']
-   ===================================================== */
-const SERIES = [
-  {id:'kod-dostupa', title:'Код доступа', season:1, type:'Сериал', platform:'Okko', start:'2026-12-12', every:7, count:10, time:'21:00', color:'#2563eb', about:'Хакер-самоучка находит уязвимость в системе крупного банка и становится мишенью для всех сторон.'},
-  {id:'severnyj-veter', title:'Северный ветер', season:2, type:'Сериал', platform:'Кинопоиск', start:'2026-11-24', every:7, count:8, time:'20:00', color:'#0891b2', about:'Семья смотрителей маяка хранит тайну затонувшего судна.'},
-  {id:'lisya-tropa', title:'Лисья тропа', season:3, type:'Аниме', platform:'Crunchyroll', start:'2026-11-03', every:7, count:12, time:'17:30', color:'#ea580c', about:'Юная лиса-оборотень ищет дорогу домой через мир духов.'},
-  {id:'dom-na-sadovoj', title:'Дом на Садовой', season:4, type:'Сериал', platform:'Start', start:'2026-12-01', every:3.5, count:16, time:'19:00', color:'#ca8a04', about:'Соседи по коммуналке в центре Москвы и их бытовые войны. Новые серии дважды в неделю.'},
-  {id:'orbita', title:'Орбита', season:1, type:'Сериал', platform:'Netflix', start:'2026-12-20', every:0, count:8, time:'10:00', color:'#7c3aed', about:'Экипаж станции на орбите Юпитера теряет связь с Землёй. Все серии выходят в один день.'},
-  {id:'zheleznaya-korona', title:'Железная корона', season:3, type:'Сериал', platform:'HBO', start:'2026-12-08', every:7, count:8, time:'04:00', color:'#b91c1c', about:'Борьба великих домов за трон продолжается.'},
-  {id:'shkola-magov', title:'Школа магов', season:1, type:'Аниме', platform:'Wink', start:'2026-12-17', every:7, count:12, time:'17:00', color:'#db2777', about:'Первокурсник без магического дара поступает в академию волшебства.'},
-  {id:'skoraya', title:'Скорая', season:6, type:'Сериал', platform:'Первый', start:'2026-10-27', every:3.5, count:24, time:'21:00', color:'#dc2626', about:'Будни бригады скорой помощи в мегаполисе.'},
-  {id:'ten-klana', title:'Тень клана', season:4, type:'Аниме', platform:'Crunchyroll', start:'2026-10-20', every:7, count:13, time:'19:30', color:'#4b5563', about:'Последний ниндзя клана Тени выходит на охоту за предателями.'},
-  {id:'sad-kamnej', title:'Сад камней', season:2, type:'Сериал', platform:'Apple TV', start:'2026-12-27', every:7, count:10, time:'05:00', color:'#059669', about:'Японский архитектор переезжает в Исландию и строит дом, который меняет жизнь деревни.'},
-  {id:'tihie-vody', title:'Тихие воды', season:1, type:'Сериал', platform:'Кинопоиск', start:'2027-01-04', every:7, count:6, time:'20:00', color:'#0369a1', about:'Дайвер находит на дне озера машину, пропавшую двадцать лет назад.'},
-  {id:'kapitan-kot', title:'Капитан Кот', season:5, type:'Мультсериал', platform:'Иви', start:'2026-11-17', every:7, count:26, time:'09:00', color:'#d97706', about:'Кот-мореплаватель и его команда ищут сокровища. Для всей семьи.'}
-];
-</script>
 
 <script>
 {
@@ -124,20 +94,19 @@ const fake=s=>{const t=s.title.split(' '),lines=[];let cur='';for(const w of t){
   return 'data:image/svg+xml,'+encodeURIComponent(svg)};
 const initials=t=>t.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
-for(const s of SERIES){
-  const list=s.dates?s.dates:Array.from({length:s.count},(_,i)=>{const d=parse(s.start);d.setDate(d.getDate()+Math.floor(i*s.every));return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`});
-  s.eps=list.map((x,i)=>({n:i+1,d:parse(x,s.time)}));
-  s.count=s.eps.length;
-}
+let SERIES=[];
+const COLORS=['#2563eb','#0891b2','#ea580c','#ca8a04','#7c3aed','#b91c1c','#db2777','#059669','#4b5563'];
 const next=s=>s.eps.find(e=>e.d>new Date());
 const aired=s=>s.eps.filter(e=>e.d<=new Date()).length;
-const all=()=>SERIES.flatMap(s=>s.eps.map(e=>({s,e}))).sort((a,b)=>a.e.d-b.e.d);
+const all=()=>{const m=new Map();for(const s of SERIES)for(const e of s.eps){const k=s.id+day(e.d).getTime();const o=m.get(k);if(o){o.e.last=e.n}else m.set(k,{s,e:{...e}})}return [...m.values()].sort((a,b)=>a.e.d-b.e.d)};
+const epn=e=>e.last?`${e.n}–${e.last} серии`:`${e.n} серия`;
+const tm=e=>e.nt?'в течение дня':hm(e.d);
 
 let my=[];try{my=JSON.parse(localStorage.getItem('my')||'[]')}catch(e){}
 const save=()=>{try{localStorage.setItem('my',JSON.stringify(my))}catch(e){}};
 
 const ava=s=>`<img class="cov" src="${esc(s.poster||fake(s))}" alt="Обложка: ${esc(s.title)}" loading="lazy" data-fb="${esc(s.id)}">`;
-const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон, ${e.n} серия${e.n===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${hm(e.d)}</span></a>`;
+const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}</span></span><span class="rt">${e.nt?'<small>днём</small>':hm(e.d)}</span></a>`;
 const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}</b><span>${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></span><span class="rt">${e?`${e.n} серия<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:'<small>сезон<br>завершён</small>'}</span></a>`};
 const AD='<div class="ad">Здесь будет реклама</div>';
 
@@ -155,9 +124,9 @@ const V={
   today(){
     const t=today(),tm=new Date(+t+864e5);
     const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<=tm);
-    const td=it.filter(x=>dd(x.e.d,t)===0);
-    const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${hm(e.d)}</span> · ${e.n} серия</span></a>`).join('')}</div>`:'';
-    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Новые серии по московскому времени</p>${strip}${it.length?grouped(it):'<p class="empty">Сегодня и завтра новых серий нет. Загляните во вкладку «Неделя».</p>'}`;
+    const td=it.filter(x=>dd(x.e.d,t)===0).filter((x,i,a)=>a.findIndex(y=>y.s.id===x.s.id)===i);
+    const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${e.nt?'сегодня':hm(e.d)}</span> · ${epn(e)}</span></a>`).join('')}</div>`:'';
+    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}`;
   },
   week(){
     const t=today(),end=new Date(+t+7*864e5);
@@ -165,7 +134,7 @@ const V={
     return `<h1>Расписание на 7 дней</h1><p class="sub">С ${fmt(t)} по ${fmt(new Date(+end-864e5))}</p>${it.length?grouped(it):'<p class="empty">На этой неделе новых серий нет.</p>'}`;
   },
   all(q=''){
-    const list=SERIES.filter(s=>s.title.toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
+    const list=SERIES.filter(s=>(s.title+' '+(s.orig||'')).toLowerCase().includes(q)).sort((a,b)=>(next(a)?.d??Infinity)-(next(b)?.d??Infinity));
     return `<h1>${q?'Поиск':'Все сериалы'}</h1><p class="sub">${q?`По запросу «${esc(q)}» найдено: ${list.length}`:'Сначала те, у которых серия выходит раньше'}</p>${list.map(showRow).join('')||'<p class="empty">Ничего не нашлось. Проверьте название.</p>'}`;
   },
   my(){
@@ -176,12 +145,12 @@ const V={
     const s=SERIES.find(x=>x.id===id);if(!s)return V.today();
     const e=next(s),a=aired(s),on=my.includes(s.id);
     return `<a class="back" href="#today">← Назад</a>
-<div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1><span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
-<div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)} в ${hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
+<div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
+<div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)}${e.nt?'':' в '+hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
 <button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button></div>
 <p class="desc">${esc(s.about)}</p>
 <h2>Все серии · вышло ${a} из ${s.count}</h2>
-<div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+', '+hm(x.d)}</small></span></div>`}).join('')}</div>
+<div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+(x.nt?'':', '+hm(x.d))}</small></span></div>`}).join('')}</div>
 ${AD}`;
   }
 };
@@ -211,7 +180,11 @@ app.addEventListener('click',ev=>{
 document.addEventListener('error',ev=>{const im=ev.target;if(im.tagName==='IMG'&&im.dataset.fb&&!im.dataset.done){im.dataset.done=1;im.src=fake(SERIES.find(x=>x.id===im.dataset.fb))}},true);
 addEventListener('hashchange',()=>{q.value='';route();scrollTo(0,0)});
 q.addEventListener('input',route);
-route();
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  SERIES=d.series.map((x,i)=>({...x,color:COLORS[i%COLORS.length],eps:x.eps.map(e=>{const d=new Date(e.at);if(e.nt){const m=new Date(d.toLocaleString('en-US',{timeZone:'Europe/Moscow'}));m.setHours(12,0,0,0);return{n:e.n,d:m,nt:1}}return{n:e.n,d}}),count:x.eps.length}));
+  const u=new Date(d.updated);document.getElementById('upd').textContent=` Обновлено: ${fmt(u)}, ${hm(u)}.`;
+  route();
+}).catch(()=>{app.innerHTML='<p class="empty">Не удалось загрузить расписание. Обновите страницу.</p>'});
 }
 </script>
 </body>
