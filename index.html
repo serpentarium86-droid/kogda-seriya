@@ -39,7 +39,8 @@ h2.today{color:var(--acc)}
 .strip span{font-size:13px;color:var(--mute)}
 .strip .t{color:var(--acc);font-weight:800}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:8px 0 4px}
-.chip{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);font-weight:700;font-size:14px}
+.chip{flex:none;min-height:40px;padding:0 12px;border-radius:20px;border:1px solid var(--line);font-weight:700;font-size:14px}
+.chips+.chips .chip{min-height:34px;font-size:13px;font-weight:600}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 b .ru{display:inline-block;font-size:11px!important;font-weight:800;background:#16a34a;color:#fff!important;line-height:1.5;border-radius:6px;padding:1px 6px;vertical-align:2px;margin-inline-start:6px}
 .wkbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 8px}
@@ -114,10 +115,12 @@ const fake=s=>{const t=s.title.split(' '),lines=[];let cur='';for(const w of t){
 const initials=t=>t.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
 let SERIES=[];
-let dub='all',wOff=0,wMode='grid',cw=150;try{dub=localStorage.getItem('dub')||'all';wMode=localStorage.getItem('wmode')||'grid';cw=Number(localStorage.getItem('cw'))||150}catch(e){}
+let typ='all',dub='all',wOff=0,wMode='grid',cw=150;try{typ=localStorage.getItem('typ')||'all';dub=localStorage.getItem('dub')||'all';wMode=localStorage.getItem('wmode')||'grid';cw=Number(localStorage.getItem('cw'))||150}catch(e){}
 const setCw=v=>{cw=Math.max(60,Math.min(240,Math.round(v)));const w=document.querySelector('.wk');if(w){w.style.setProperty('--cw',cw+'px');w.classList.toggle('tiny',cw<110)}try{localStorage.setItem('cw',cw)}catch(e){}};
-const vis=()=>SERIES.filter(s=>dub==='all'||(dub==='ru'?s.ru:!s.ru));
-const fbar=()=>`<div class="chips" role="group" aria-label="Озвучка">${[['all','Все'],['ru','С русской озвучкой'],['orig','Без озвучки']].map(([k,v])=>`<button class="chip" data-dub="${k}" aria-pressed="${dub===k}">${v}</button>`).join('')}</div>`;
+const TYP={all:'Все',show:'Сериалы',cartoon:'Мультсериалы',anime:'Аниме'};
+const tkey=s=>s.type==='Аниме'||s.type==='Дунхуа'?'anime':s.type==='Мультсериал'?'cartoon':'show';
+const vis=()=>SERIES.filter(s=>(dub==='all'||(dub==='ru'?s.ru:!s.ru))&&(typ==='all'||tkey(s)===typ));
+const fbar=()=>`<div class="chips" role="group" aria-label="Тип">${Object.entries(TYP).map(([k,v])=>`<button class="chip" data-typ="${k}" aria-pressed="${typ===k}">${v}</button>`).join('')}</div><div class="chips" role="group" aria-label="Озвучка">${[['all','Любая озвучка'],['ru','С русской озвучкой'],['orig','Без озвучки']].map(([k,v])=>`<button class="chip" data-dub="${k}" aria-pressed="${dub===k}">${v}</button>`).join('')}</div>`;
 const COLORS=['#2563eb','#0891b2','#ea580c','#ca8a04','#7c3aed','#b91c1c','#db2777','#059669','#4b5563'];
 const next=s=>s.eps.find(e=>e.d>new Date());
 const aired=s=>s.eps.filter(e=>e.d<=new Date()).length;
@@ -207,8 +210,9 @@ function route(){
 }
 app.addEventListener('click',ev=>{
   const z=ev.target.closest('[data-z]');if(z){setCw(cw+Number(z.dataset.z));return}
-  const c=ev.target.closest('[data-dub],[data-w],[data-m]');
-  if(c){if(c.dataset.dub){dub=c.dataset.dub;try{localStorage.setItem('dub',dub)}catch(e){}}
+  const c=ev.target.closest('[data-dub],[data-w],[data-m],[data-typ]');
+  if(c){if(c.dataset.typ){typ=c.dataset.typ;try{localStorage.setItem('typ',typ)}catch(e){}}
+    if(c.dataset.dub){dub=c.dataset.dub;try{localStorage.setItem('dub',dub)}catch(e){}}
     if(c.dataset.w!==undefined){wOff=c.dataset.w==='0'?0:wOff+Number(c.dataset.w)}
     if(c.dataset.m){wMode=c.dataset.m;try{localStorage.setItem('wmode',wMode)}catch(e){}}
     route();return}
