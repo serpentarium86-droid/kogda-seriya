@@ -464,31 +464,6 @@
   ]
  },
  {
-  "id": "kp-11823383",
-  "kp": 11823383,
-  "title": "Чернила",
-  "orig": "Ink",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "триллер",
-   "драма",
-   "биография"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11823383/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-10T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-1313392",
   "kp": 1313392,
   "title": "Ноябрь 63",
@@ -505,6 +480,31 @@
    "биография"
   ],
   "url": "https://www.kinopoisk.ru/film/1313392/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-10T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11823383",
+  "kp": 11823383,
+  "title": "Чернила",
+  "orig": "Ink",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "биография"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11823383/",
   "eps": [
    {
     "n": 0,
@@ -2020,31 +2020,6 @@
    "криминал"
   ],
   "url": "https://www.kinopoisk.ru/film/11095475/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-10001295",
-  "kp": 10001295,
-  "title": "Фантомас. Новый мир",
-  "orig": "Fantomas",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10001295.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "боевик",
-   "триллер",
-   "криминал"
-  ],
-  "url": "https://www.kinopoisk.ru/film/10001295/",
   "eps": [
    {
     "n": 0,
