@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:29:54Z",
+ "updated": "2026-12-16T23:39:09Z",
  "series": [
   {
    "id": "harry-potter",
@@ -1678,10 +1678,6 @@
    "eps": [
     {
      "n": 1,
-     "at": "2026-12-17T20:00:00+00:00"
-    },
-    {
-     "n": 2,
      "at": "2027-01-02T21:10:00+00:00"
     }
    ]
@@ -7186,6 +7182,31 @@
     "ужасы"
    ],
    "url": "https://www.kinopoisk.ru/film/11024790/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-10283188",
+   "kp": 10283188,
+   "title": "Исчезнувший",
+   "orig": "Silnakwon",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10283188.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "фантастика"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10283188/",
    "eps": [
     {
      "n": 0,
