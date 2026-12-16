@@ -464,31 +464,6 @@
   ]
  },
  {
-  "id": "kp-1313392",
-  "kp": 1313392,
-  "title": "Ноябрь 63",
-  "orig": "November 1963",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "триллер",
-   "криминал",
-   "биография"
-  ],
-  "url": "https://www.kinopoisk.ru/film/1313392/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-10T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-11823383",
   "kp": 11823383,
   "title": "Чернила",
@@ -505,6 +480,31 @@
    "биография"
   ],
   "url": "https://www.kinopoisk.ru/film/11823383/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-10T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-1313392",
+  "kp": 1313392,
+  "title": "Ноябрь 63",
+  "orig": "November 1963",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "криминал",
+   "биография"
+  ],
+  "url": "https://www.kinopoisk.ru/film/1313392/",
   "eps": [
    {
     "n": 0,

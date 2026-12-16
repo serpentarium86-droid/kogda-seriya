@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:25:28Z",
+ "updated": "2026-12-16T16:29:54Z",
  "series": [
   {
    "id": "harry-potter",
@@ -4790,31 +4790,6 @@
    ]
   },
   {
-   "id": "kp-1313392",
-   "kp": 1313392,
-   "title": "Ноябрь 63",
-   "orig": "November 1963",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "криминал",
-    "биография"
-   ],
-   "url": "https://www.kinopoisk.ru/film/1313392/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-11823383",
    "kp": 11823383,
    "title": "Чернила",
@@ -4839,6 +4814,31 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%BB%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-1313392",
+   "kp": 1313392,
+   "title": "Ноябрь 63",
+   "orig": "November 1963",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "криминал",
+    "биография"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1313392/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-10T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
   },
   {
    "id": "kp-8073694",
@@ -7368,26 +7368,6 @@
    "about_src": "https://www.wikidata.org/entity/Q128809323"
   },
   {
-   "id": "film-q129998561",
-   "title": "Человек с мешком",
-   "orig": "The Man with the Bag",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg",
-   "about": "Фильм Адама Шенкмана (2026). Жанр: комедийный боевик, рождественский фильм. Режиссёр: Адам Шенкман. В ролях: Арнольд Шварцнеггер, Джейн Краковски, Кен Джонг, Алан Ритчсон.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%81_%D0%BC%D0%B5%D1%88%D0%BA%D0%BE%D0%BC",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-02T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q129998561"
-  },
-  {
    "id": "film-q131101064",
    "title": "Ледниковый период: Точка кипения",
    "orig": "Ice Age: Boiling Point",
@@ -7426,26 +7406,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q131381634"
-  },
-  {
-   "id": "film-q135825188",
-   "title": "Отечество",
-   "orig": "Fatherland",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Fatherland_poster.jpeg",
-   "about": "Фильм Павла Павликовского 2026 года. Жанр: драматический фильм, биографический фильм. Режиссёр: Павел Павликовский. В ролях: Девид Штрисов, Вальдемар Кобус, Тео Требс, Сандра Хюллер.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%B5%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-02T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q135825188"
   },
   {
    "id": "film-q136108814",
@@ -7526,26 +7486,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q134480207"
-  },
-  {
-   "id": "film-q134548431",
-   "title": "Чёрный шар",
-   "orig": "La bola negra",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
-   "about": "«Чёрный шар» — драматический фильм режиссёров Хавьера Кальво и Хавьера Амбросси, снятый по сценарию, написанному ими совместно с Альберто Конехеро. Картина вдохновлена одноимённым незавершенным произведением Федерико Гарсиа Лорки и пьесой Конехеро «Тёмный камень» (исп.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-02T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
    "id": "film-q135001892",
@@ -7786,26 +7726,6 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82%21"
-  },
-  {
-   "id": "film-q137356269",
-   "title": "Бадди",
-   "orig": "Buddy",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/4/4d/Buddy_%282026_film%29_poster.jpg",
-   "about": "Фильм Каспера Келли (2026). Жанр: чёрный юмор, фильм ужасов, слэшер. Режиссёр: Каспер Келли. В ролях: Майкл Шеннон, Тофер Грейс, Паттон Освальт, Кристин Милиоти.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%B4%D0%B8_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-02T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q137356269"
   },
   {
    "id": "film-q137612975",
