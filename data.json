@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:57:39Z",
+ "updated": "2026-12-17T12:06:56Z",
  "series": [
   {
    "id": "harry-potter",
@@ -4317,328 +4317,6 @@
    "about_src": "https://www.wikidata.org/entity/Q107015978"
   },
   {
-   "id": "kp-621",
-   "kp": 621,
-   "title": "Дневник Бриджит Джонс",
-   "orig": "Bridget Jones's Diary",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/621.jpg",
-   "about": "«Дневни́к Бри́джит Джонс» — британский фильм 2001 года, экранизация одноимённой книги Хелен Филдинг. Успех фильма положил начало серии фильмов, в рамках которой вышло три продолжения: «Бриджит Джонс: Грани разумного», «Бриджит Джонс 3», «Бриджит Джонс.",
-   "ru": true,
-   "genres": [
-    "мелодрама",
-    "комедия"
-   ],
-   "url": "https://www.kinopoisk.ru/film/621/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA_%D0%91%D1%80%D0%B8%D0%B4%D0%B6%D0%B8%D1%82_%D0%94%D0%B6%D0%BE%D0%BD%D1%81_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
-  },
-  {
-   "id": "kp-324206",
-   "kp": 324206,
-   "title": "Щелкунчик и Крысиный король",
-   "orig": "The Nutcracker",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/324206.jpg",
-   "about": "«Щелкунчик и Крысиный Король» — художественный фильм в формате 3D режиссёра Андрея Кончаловского по мотивам одноимённой сказки Э. Т. А. Гофмана и балета П. И. Чайковского «Щелкунчик», с участием Эль Фэннинг, Нейтана Лейна, Фрэнсис де ла Тур и Джона Туртурро. Премьера фильма в США состоялась 24 ноября 2010 года, а в России — 1 января следующего года.",
-   "ru": true,
-   "genres": [
-    "фэнтези",
-    "боевик",
-    "семейный"
-   ],
-   "url": "https://www.kinopoisk.ru/film/324206/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA_%D0%B8_%D0%9A%D1%80%D1%8B%D1%81%D0%B8%D0%BD%D1%8B%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C"
-  },
-  {
-   "id": "kp-628328",
-   "kp": 628328,
-   "title": "Ведьмин лес",
-   "orig": "Wildwood",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/628328.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "мультфильм",
-    "фэнтези",
-    "приключения"
-   ],
-   "url": "https://www.kinopoisk.ru/film/628328/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-12082237",
-   "kp": 12082237,
-   "title": "Очень сказочные дела",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12082237.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "комедия",
-    "фэнтези"
-   ],
-   "url": "https://www.kinopoisk.ru/film/12082237/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-5367673",
-   "kp": 5367673,
-   "title": "Гнев улья",
-   "orig": "The Rivals of Amziah King",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5367673.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "комедия",
-    "детектив"
-   ],
-   "url": "https://www.kinopoisk.ru/film/5367673/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-9403071",
-   "kp": 9403071,
-   "title": "Вершина",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9403071.jpg",
-   "about": "«Вершина» — российский социально-драматический фильм режиссёра Юрия Быкова. Премьера картины состоялась 26 ноября 2026 года в Москве, а её выход в широкой прокат — 3 декабря.",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "драма"
-   ],
-   "url": "https://www.kinopoisk.ru/film/9403071/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%2C_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%29"
-  },
-  {
-   "id": "kp-5203758",
-   "kp": 5203758,
-   "title": "Сказочные выходные",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5203758.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "комедия",
-    "фэнтези",
-    "приключения"
-   ],
-   "url": "https://www.kinopoisk.ru/film/5203758/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-13482500",
-   "kp": 13482500,
-   "title": "Мазерати",
-   "orig": "Maserati: The Brothers",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13482500.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "биография",
-    "спорт"
-   ],
-   "url": "https://www.kinopoisk.ru/film/13482500/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-8168841",
-   "kp": 8168841,
-   "title": "Дива",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8168841.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "фэнтези"
-   ],
-   "url": "https://www.kinopoisk.ru/film/8168841/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-11930134",
-   "kp": 11930134,
-   "title": "Исчезновение",
-   "orig": "El deshielo",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11930134.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "драма",
-    "детектив"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11930134/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-11397963",
-   "kp": 11397963,
-   "title": "К брату через Мексику",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11397963.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "триллер",
-    "криминал"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11397963/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-7790099",
-   "kp": 7790099,
-   "title": "Женщина в черном. Восставшая",
-   "orig": "Tenung",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7790099.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы"
-   ],
-   "url": "https://www.kinopoisk.ru/film/7790099/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-15017038",
-   "kp": 15017038,
-   "title": "Тайная комната и чудо света",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15017038.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "мультфильм",
-    "фэнтези",
-    "приключения"
-   ],
-   "url": "https://www.kinopoisk.ru/film/15017038/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-15562209",
    "kp": 15562209,
    "title": "Итха",
@@ -5347,6 +5025,31 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B1%D1%8E%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
   },
   {
+   "id": "kp-15694306",
+   "kp": 15694306,
+   "title": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15694306.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "фэнтези",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15694306/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-26T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
    "id": "kp-77355",
    "kp": 77355,
    "title": "Анжелика, маркиза ангелов",
@@ -5559,6 +5262,31 @@
     {
      "n": 0,
      "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15433441",
+   "kp": 15433441,
+   "title": "Грузовички: Новогоднее приключение",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15433441.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15433441/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-04T09:00:00+00:00",
      "nt": 1
     }
    ]
@@ -7263,29 +6991,6 @@
    ]
   },
   {
-   "id": "kp-15521852",
-   "kp": 15521852,
-   "title": "Подводный патруль: Остров приключений",
-   "orig": "Qian Ting Zong Dong Yuan: Mao Xian Dao",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "мультфильм"
-   ],
-   "url": "https://www.kinopoisk.ru/film/15521852/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-25T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-15534331",
    "kp": 15534331,
    "title": "Список грехов",
@@ -7300,6 +7005,29 @@
     "драма"
    ],
    "url": "https://www.kinopoisk.ru/film/15534331/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15521852",
+   "kp": 15521852,
+   "title": "Подводный патруль: Остров приключений",
+   "orig": "Qian Ting Zong Dong Yuan: Mao Xian Dao",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15521852/",
    "eps": [
     {
      "n": 0,
@@ -7549,26 +7277,6 @@
    "about_src": "https://www.wikidata.org/entity/Q135321335"
   },
   {
-   "id": "film-q131382798",
-   "title": "Царь царей",
-   "orig": "The King of Kings",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/3/31/The_King_of_Kings_posters.jpg",
-   "about": "Американский мультфильм (2025). Жанр: христианский фильм.",
-   "ru": false,
-   "url": "https://en.wikipedia.org/wiki/The_King_of_Kings_(2025_film)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q131382798"
-  },
-  {
    "id": "film-q131853471",
    "title": "Оборотень",
    "orig": "",
@@ -7609,26 +7317,6 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9"
   },
   {
-   "id": "film-q134184074",
-   "title": "Параллельные истории",
-   "orig": "Parallel Tales",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Parallel-tales-2026.jpg",
-   "about": "«Параллельные истории» — французская драма 2026 года режиссёра Асгара Фархади по его же сценарию, частично основанному на «Декалог 6». Главные роли в фильме исполнили Изабель Юппер, Виржини Эфира и Венсан Кассель.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8"
-  },
-  {
    "id": "film-q137722359",
    "title": "Эльсинор",
    "orig": "Elsinore",
@@ -7647,26 +7335,6 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BE%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
-  },
-  {
-   "id": "film-q139042812",
-   "title": "Тусовщик",
-   "orig": "Club Kid",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
-   "about": "«Тусовщик» — американский комедийно-драматический фильм 2026 года, сценаристом, режиссёром и исполнителем главной роли которого выступил Джордан Фёрстман; это его режиссёрский дебют в полнометражном кино. В фильме также снимались Кара Делевинь, Кирби Хауэлл-Баптист, Коллин Кэмп, Вики Пеппердин, Найджил Уайт, Эльдар Искендеров, Saturn Risin9, Мисс Бенни, Аляска Райли, Диего Кальва и Реджи Абсолом.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-03T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA"
   },
   {
    "id": "film-q140743054",

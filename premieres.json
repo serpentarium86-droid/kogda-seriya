@@ -1021,6 +1021,31 @@
   ]
  },
  {
+  "id": "kp-15694306",
+  "kp": 15694306,
+  "title": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15694306.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "фэнтези",
+   "приключения"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15694306/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-26T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-77355",
   "kp": 77355,
   "title": "Анжелика, маркиза ангелов",
@@ -1232,6 +1257,31 @@
    {
     "n": 0,
     "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-15433441",
+  "kp": 15433441,
+  "title": "Грузовички: Новогоднее приключение",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15433441.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "приключения",
+   "семейный"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15433441/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-04T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -2925,29 +2975,6 @@
   ]
  },
  {
-  "id": "kp-15521852",
-  "kp": 15521852,
-  "title": "Подводный патруль: Остров приключений",
-  "orig": "Qian Ting Zong Dong Yuan: Mao Xian Dao",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "мультфильм"
-  ],
-  "url": "https://www.kinopoisk.ru/film/15521852/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-15534331",
   "kp": 15534331,
   "title": "Список грехов",
@@ -2962,6 +2989,29 @@
    "драма"
   ],
   "url": "https://www.kinopoisk.ru/film/15534331/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-15521852",
+  "kp": 15521852,
+  "title": "Подводный патруль: Остров приключений",
+  "orig": "Qian Ting Zong Dong Yuan: Mao Xian Dao",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мультфильм"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15521852/",
   "eps": [
    {
     "n": 0,
