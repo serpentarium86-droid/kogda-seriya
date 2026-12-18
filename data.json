@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:08:57Z",
+ "updated": "2026-12-18T21:27:01Z",
  "series": [
   {
    "id": "harry-potter",
@@ -7038,6 +7038,31 @@
     "ужасы"
    ],
    "url": "https://www.kinopoisk.ru/film/13585181/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14557169",
+   "kp": 14557169,
+   "title": "Спутнички",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14557169.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14557169/",
    "eps": [
     {
      "n": 0,
