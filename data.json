@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:18:18Z",
+ "updated": "2026-12-18T11:47:26Z",
  "series": [
   {
    "id": "harry-potter",
@@ -803,6 +803,56 @@
     {
      "n": 16,
      "at": "2026-12-18T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 17,
+     "at": "2026-12-21T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 18,
+     "at": "2026-12-21T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 19,
+     "at": "2026-12-22T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 20,
+     "at": "2026-12-22T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 21,
+     "at": "2026-12-23T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 22,
+     "at": "2026-12-23T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 23,
+     "at": "2026-12-24T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 24,
+     "at": "2026-12-24T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 25,
+     "at": "2026-12-25T00:00:00+00:00",
+     "nt": 1
+    },
+    {
+     "n": 26,
+     "at": "2026-12-25T00:00:00+00:00",
      "nt": 1
     }
    ]
@@ -1677,7 +1727,7 @@
    "ru": false,
    "eps": [
     {
-     "n": 1,
+     "n": 2,
      "at": "2027-01-02T21:10:00+00:00"
     }
    ]
@@ -4321,31 +4371,6 @@
    "about_src": "https://www.wikidata.org/entity/Q107015978"
   },
   {
-   "id": "kp-15562209",
-   "kp": 15562209,
-   "title": "Итха",
-   "orig": "Eetha",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15562209.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "биография",
-    "музыка"
-   ],
-   "url": "https://www.kinopoisk.ru/film/15562209/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-14778008",
    "kp": 14778008,
    "title": "TheatreHD: Дядя Ваня",
@@ -6241,29 +6266,6 @@
    ]
   },
   {
-   "id": "kp-15308920",
-   "kp": 15308920,
-   "title": "Один танец",
-   "orig": "Wandansu",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "музыка"
-   ],
-   "url": "https://www.kinopoisk.ru/film/15308920/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-15604396",
    "kp": 15604396,
    "title": "Леди Баг и Супер-Кот. Возвращение",
@@ -6280,6 +6282,29 @@
     "семейный"
    ],
    "url": "https://www.kinopoisk.ru/film/15604396/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15308920",
+   "kp": 15308920,
+   "title": "Один танец",
+   "orig": "Wandansu",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15308920/",
    "eps": [
     {
      "n": 0,
@@ -7081,26 +7106,6 @@
    "about_src": "https://www.wikidata.org/entity/Q124714245"
   },
   {
-   "id": "film-q126722991",
-   "title": "Рэй Ганн",
-   "orig": "Ray Gunn",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
-   "about": "Мультфильм Брэда Бёрда (2026). Жанр: научно-фантастический фильм, неонуар. Режиссёр: Брэд Бёрд.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8D%D0%B9_%D0%93%D0%B0%D0%BD%D0%BD",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q126722991"
-  },
-  {
    "id": "film-q128809323",
    "title": "Angry Birds в кино 3",
    "orig": "The Angry Birds Movie 3",
@@ -7139,46 +7144,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q131101064"
-  },
-  {
-   "id": "film-q131381634",
-   "title": "Галеристка",
-   "orig": "The Gallerist",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/The_Gallerist_poster.jpg",
-   "about": "Фильм Кэти Янь (2026). Жанр: фильм-триллер, чёрная комедия. Режиссёр: Кэти Янь. В ролях: Натали Портман, Кэтрин Зета-Джонс, Зак Галифианакис, Даниэль Брюль.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%BA%D0%B0",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q131381634"
-  },
-  {
-   "id": "film-q136108814",
-   "title": "Жестокая ночь 2",
-   "orig": "Violent Night 2",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/a/a2/Violent_Night_2_poster.jpeg",
-   "about": "Фильм Томми Вирколы (2026). Жанр: комедийный боевик, рождественский фильм. Режиссёр: Томми Виркола. В ролях: Кристен Белл, Джо Пантолиано, Джаред Харрис, Даниэла Мелшиор.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D1%81%D1%82%D0%BE%D0%BA%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C_2",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q136108814"
   },
   {
    "id": "film-q136163095",
@@ -7399,26 +7364,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q136458718"
-  },
-  {
-   "id": "film-q136706560",
-   "title": "Бегемот!",
-   "orig": "Behemoth!",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/9/95/Behemoth%21_poster.jpg",
-   "about": "«Бегемот!» — американский комедийно-драматический фильм 2026 года, снятый режиссёром Тони Гилроем по собственному сценарию. Главные роли исполнили: Педро Паскаль, Оливия Уайлд, Ева Виктор и Уилл Арнетт.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82!",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-04T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82%21"
   },
   {
    "id": "film-q137612975",

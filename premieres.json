@@ -1905,29 +1905,6 @@
   ]
  },
  {
-  "id": "kp-15308920",
-  "kp": 15308920,
-  "title": "Один танец",
-  "orig": "Wandansu",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "музыка"
-  ],
-  "url": "https://www.kinopoisk.ru/film/15308920/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-15604396",
   "kp": 15604396,
   "title": "Леди Баг и Супер-Кот. Возвращение",
@@ -1944,6 +1921,29 @@
    "семейный"
   ],
   "url": "https://www.kinopoisk.ru/film/15604396/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-15308920",
+  "kp": 15308920,
+  "title": "Один танец",
+  "orig": "Wandansu",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "музыка"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15308920/",
   "eps": [
    {
     "n": 0,
