@@ -1,30 +1,5 @@
 [
  {
-  "id": "kp-15562209",
-  "kp": 15562209,
-  "title": "Итха",
-  "orig": "Eetha",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15562209.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "драма",
-   "биография",
-   "музыка"
-  ],
-  "url": "https://www.kinopoisk.ru/film/15562209/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-14778008",
   "kp": 14778008,
   "title": "TheatreHD: Дядя Ваня",
