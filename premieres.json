@@ -1641,29 +1641,6 @@
   ]
  },
  {
-  "id": "kp-14087331",
-  "kp": 14087331,
-  "title": "Паранормальное явление. Исчезнувшие",
-  "orig": "Cat Cam",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "ужасы"
-  ],
-  "url": "https://www.kinopoisk.ru/film/14087331/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-28T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-12120183",
   "kp": 12120183,
   "title": "Голос русалки",
@@ -1678,6 +1655,29 @@
    "драма"
   ],
   "url": "https://www.kinopoisk.ru/film/12120183/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-14087331",
+  "kp": 14087331,
+  "title": "Паранормальное явление. Исчезнувшие",
+  "orig": "Cat Cam",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/14087331/",
   "eps": [
    {
     "n": 0,
