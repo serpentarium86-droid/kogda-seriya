@@ -120,31 +120,6 @@
   ]
  },
  {
-  "id": "kp-11823383",
-  "kp": 11823383,
-  "title": "Чернила",
-  "orig": "Ink",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "триллер",
-   "драма",
-   "биография"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11823383/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-10T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-1313392",
   "kp": 1313392,
   "title": "Ноябрь 63",
@@ -161,6 +136,31 @@
    "биография"
   ],
   "url": "https://www.kinopoisk.ru/film/1313392/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-10T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11823383",
+  "kp": 11823383,
+  "title": "Чернила",
+  "orig": "Ink",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "биография"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11823383/",
   "eps": [
    {
     "n": 0,
@@ -437,21 +437,21 @@
   ]
  },
  {
-  "id": "kp-8230870",
-  "kp": 8230870,
-  "title": "5 сантиметров в секунду",
-  "orig": "Byousoku 5 Centimeter",
+  "id": "kp-12717520",
+  "kp": 12717520,
+  "title": "На ход ноги",
+  "orig": "",
   "type": "Кино",
   "platform": "в кинотеатрах России",
   "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8230870.jpg",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12717520.jpg",
   "about": "",
   "ru": true,
   "genres": [
-   "мелодрама",
-   "драма"
+   "комедия",
+   "фэнтези"
   ],
-  "url": "https://www.kinopoisk.ru/film/8230870/",
+  "url": "https://www.kinopoisk.ru/film/12717520/",
   "eps": [
    {
     "n": 0,
@@ -484,6 +484,30 @@
   ]
  },
  {
+  "id": "kp-8230870",
+  "kp": 8230870,
+  "title": "5 сантиметров в секунду",
+  "orig": "Byousoku 5 Centimeter",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8230870.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мелодрама",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/8230870/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-12067104",
   "kp": 12067104,
   "title": "Как пережить брак",
@@ -499,30 +523,6 @@
    "комедия"
   ],
   "url": "https://www.kinopoisk.ru/film/12067104/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-12717520",
-  "kp": 12717520,
-  "title": "На ход ноги",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12717520.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "комедия",
-   "фэнтези"
-  ],
-  "url": "https://www.kinopoisk.ru/film/12717520/",
   "eps": [
    {
     "n": 0,
@@ -1855,31 +1855,6 @@
   ]
  },
  {
-  "id": "kp-13962274",
-  "kp": 13962274,
-  "title": "Мистерии озера Бросно",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13962274.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "мелодрама",
-   "фэнтези",
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/13962274/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-15604396",
   "kp": 15604396,
   "title": "Леди Баг и Супер-Кот. Возвращение",
@@ -1896,6 +1871,31 @@
    "семейный"
   ],
   "url": "https://www.kinopoisk.ru/film/15604396/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-13962274",
+  "kp": 13962274,
+  "title": "Мистерии озера Бросно",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13962274.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мелодрама",
+   "фэнтези",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/13962274/",
   "eps": [
    {
     "n": 0,
@@ -2318,29 +2318,6 @@
   ]
  },
  {
-  "id": "kp-11990785",
-  "kp": 11990785,
-  "title": "Другой мир",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11990785.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11990785/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-18T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-13310397",
   "kp": 13310397,
   "title": "Барабашка",
@@ -2357,6 +2334,29 @@
    "комедия"
   ],
   "url": "https://www.kinopoisk.ru/film/13310397/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11990785",
+  "kp": 11990785,
+  "title": "Другой мир",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11990785.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11990785/",
   "eps": [
    {
     "n": 0,
