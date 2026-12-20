@@ -1,47 +1,5 @@
 [
  {
-  "tvmaze": 56778,
-  "title": "Непослушная мартышка",
-  "type": "Сериал",
-  "orig": "Bad Monkey"
- },
- {
-  "tvmaze": 1852,
-  "title": "Шетланд",
-  "type": "Сериал",
-  "orig": "Shetland"
- },
- {
-  "tvmaze": 66811,
-  "title": "Ноктюрн",
-  "type": "Сериал",
-  "orig": "Nocturne"
- },
- {
-  "tvmaze": 76568,
-  "title": "Sheriff Country",
-  "type": "Сериал",
-  "orig": "Sheriff Country"
- },
- {
-  "tvmaze": 60339,
-  "title": "Страна огня",
-  "type": "Сериал",
-  "orig": "Fire Country"
- },
- {
-  "tvmaze": 77768,
-  "title": "Благодетель",
-  "type": "Сериал",
-  "orig": "The Rainmaker"
- },
- {
-  "tvmaze": 82705,
-  "title": "Голубая кровь: Бостон",
-  "type": "Сериал",
-  "orig": "Boston Blue"
- },
- {
   "tvmaze": 77778,
   "title": "Институт",
   "type": "Сериал",
@@ -54,58 +12,22 @@
   "orig": "The Gilded Age"
  },
  {
-  "tvmaze": 76080,
-  "title": "Bookish",
+  "tvmaze": 56778,
+  "title": "Непослушная мартышка",
   "type": "Сериал",
-  "orig": "Bookish"
+  "orig": "Bad Monkey"
  },
  {
-  "tvmaze": 82227,
-  "title": "Клюшка",
+  "tvmaze": 66811,
+  "title": "Ноктюрн",
   "type": "Сериал",
-  "orig": "Stick"
+  "orig": "Nocturne"
  },
  {
-  "tvmaze": 49022,
-  "title": "Mike Judge's Beavis and Butt-Head",
-  "type": "Мультсериал",
-  "orig": "Mike Judge's Beavis and Butt-Head"
- },
- {
-  "tvmaze": 64815,
-  "title": "Убийство на борту",
+  "tvmaze": 41632,
+  "title": "Эмили в Париже",
   "type": "Сериал",
-  "orig": "The Good Ship Murder"
- },
- {
-  "tvmaze": 84261,
-  "title": "12 12 12",
-  "type": "Сериал",
-  "orig": "12 12 12"
- },
- {
-  "tvmaze": 85216,
-  "title": "Король Фриско",
-  "type": "Сериал",
-  "orig": "Frisco King"
- },
- {
-  "tvmaze": 19678,
-  "title": "Долина соблазна",
-  "type": "Сериал",
-  "orig": "P-Valley"
- },
- {
-  "tvmaze": 67017,
-  "title": "Монолог фармацевта",
-  "type": "Аниме",
-  "orig": "The Apothecary Diaries"
- },
- {
-  "tvmaze": 31396,
-  "title": "Чёрный клевер",
-  "type": "Аниме",
-  "orig": "Black Clover"
+  "orig": "Emily in Paris"
  },
  {
   "tvmaze": 63266,
@@ -132,28 +54,46 @@
   "orig": "The Cleaner"
  },
  {
-  "tvmaze": 81698,
-  "title": "Homestead: The Series",
+  "tvmaze": 82227,
+  "title": "Клюшка",
   "type": "Сериал",
-  "orig": "Homestead: The Series"
+  "orig": "Stick"
  },
  {
-  "tvmaze": 63973,
-  "title": "Макстон Холл — Мир между нами",
+  "tvmaze": 84261,
+  "title": "12 12 12",
   "type": "Сериал",
-  "orig": "Maxton Hall"
+  "orig": "12 12 12"
  },
  {
-  "tvmaze": 80035,
-  "title": "It's Florida, Man",
+  "tvmaze": 42836,
+  "title": "О всех созданиях - больших и малых",
   "type": "Сериал",
-  "orig": "It's Florida, Man"
+  "orig": "All Creatures Great and Small"
  },
  {
-  "tvmaze": 53689,
-  "title": "Tokyo Revengers",
+  "tvmaze": 85216,
+  "title": "Король Фриско",
+  "type": "Сериал",
+  "orig": "Frisco King"
+ },
+ {
+  "tvmaze": 19678,
+  "title": "Долина соблазна",
+  "type": "Сериал",
+  "orig": "P-Valley"
+ },
+ {
+  "tvmaze": 68919,
+  "title": "Людвиг",
+  "type": "Сериал",
+  "orig": "Ludwig"
+ },
+ {
+  "tvmaze": 31396,
+  "title": "Чёрный клевер",
   "type": "Аниме",
-  "orig": "Tokyo Revengers"
+  "orig": "Black Clover"
  },
  {
   "tvmaze": 80059,
@@ -174,28 +114,28 @@
   "orig": "Grimsburg"
  },
  {
-  "tvmaze": 46668,
-  "title": "Tyler Perry's Ruthless",
+  "tvmaze": 63973,
+  "title": "Макстон Холл — Мир между нами",
   "type": "Сериал",
-  "orig": "Tyler Perry's Ruthless"
+  "orig": "Maxton Hall"
  },
  {
-  "tvmaze": 63237,
-  "title": "Reincarnated as a Sword",
+  "tvmaze": 80035,
+  "title": "It's Florida, Man",
+  "type": "Сериал",
+  "orig": "It's Florida, Man"
+ },
+ {
+  "tvmaze": 53689,
+  "title": "Tokyo Revengers",
   "type": "Аниме",
-  "orig": "Reincarnated as a Sword"
+  "orig": "Tokyo Revengers"
  },
  {
-  "tvmaze": 44634,
-  "title": "Tyler Perry's Sistas",
+  "tvmaze": 65860,
+  "title": "Åremorden",
   "type": "Сериал",
-  "orig": "Tyler Perry's Sistas"
- },
- {
-  "tvmaze": 84576,
-  "title": "Третий лишний",
-  "type": "Мультсериал",
-  "orig": "Ted: The Animated Series"
+  "orig": "Åremorden"
  },
  {
   "tvmaze": 79151,
@@ -204,16 +144,34 @@
   "orig": "Ranma ½"
  },
  {
+  "tvmaze": 93302,
+  "title": "Wentworth: Halfway Home",
+  "type": "Сериал",
+  "orig": "Wentworth: Halfway Home"
+ },
+ {
+  "tvmaze": 77158,
+  "title": "Amandaland",
+  "type": "Сериал",
+  "orig": "Amandaland"
+ },
+ {
+  "tvmaze": 75058,
+  "title": "Тайны Эйнсли МакГрегор",
+  "type": "Сериал",
+  "orig": "Ainsley MacGregor Mysteries"
+ },
+ {
   "tvmaze": 52178,
   "title": "Пожиратель звёзд",
   "type": "Дунхуа",
   "orig": "Swallowed Star"
  },
  {
-  "tvmaze": 84274,
-  "title": "На новой земле",
-  "type": "Сериал",
-  "orig": "Unaccustomed Earth"
+  "tvmaze": 73598,
+  "title": "Sasaki and Peeps",
+  "type": "Аниме",
+  "orig": "Sasaki and Peeps"
  },
  {
   "tvmaze": 69696,
@@ -240,16 +198,16 @@
   "orig": "Dragon Ball Super: Beerus"
  },
  {
-  "tvmaze": 93302,
-  "title": "Wentworth: Halfway Home",
-  "type": "Сериал",
-  "orig": "Wentworth: Halfway Home"
+  "tvmaze": 75572,
+  "title": "Blue Box",
+  "type": "Аниме",
+  "orig": "Blue Box"
  },
  {
-  "tvmaze": 73598,
-  "title": "Sasaki and Peeps",
-  "type": "Аниме",
-  "orig": "Sasaki and Peeps"
+  "tvmaze": 91404,
+  "title": "The Secret Diary of Adrian Mole Aged 13¾",
+  "type": "Сериал",
+  "orig": "The Secret Diary of Adrian Mole Aged 13¾"
  },
  {
   "tvmaze": 65593,
@@ -264,9 +222,51 @@
   "orig": "The Ramparts of Ice"
  },
  {
-  "tvmaze": 43708,
-  "title": "Паучок и его удивительные друзья",
-  "type": "Мультсериал",
-  "orig": "Spidey and His Amazing Friends"
+  "tvmaze": 2871,
+  "title": "Ace of Diamond",
+  "type": "Аниме",
+  "orig": "Ace of Diamond"
+ },
+ {
+  "tvmaze": 94499,
+  "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью: Я могу накладывать «очки усиления» не только на оружие, но и на что угодно, в любой момент отменяя эффект по собственной воле, а с теми, кто остался, всё нормально?",
+  "type": "Аниме",
+  "orig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+ },
+ {
+  "tvmaze": 78625,
+  "title": "Disney Twisted-Wonderland: The Animation",
+  "type": "Аниме",
+  "orig": "Disney Twisted-Wonderland: The Animation"
+ },
+ {
+  "tvmaze": 55377,
+  "title": "The Detective is Already Dead",
+  "type": "Аниме",
+  "orig": "The Detective is Already Dead"
+ },
+ {
+  "tvmaze": 80525,
+  "title": "Family Planning",
+  "type": "Сериал",
+  "orig": "Family Planning"
+ },
+ {
+  "tvmaze": 59405,
+  "title": "Пощади меня, великий господин!",
+  "type": "Дунхуа",
+  "orig": "Spare Me, Great Lord!"
+ },
+ {
+  "tvmaze": 82481,
+  "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+  "type": "Аниме",
+  "orig": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+ },
+ {
+  "tvmaze": 93848,
+  "title": "Магический исследователь",
+  "type": "Аниме",
+  "orig": "Magical Explorer"
  }
 ]

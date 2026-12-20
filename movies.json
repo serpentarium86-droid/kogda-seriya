@@ -1,62 +1,5 @@
 [
  {
-  "id": "film-q113244839",
-  "title": "Мстители: Доктор Дум",
-  "orig": "",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B8:_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%83%D0%BC",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-18T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q124714245",
-  "title": "Дюна: Часть третья",
-  "orig": "Dune: Part Three",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%BD%D0%B0:_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-18T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q126722991",
-  "title": "Рэй Ганн",
-  "orig": "Ray Gunn",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8D%D0%B9_%D0%93%D0%B0%D0%BD%D0%BD",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "film-q128502486",
   "title": "Жозефина",
   "orig": "Josephine",
@@ -95,25 +38,6 @@
   ]
  },
  {
-  "id": "film-q129998561",
-  "title": "Человек с мешком",
-  "orig": "The Man with the Bag",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D1%81_%D0%BC%D0%B5%D1%88%D0%BA%D0%BE%D0%BC",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-02T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "film-q131101064",
   "title": "Ледниковый период: Точка кипения",
   "orig": "Ice Age: Boiling Point",
@@ -133,20 +57,58 @@
   ]
  },
  {
-  "id": "film-q131381634",
-  "title": "Галеристка",
-  "orig": "The Gallerist",
+  "id": "film-q131853471",
+  "title": "Оборотень",
+  "orig": "",
   "type": "Кино",
   "platform": "мировая премьера",
   "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/The_Gallerist_poster.jpg",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg",
   "about": "",
   "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%BA%D0%B0",
+  "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%B5%D0%BD%D1%8C_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
   "eps": [
    {
     "n": 0,
-    "at": "2026-12-04T09:00:00+00:00",
+    "at": "2026-12-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q135267913",
+  "title": "Искусственный интеллект",
+  "orig": "Artificial",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q135321335",
+  "title": "Я ругаюсь",
+  "orig": "I Swear",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/57/I_Swear_film_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D1%80%D1%83%D0%B3%D0%B0%D1%8E%D1%81%D1%8C",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-09T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -165,26 +127,7 @@
   "eps": [
    {
     "n": 0,
-    "at": "2026-12-02T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q136108814",
-  "title": "Жестокая ночь 2",
-  "orig": "Violent Night 2",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a2/Violent_Night_2_poster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D1%81%D1%82%D0%BE%D0%BA%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C_2",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-04T09:00:00+00:00",
+    "at": "2027-02-04T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -247,305 +190,20 @@
   ]
  },
  {
-  "id": "film-q134480207",
-  "title": "Выход 8",
-  "orig": "Exit 8",
+  "id": "film-q136410908",
+  "title": "Bad Day",
+  "orig": "Bad Day",
   "type": "Кино",
   "platform": "мировая премьера",
   "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/The_exit_8_film.jpeg",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bad_Day_poster.jpg",
   "about": "",
   "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%85%D0%BE%D0%B4_8",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-10T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q134548431",
-  "title": "Чёрный шар",
-  "orig": "La bola negra",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-02T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q135001892",
-  "title": "Девять жизней кота Нерона",
-  "orig": "Gatto",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D1%8C_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%B9_%D0%BA%D0%BE%D1%82%D0%B0_%D0%9D%D0%B5%D1%80%D0%BE%D0%BD%D0%B0",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-03-05T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q135267913",
-  "title": "Искусственный интеллект",
-  "orig": "Artificial",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q135321335",
-  "title": "Я ругаюсь",
-  "orig": "I Swear",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/5/57/I_Swear_film_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D1%80%D1%83%D0%B3%D0%B0%D1%8E%D1%81%D1%8C",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-09T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q131382798",
-  "title": "Царь царей",
-  "orig": "The King of Kings",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/3/31/The_King_of_Kings_posters.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://en.wikipedia.org/wiki/The_King_of_Kings_(2025_film)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-03T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q131853471",
-  "title": "Оборотень",
-  "orig": "",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%B5%D0%BD%D1%8C_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q132240260",
-  "title": "Возлюбленный",
-  "orig": "The Beloved",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q133273688",
-  "title": "Прайм-тайм",
-  "orig": "Primetime",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Primetime_poster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D0%BC-%D1%82%D0%B0%D0%B9%D0%BC_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-03T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q133885802",
-  "title": "Дебют",
-  "orig": "The Debut",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/The_Debut_poster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B1%D1%8E%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
+  "url": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)",
   "eps": [
    {
     "n": 0,
     "at": "2026-12-11T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q134184074",
-  "title": "Параллельные истории",
-  "orig": "Parallel Tales",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Parallel-tales-2026.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-03T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q140197585",
-  "title": "Чебурашка 3",
-  "orig": "Cheburashka 3",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/ru/f/fa/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%C2%AB%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3%C2%BB.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-01T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q137722359",
-  "title": "Эльсинор",
-  "orig": "Elsinore",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Elsinore_Theatrical_Poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BE%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-14T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q139042812",
-  "title": "Тусовщик",
-  "orig": "Club Kid",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-03T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q140743054",
-  "title": "Неизвестная женщина",
-  "orig": "Woman Unknown",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/0/07/Woman_Unknown_film_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D0%B0",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "film-q141336617",
-  "title": "Увидеть всё",
-  "orig": "You Can See Everything",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D1%8C_%D0%B2%D1%81%D1%91",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-01T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -589,25 +247,6 @@
   ]
  },
  {
-  "id": "film-q136706560",
-  "title": "Бегемот!",
-  "orig": "Behemoth!",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "season": 0,
-  "poster": "https://upload.wikimedia.org/wikipedia/en/9/95/Behemoth%21_poster.jpg",
-  "about": "",
-  "ru": false,
-  "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%B5%D0%BC%D0%BE%D1%82!",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "film-q137356269",
   "title": "Бадди",
   "orig": "Buddy",
@@ -621,7 +260,7 @@
   "eps": [
    {
     "n": 0,
-    "at": "2026-12-02T09:00:00+00:00",
+    "at": "2026-12-10T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -646,6 +285,177 @@
   ]
  },
  {
+  "id": "film-q113244839",
+  "title": "Мстители: Доктор Дум",
+  "orig": "Avengers: Doomsday",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B8:_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%83%D0%BC",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q124714245",
+  "title": "Дюна: Часть третья",
+  "orig": "Dune: Part Three",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%BD%D0%B0:_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q126722991",
+  "title": "Рэй Ганн",
+  "orig": "Ray Gunn",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8D%D0%B9_%D0%93%D0%B0%D0%BD%D0%BD",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q132240260",
+  "title": "Возлюбленный",
+  "orig": "The Beloved",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q133885802",
+  "title": "Дебют",
+  "orig": "The Debut",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/The_Debut_poster.jpeg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B1%D1%8E%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q134480207",
+  "title": "Выход 8",
+  "orig": "Exit 8",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/The_exit_8_film.jpeg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%85%D0%BE%D0%B4_8",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-10T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q134548431",
+  "title": "Чёрный шар",
+  "orig": "La bola negra",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%88%D0%B0%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-16T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q135001892",
+  "title": "Девять жизней кота Нерона",
+  "orig": "Gatto",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D1%8C_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%B9_%D0%BA%D0%BE%D1%82%D0%B0_%D0%9D%D0%B5%D1%80%D0%BE%D0%BD%D0%B0",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-03-05T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q140197585",
+  "title": "Чебурашка 3",
+  "orig": "Cheburashka 3",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/ru/f/fa/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%C2%AB%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3%C2%BB.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "film-q137652478",
   "title": "Фьорд",
   "orig": "Fjord",
@@ -660,6 +470,82 @@
    {
     "n": 0,
     "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q137722359",
+  "title": "Эльсинор",
+  "orig": "Elsinore",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Elsinore_Theatrical_Poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BE%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q139042812",
+  "title": "Тусовщик",
+  "orig": "Club Kid",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q140743054",
+  "title": "Неизвестная женщина",
+  "orig": "Woman Unknown",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1e/Woman_Unknown_Poster.jpg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D0%B0",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "film-q141336617",
+  "title": "Увидеть всё",
+  "orig": "You Can See Everything",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "season": 0,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg",
+  "about": "",
+  "ru": false,
+  "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D1%8C_%D0%B2%D1%81%D1%91",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-30T09:00:00+00:00",
     "nt": 1
    }
   ]
