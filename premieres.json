@@ -1,28 +1,5 @@
 [
  {
-  "id": "kp-14778008",
-  "kp": 14778008,
-  "title": "TheatreHD: Дядя Ваня",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14778008.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/14778008/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-06T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-432424",
   "kp": 432424,
   "title": "Сумерки. Сага. Рассвет: Часть 1",
