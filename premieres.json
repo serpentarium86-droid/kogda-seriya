@@ -1111,6 +1111,30 @@
   ]
  },
  {
+  "id": "kp-5501641",
+  "kp": 5501641,
+  "title": "Талант к убийству",
+  "orig": "A Talent for Murder",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5501641.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/5501641/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-10430772",
   "kp": 10430772,
   "title": "Бункер",
@@ -1831,6 +1855,31 @@
   ]
  },
  {
+  "id": "kp-10193614",
+  "kp": 10193614,
+  "title": "Боги Кнорозова",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10193614.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма",
+   "биография",
+   "история"
+  ],
+  "url": "https://www.kinopoisk.ru/film/10193614/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-13830270",
   "kp": 13830270,
   "title": "Лето нашей страсти",
@@ -1924,6 +1973,30 @@
    {
     "n": 0,
     "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-132971",
+  "kp": 132971,
+  "title": "TheatreHD: Жан-Пьер Поннель: Севильский цирюльник",
+  "orig": "Jean-Pierre Ponnelle: Il Barbiere di Siviglia",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/132971.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "комедия",
+   "музыка"
+  ],
+  "url": "https://www.kinopoisk.ru/film/132971/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-09T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -2138,31 +2211,6 @@
    "ужасы"
   ],
   "url": "https://www.kinopoisk.ru/film/13547411/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-11T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-14583483",
-  "kp": 14583483,
-  "title": "Неандертальцы",
-  "orig": "Rock Bottom",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14583483.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "мультфильм",
-   "комедия",
-   "приключения"
-  ],
-  "url": "https://www.kinopoisk.ru/film/14583483/",
   "eps": [
    {
     "n": 0,
@@ -2593,8 +2641,8 @@
   "about": "",
   "ru": true,
   "genres": [
-   "триллер",
    "драма",
+   "криминал",
    "фантастика"
   ],
   "url": "https://www.kinopoisk.ru/film/10283188/",
