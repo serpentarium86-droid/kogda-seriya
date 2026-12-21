@@ -391,29 +391,6 @@
   ]
  },
  {
-  "id": "kp-9097144",
-  "kp": 9097144,
-  "title": "Времена любви",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/9097144/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-12717520",
   "kp": 12717520,
   "title": "На ход ноги",
@@ -429,6 +406,29 @@
    "фэнтези"
   ],
   "url": "https://www.kinopoisk.ru/film/12717520/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-9097144",
+  "kp": 9097144,
+  "title": "Времена любви",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/9097144/",
   "eps": [
    {
     "n": 0,
@@ -1687,6 +1687,29 @@
   ]
  },
  {
+  "id": "kp-11979850",
+  "kp": 11979850,
+  "title": "По ту сторону ночи",
+  "orig": "Nightfall: A Paranormal Investigation",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11979850.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11979850/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-11095475",
   "kp": 11095475,
   "title": "Джозефина",
@@ -2559,29 +2582,6 @@
   ]
  },
  {
-  "id": "kp-11024790",
-  "kp": 11024790,
-  "title": "Проклятое приложение",
-  "orig": "Gwisin bureuneun aep: yeong",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "ужасы"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11024790/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-10283188",
   "kp": 10283188,
   "title": "Исчезнувший",
@@ -2598,6 +2598,29 @@
    "фантастика"
   ],
   "url": "https://www.kinopoisk.ru/film/10283188/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11024790",
+  "kp": 11024790,
+  "title": "Проклятое приложение",
+  "orig": "Gwisin bureuneun aep: yeong",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11024790/",
   "eps": [
    {
     "n": 0,

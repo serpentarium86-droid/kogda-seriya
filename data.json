@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:14:11Z",
+ "updated": "2026-12-21T13:51:48Z",
  "series": [
   {
    "id": "harry-potter",
@@ -549,6 +549,34 @@
     {
      "n": 1,
      "at": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2027-01-09T09:30:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2027-01-16T09:30:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2027-01-23T09:30:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2027-01-30T09:30:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2027-02-06T09:30:00+00:00"
+    },
+    {
+     "n": 8,
+     "at": "2027-02-13T09:30:00+00:00"
     }
    ]
   },
@@ -4492,30 +4520,6 @@
    ]
   },
   {
-   "id": "kp-9097144",
-   "kp": 9097144,
-   "title": "Времена любви",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
-   "about": "«Времена любви» — российская драма режиссёра Никиты Миклушова. Национальная премьера состоялась 8 августа 2026 года на кинофестивале «Окно в Европу». Московская премьера прошла 28 августа 2026 года в рамках эха «Окна в Европу» в киноцентре «Октябрь».",
-   "ru": true,
-   "genres": [
-    "драма"
-   ],
-   "url": "https://www.kinopoisk.ru/film/9097144/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-17T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
-  },
-  {
    "id": "kp-12717520",
    "kp": 12717520,
    "title": "На ход ноги",
@@ -4538,6 +4542,30 @@
      "nt": 1
     }
    ]
+  },
+  {
+   "id": "kp-9097144",
+   "kp": 9097144,
+   "title": "Времена любви",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
+   "about": "«Времена любви» — российская драма режиссёра Никиты Миклушова. Национальная премьера состоялась 8 августа 2026 года на кинофестивале «Окно в Европу». Московская премьера прошла 28 августа 2026 года в рамках эха «Окна в Европу» в киноцентре «Октябрь».",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/9097144/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-17T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
    "id": "kp-11226275",
@@ -5803,6 +5831,29 @@
    ]
   },
   {
+   "id": "kp-11979850",
+   "kp": 11979850,
+   "title": "По ту сторону ночи",
+   "orig": "Nightfall: A Paranormal Investigation",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11979850.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11979850/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
    "id": "kp-11095475",
    "kp": 11095475,
    "title": "Джозефина",
@@ -6681,29 +6732,6 @@
    ]
   },
   {
-   "id": "kp-11024790",
-   "kp": 11024790,
-   "title": "Проклятое приложение",
-   "orig": "Gwisin bureuneun aep: yeong",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11024790/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-25T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-10283188",
    "kp": 10283188,
    "title": "Исчезнувший",
@@ -6720,6 +6748,29 @@
     "фантастика"
    ],
    "url": "https://www.kinopoisk.ru/film/10283188/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11024790",
+   "kp": 11024790,
+   "title": "Проклятое приложение",
+   "orig": "Gwisin bureuneun aep: yeong",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11024790/",
    "eps": [
     {
      "n": 0,
