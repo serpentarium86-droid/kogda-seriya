@@ -1734,6 +1734,30 @@
   ]
  },
  {
+  "id": "kp-196390",
+  "kp": 196390,
+  "title": "Прощай, Филиппина",
+  "orig": "Adieu Philippine",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/196390.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма",
+   "мелодрама"
+  ],
+  "url": "https://www.kinopoisk.ru/film/196390/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-11095475",
   "kp": 11095475,
   "title": "Джозефина",
@@ -2574,6 +2598,29 @@
    "фантастика"
   ],
   "url": "https://www.kinopoisk.ru/film/11397050/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11813650",
+  "kp": 11813650,
+  "title": "Река",
+  "orig": "River",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11813650/",
   "eps": [
    {
     "n": 0,

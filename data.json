@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:13:53Z",
+ "updated": "2026-12-22T22:39:12Z",
  "series": [
   {
    "id": "harry-potter",
@@ -3406,7 +3406,7 @@
    "type": "Сериал",
    "platform": "BBC iPlayer",
    "season": 1,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645376.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1647540.jpg",
    "about": "",
    "ru": false,
    "eps": [
@@ -5895,6 +5895,31 @@
    ]
   },
   {
+   "id": "kp-196390",
+   "kp": 196390,
+   "title": "Прощай, Филиппина",
+   "orig": "Adieu Philippine",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/196390.jpg",
+   "about": "Жанр: комедийный фильм. Режиссёр: Жак Розьер. В ролях: Витторио Каприоли, Морис Гаррель, Шарль Лавиаль, Жанна Перес.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/196390/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q2824418"
+  },
+  {
    "id": "kp-11095475",
    "kp": 11095475,
    "title": "Джозефина",
@@ -6741,6 +6766,29 @@
     "фантастика"
    ],
    "url": "https://www.kinopoisk.ru/film/11397050/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11813650",
+   "kp": 11813650,
+   "title": "Река",
+   "orig": "River",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11813650/",
    "eps": [
     {
      "n": 0,
