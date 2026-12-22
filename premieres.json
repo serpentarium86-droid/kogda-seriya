@@ -461,30 +461,6 @@
   ]
  },
  {
-  "id": "kp-8230870",
-  "kp": 8230870,
-  "title": "5 сантиметров в секунду",
-  "orig": "Byousoku 5 Centimeter",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8230870.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "мелодрама",
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/8230870/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-12067104",
   "kp": 12067104,
   "title": "Как пережить брак",
@@ -500,6 +476,30 @@
    "комедия"
   ],
   "url": "https://www.kinopoisk.ru/film/12067104/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-8230870",
+  "kp": 8230870,
+  "title": "5 сантиметров в секунду",
+  "orig": "Byousoku 5 Centimeter",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8230870.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "мелодрама",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/8230870/",
   "eps": [
    {
     "n": 0,
