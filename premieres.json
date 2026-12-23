@@ -1734,6 +1734,30 @@
   ]
  },
  {
+  "id": "kp-15810392",
+  "kp": 15810392,
+  "title": "Мёртвые души. Театр «Красный факел»",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15810392.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма",
+   "комедия"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15810392/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-02T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-196390",
   "kp": 196390,
   "title": "Прощай, Филиппина",
