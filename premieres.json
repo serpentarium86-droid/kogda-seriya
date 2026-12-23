@@ -1856,29 +1856,6 @@
   ]
  },
  {
-  "id": "kp-13361725",
-  "kp": 13361725,
-  "title": "Пиковая дама: Последнее желание",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "ужасы"
-  ],
-  "url": "https://www.kinopoisk.ru/film/13361725/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-11610208",
   "kp": 11610208,
   "title": "Падает снег",
@@ -2075,6 +2052,29 @@
   ]
  },
  {
+  "id": "kp-1083065",
+  "kp": 1083065,
+  "title": "Сцены из супружеской жизни",
+  "orig": "Scener ur ett äktenskap",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1083065.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/1083065/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-5592794",
   "kp": 5592794,
   "title": "Жена и Пёс",
@@ -2259,6 +2259,29 @@
    "ужасы"
   ],
   "url": "https://www.kinopoisk.ru/film/13547411/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-13584633",
+  "kp": 13584633,
+  "title": "Астрал. Наследие",
+  "orig": "Khun Yai Woranat",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13584633.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/13584633/",
   "eps": [
    {
     "n": 0,
@@ -2535,6 +2558,30 @@
   ]
  },
  {
+  "id": "kp-5206",
+  "kp": 5206,
+  "title": "Машинист",
+  "orig": "The Machinist",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5206.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/5206/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-5426266",
   "kp": 5426266,
   "title": "Масленица",
@@ -2597,6 +2644,29 @@
    "драма"
   ],
   "url": "https://www.kinopoisk.ru/film/7447222/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-13361725",
+  "kp": 13361725,
+  "title": "Пиковая дама: Последнее желание",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13361725.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/13361725/",
   "eps": [
    {
     "n": 0,
