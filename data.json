@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:06:33Z",
+ "updated": "2026-12-23T09:37:47Z",
  "series": [
   {
    "id": "harry-potter",
@@ -7045,26 +7045,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q131853471"
-  },
-  {
-   "id": "film-q135321335",
-   "title": "Я ругаюсь",
-   "orig": "I Swear",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/5/57/I_Swear_film_poster.jpg",
-   "about": "Фильм Кирка Джонса 2025 года. Жанр: биографический фильм, комедийная драма. Режиссёр: Кирк Джонс. В ролях: Ширли Хендерсон, Питер Маллан, Максин Пик, Рон Донахи.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%AF_%D1%80%D1%83%D0%B3%D0%B0%D1%8E%D1%81%D1%8C",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-09T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q135321335"
   },
   {
    "id": "film-q135825188",
