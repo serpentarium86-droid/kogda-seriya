@@ -326,6 +326,8 @@ if missing:
 for x, k in zip(out, need):
     if not x.get('about') and cache.get(k):
         x['about'] = cache[k]['text']; x['about_src'] = cache[k]['src']
+hidden = set(load('hide.json', []))  # скрытые через админку
+out = [x for x in out if x['id'] not in hidden]
 json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'series': out},
           open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('series:', len(out))

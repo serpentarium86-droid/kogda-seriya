@@ -5,7 +5,7 @@ on:
     - cron: '0 15 * * 0'    # воскресенье 18:00 МСК: подбор сериалов на неделю
   workflow_dispatch:
   push:
-    paths: ['shows.json']
+    paths: ['shows.json', 'hide.json']
 permissions:
   contents: write
 concurrency: update

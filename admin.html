@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Админ-панель · Когда серия</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--bg2:light-dark(#f3f4f6,#1b1f25);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#646b78,#9aa3b2);--line:light-dark(#e6e8ec,#272c34);--acc:#e8173f;--ok:#16a34a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Manrope,system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.top{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:800;font-size:19px;text-decoration:none;color:inherit}.logo b{color:var(--acc)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;padding:10px 12px 12px;font-weight:700;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
+h1{font-size:24px;margin:20px 0 6px}h2{font-size:17px;margin:22px 0 8px}
+.sub,.note{color:var(--mute)}.note{font-size:13px}
+.box{background:var(--bg2);border-radius:14px;padding:16px;margin:14px 0}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;font-size:16px}
+textarea{min-height:90px}
+.btn{min-height:44px;border:0;border-radius:10px;padding:0 16px;font-weight:800;background:var(--acc);color:#fff;cursor:pointer}
+.btn.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.item{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.item img{width:44px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:var(--bg2);flex:none}
+.item .mid{flex:1}.item b{display:block;line-height:1.25}.item span{font-size:13px;color:var(--mute)}
+.item .tag,.tag{color:#fff;display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--ok);color:#fff;margin-left:4px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:700;z-index:20;max-width:90vw}
+.big{font-size:30px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid .box{margin:0}
+.srow{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.srow:last-child{border:0}.srow span{overflow-wrap:anywhere}
+.bars{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:12px}.bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bars i{display:block;width:100%;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}.bars span{font-size:11px;color:var(--mute);margin-top:4px}
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,calc(100% - 24px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog .wrap{padding:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><a class="logo" href="./">Когда <b>серия</b> · админка</a><button class="btn sec sm" id="logout" hidden>Выйти</button></div>
+<nav class="tabs" id="tabs" hidden><button data-t="stats">Статистика</button><button data-t="shows">Мои сериалы</button><button data-t="hide">Скрыть</button><button data-t="update">Обновление</button></nav>
+</div></header>
+<main class="wrap" id="app"></main>
+<div class="toast" id="toast" hidden></div>
+<dialog id="dlg"></dialog>
+
+<script>
+{
+/* Админка работает прямо из браузера через GitHub API: изменения записываются коммитами в репозиторий.
+   Вход: личный токен GitHub (fine-grained) только для этого репозитория. Токен хранится только в этом браузере. */
+const OWNER=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]:'serpentarium86-droid';
+const REPO=(location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1])||'kogda-seriya';
+const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
+const app=document.getElementById('app'),dlg=document.getElementById('dlg');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let TOKEN='';try{TOKEN=localStorage.getItem('gh_token')||''}catch(e){}
+const toast=(t,ms=2600)=>{const el=document.getElementById('toast');el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,ms)};
+const b64e=s=>{const b=new TextEncoder().encode(s);let r='';for(let i=0;i<b.length;i+=0x8000)r+=String.fromCharCode(...b.subarray(i,i+0x8000));return btoa(r)};
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+async function gh(path,opt={}){
+  const r=await fetch(API+path,{...opt,headers:{Authorization:`Bearer ${TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
+  if(!r.ok){const t=await r.text();throw new Error(`${r.status}: ${t.slice(0,160)}`)}
+  return r.status===204?null:r.json();
+}
+const files={};
+async function readJSON(path,def){
+  try{const f=await gh(`/contents/${path}?ref=main&t=${Date.now()}`);files[path]=f.sha;return JSON.parse(b64d(f.content))}
+  catch(e){if(String(e.message).startsWith('404')){files[path]=null;return def}throw e}
+}
+async function writeJSON(path,data,msg){
+  const body={message:msg,content:b64e(JSON.stringify(data,null,1)+'\n'),branch:'main'};
+  if(files[path])body.sha=files[path];
+  const r=await gh(`/contents/${path}`,{method:'PUT',body:JSON.stringify(body)});
+  files[path]=r.content.sha;
+}
+
+/* ---------- вход ---------- */
+function login(err=''){
+  document.getElementById('tabs').hidden=true;document.getElementById('logout').hidden=true;
+  app.innerHTML=`<h1>Вход в админ-панель</h1>
+<p class="sub">Нужен личный токен GitHub с доступом только к репозиторию <b>${esc(OWNER)}/${esc(REPO)}</b>. Он хранится только в этом браузере.</p>
+<div class="box"><label for="tk">Токен GitHub</label><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…">
+${err?`<p style="color:var(--acc)">${esc(err)}</p>`:''}
+<div class="row" style="margin-top:12px"><button class="btn" id="go">Войти</button></div></div>
+<details class="box"><summary><b>Как получить токен</b></summary><ol>
+<li>Откройте <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Fine-grained tokens → Generate new token</a>.</li>
+<li>Repository access: <b>Only select repositories</b> → ${esc(REPO)}.</li>
+<li>Permissions → Repository: <b>Contents: Read and write</b>, <b>Actions: Read and write</b>.</li>
+<li>Нажмите Generate token, скопируйте и вставьте сюда.</li></ol></details>`;
+  document.getElementById('go').onclick=async()=>{
+    TOKEN=document.getElementById('tk').value.trim();if(!TOKEN)return;
+    try{await gh('');try{localStorage.setItem('gh_token',TOKEN)}catch(e){}start()}
+    catch(e){TOKEN='';login('Токен не подошёл: '+e.message)}
+  };
+}
+document.getElementById('logout').onclick=()=>{try{localStorage.removeItem('gh_token')}catch(e){}TOKEN='';login()};
+
+/* ---------- данные ---------- */
+let SHOWS=[],HIDE=[],CONFIG={},DATA=null;
+async function start(){
+  app.innerHTML='<p class="sub">Загружаю…</p>';
+  try{
+    [SHOWS,HIDE,CONFIG]=await Promise.all([readJSON('shows.json',[]),readJSON('hide.json',[]),Promise.resolve({})]);
+    DATA=await fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({series:[]}));
+  }catch(e){login('Ошибка доступа: '+e.message);return}
+  document.getElementById('tabs').hidden=false;document.getElementById('logout').hidden=false;
+  tab(location.hash.slice(1)||'stats');
+}
+document.getElementById('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b)tab(b.dataset.t)};
+function tab(t){
+  if(!V[t])t='stats';history.replaceState(null,'','#'+t);
+  for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-pressed',b.dataset.t===t);
+  V[t]();
+}
+
+const V={
+  stats(){
+    const s=DATA.series||[],now=new Date(),wk=new Date(+now+7*864e5);
+    const cnt=t=>s.filter(x=>x.type===t).length;
+    const soon=s.filter(x=>x.eps.some(e=>new Date(e.at)>now&&new Date(e.at)<wk)).length;
+    app.innerHTML=`<h1>Статистика</h1>
+<div class="grid"><div class="box"><div class="big">${s.length}</div><span class="sub">всего на сайте</span></div>
+<div class="box"><div class="big">${soon}</div><span class="sub">выходят на этой неделе</span></div>
+<div class="box"><div class="big">${cnt('Сериал')+cnt('Мультсериал')}</div><span class="sub">сериалов и мультсериалов</span></div>
+<div class="box"><div class="big">${cnt('Аниме')+cnt('Дунхуа')} / ${cnt('Кино')}</div><span class="sub">аниме / фильмов</span></div></div>
+<h2>Посещения</h2>
+<div id="li"></div>
+<p class="note">Данные сайта обновлены: ${DATA.updated?new Date(DATA.updated).toLocaleString('ru-RU'):'—'}</p>`;
+    liStats();
+  },
+
+  shows(){
+    app.innerHTML=`<h1>Мои сериалы</h1><p class="sub">Эти сериалы показываются на сайте всегда. Остальные сайт подбирает сам каждое воскресенье.</p>
+<div class="box"><label for="find">Добавить сериал</label><div class="row"><input id="find" placeholder="Название на английском или русском" style="flex:1"><button class="btn" id="findb">Найти</button></div><div id="found"></div></div>
+<div id="list">${SHOWS.map((x,i)=>`<div class="item"><div class="mid"><b>${esc(x.title)}${x.dub?'<span class="tag">RU</span>':''}</b><span>${esc(x.type||'Сериал')} · TVmaze ${x.tvmaze}</span></div><button class="btn sec sm" data-edit="${i}">Изменить</button></div>`).join('')||'<p class="sub">Пусто</p>'}</div>`;
+    const find=async()=>{
+      const q=document.getElementById('find').value.trim();if(!q)return;
+      const out=document.getElementById('found');out.innerHTML='<p class="sub">Ищу…</p>';
+      const r=await fetch('https://api.tvmaze.com/search/shows?q='+encodeURIComponent(q)).then(r=>r.json()).catch(()=>[]);
+      out.innerHTML=r.slice(0,8).map(({show:s})=>`<div class="item"><img src="${esc(s.image?.medium||'')}" alt=""><div class="mid"><b>${esc(s.name)}</b><span>${esc((s.premiered||'').slice(0,4))} · ${esc(s.network?.name||s.webChannel?.name||'')} · ${esc(s.language||'')}</span></div><button class="btn sm" data-add="${s.id}" data-name="${esc(s.name)}" data-kind="${s.type==='Animation'?(s.language==='Japanese'?'Аниме':'Мультсериал'):'Сериал'}">Добавить</button></div>`).join('')||'<p class="sub">Ничего не нашлось. Попробуйте английское название.</p>';
+    };
+    document.getElementById('findb').onclick=find;
+    document.getElementById('find').onkeydown=e=>{if(e.key==='Enter')find()};
+    app.onclick=e=>{
+      const a=e.target.closest('[data-add]');
+      if(a){if(SHOWS.some(x=>x.tvmaze==a.dataset.add)){toast('Уже в списке');return}
+        edit({tvmaze:Number(a.dataset.add),title:a.dataset.name,type:a.dataset.kind},-1)}
+      const ed=e.target.closest('[data-edit]');if(ed)edit(SHOWS[+ed.dataset.edit],+ed.dataset.edit);
+    };
+  },
+
+  hide(){
+    const s=(DATA.series||[]);
+    const draw=q=>{document.getElementById('hc').textContent='Сейчас скрыто: '+HIDE.length;const list=s.filter(x=>!q||(x.title+' '+(x.orig||'')).toLowerCase().includes(q)).slice(0,60);
+      document.getElementById('hl').innerHTML=list.map(x=>{const h=HIDE.includes(x.id);return `<div class="item"><img src="${esc(x.poster)}" alt="" loading="lazy"><div class="mid"><b>${esc(x.title)}</b><span>${esc(x.type)} · ${esc(x.platform||'')}</span></div><button class="btn ${h?'':'sec'} sm" data-h="${esc(x.id)}">${h?'Скрыт · вернуть':'Скрыть'}</button></div>`}).join('')};
+    app.innerHTML=`<h1>Скрыть с сайта</h1><p class="sub">Если подобрался ненужный сериал или фильм, скройте его. Скрытые не вернутся при следующих обновлениях.</p>
+<input id="hq" placeholder="Поиск по названию"><p class="note" id="hc"></p><div id="hl"></div>`;
+    draw('');document.getElementById('hq').oninput=e=>draw(e.target.value.trim().toLowerCase());
+    app.onclick=async e=>{const b=e.target.closest('[data-h]');if(!b)return;const id=b.dataset.h;
+      const was=HIDE.includes(id);HIDE=was?HIDE.filter(x=>x!==id):[...HIDE,id];b.disabled=true;
+      try{await writeJSON('hide.json',HIDE,(was?'Вернул ':'Скрыл ')+id);toast(was?'Вернул на сайт':'Скрыто. На сайте пропадёт через 1–2 минуты');draw(document.getElementById('hq').value.trim().toLowerCase())}
+      catch(err){HIDE=was?[...HIDE,id]:HIDE.filter(x=>x!==id);toast('Ошибка: '+err.message,5000)}};
+  },
+
+  async update(){
+    app.innerHTML=`<h1>Обновление</h1><p class="sub">Сайт обновляет даты сам каждые 6 часов, а по воскресеньям подбирает новые сериалы и фильмы. Здесь можно запустить полное обновление сразу.</p>
+<div class="box"><button class="btn" id="run">Обновить сейчас</button><p class="note">Займёт 5–15 минут. Потом сайт обновится сам.</p></div><h2>Последние запуски</h2><div id="runs"><p class="sub">Загружаю…</p></div>`;
+    const load=async()=>{try{const r=await gh('/actions/runs?per_page=6');
+      document.getElementById('runs').innerHTML=r.workflow_runs.map(x=>`<div class="item"><div class="mid"><b>${x.status==='completed'?(x.conclusion==='success'?'✓ Успешно':'✗ Ошибка'):'⏳ Идёт'}</b><span>${new Date(x.created_at).toLocaleString('ru-RU')} · ${esc({schedule:'по расписанию',workflow_dispatch:'вручную',push:'после изменения'}[x.event]||x.event)}</span></div><a class="btn sec sm" style="display:inline-grid;place-items:center;text-decoration:none" href="${esc(x.html_url)}" target="_blank" rel="noopener">Подробно</a></div>`).join('')||'<p class="sub">Запусков ещё не было</p>'}
+      catch(e){document.getElementById('runs').innerHTML=`<p style="color:var(--acc)">Нет доступа к Actions. Проверьте у токена право Actions: Read and write. ${esc(e.message)}</p>`}};
+    load();
+    document.getElementById('run').onclick=async e=>{e.target.disabled=true;
+      try{await gh('/actions/workflows/update.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});toast('Запущено');setTimeout(load,4000)}
+      catch(err){toast('Ошибка: '+err.message,5000)}finally{e.target.disabled=false}};
+  },
+
+  settings(){
+    app.innerHTML=`<h1>Настройки</h1><p class="sub">Репозиторий: ${esc(OWNER)}/${esc(REPO)}</p>`;
+  }
+};
+
+/* ---------- статистика посещений: LiveInternet ---------- */
+function liStats(){
+  const el=document.getElementById('li');if(!el)return;
+  const dom=location.hostname,site=esc(location.origin+'/'+REPO+'/');
+  const st='https://www.liveinternet.ru/stat/'+encodeURIComponent(dom)+'/';
+  el.innerHTML=`<div class="box"><div class="row" style="align-items:center;gap:14px"><img alt="" width="88" height="31" style="transform:scale(1.6);transform-origin:left center;margin-right:56px" src="https://counter.yadro.ru/logo?11.6"><span class="note" style="margin:0">просмотры за 24 часа, посетители за 24 часа и за сегодня</span></div>
+<p>Подробно (сегодня, вчера, за месяц и за всё время, откуда пришли, какие устройства):</p>
+<a class="btn" style="display:inline-grid;place-items:center;text-decoration:none" href="${st}" target="_blank" rel="noopener">Открыть статистику</a>
+<p class="note">Вход паролем, который вы задали при регистрации сайта.</p></div>
+<details class="box"><summary><b>Как подключить, если ещё не подключено</b></summary><ol class="note" style="font-size:14px;padding-left:20px">
+<li>Откройте <a href="https://www.liveinternet.ru/add" target="_blank" rel="noopener">liveinternet.ru/add</a>.</li>
+<li>Адрес сайта: <b style="overflow-wrap:anywhere">${site}</b>. Придумайте пароль и укажите почту.</li>
+<li>Код счётчика, который предложат на следующем шаге, вставлять не нужно: он уже стоит на сайте. Достаточно закончить регистрацию.</li></ol></details>`;
+}
+
+function edit(x,i){
+  dlg.innerHTML=`<div class="wrap"><h2 style="margin-top:0">${i<0?'Добавить сериал':'Изменить'}</h2>
+<label for="et">Название на русском</label><input id="et" value="${esc(x.title)}">
+<label for="ety">Тип</label><select id="ety">${['Сериал','Мультсериал','Аниме','Дунхуа'].map(t=>`<option ${t===(x.type||'Сериал')?'selected':''}>${t}</option>`).join('')}</select>
+<label><input type="checkbox" id="ed" ${x.dub?'checked':''} style="width:auto;min-height:0;margin-right:8px">Есть русская озвучка</label>
+<label for="ea">Описание (необязательно)</label><textarea id="ea" placeholder="Если пусто, возьмём из Википедии">${esc(x.about||'')}</textarea>
+<div class="row" style="margin-top:14px"><button class="btn" id="es">Сохранить</button><button class="btn sec" id="ec">Отмена</button>${i>=0?'<button class="btn sec" id="edel" style="margin-left:auto">Удалить</button>':''}</div></div>`;
+  dlg.showModal();
+  document.getElementById('ec').onclick=()=>dlg.close();
+  const commit=async(list,msg)=>{const old=SHOWS;SHOWS=list;
+    try{await writeJSON('shows.json',SHOWS,msg);dlg.close();toast('Сохранено. Сайт обновится за 5–10 минут');V.shows()}
+    catch(e){SHOWS=old;toast('Ошибка: '+e.message,5000)}};
+  document.getElementById('es').onclick=()=>{
+    const n={...x,title:document.getElementById('et').value.trim()||x.title,type:document.getElementById('ety').value};
+    const ab=document.getElementById('ea').value.trim();if(ab)n.about=ab;else delete n.about;
+    if(document.getElementById('ed').checked)n.dub=true;else delete n.dub;
+    const list=[...SHOWS];if(i<0)list.unshift(n);else list[i]=n;
+    commit(list,(i<0?'Добавлен ':'Изменён ')+n.title);
+  };
+  const del=document.getElementById('edel');
+  if(del)del.onclick=()=>{if(del.dataset.sure){commit(SHOWS.filter((_,k)=>k!==i),'Удалён '+x.title)}else{del.dataset.sure=1;del.textContent='Точно удалить?'}};
+}
+
+if(TOKEN)start();else login();
+}
+</script>
+</body>
+</html>

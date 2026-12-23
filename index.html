@@ -94,7 +94,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
 <nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все</a><a href="#my">Мои</a></nav>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
-<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span></div></footer>
+<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
 
 
 <script>
@@ -245,8 +245,12 @@ addEventListener('hashchange',()=>{
 });
 app.addEventListener('click',ev=>{if(ev.target.closest('#back')&&stack.length>1){ev.preventDefault();history.back()}});
 q.addEventListener('input',route);
+/* ---- Статистика: невидимый счётчик LiveInternet (сайт регистрируется на liveinternet.ru/add) ---- */
+if(!/^(localhost|127\.)/.test(location.hostname)){const s=screen;new Image().src='https://counter.yadro.ru/hit?r'+escape(document.referrer)+(s?';s'+s.width+'*'+s.height+'*'+(s.colorDepth||s.pixelDepth):'')+';u'+escape(location.href)+';h'+escape(document.title.substring(0,150))+';'+Math.random()}
+let HIDE=[];
+fetch('hide.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(h=>{HIDE=h||[];if(SERIES.length){SERIES=SERIES.filter(s=>!HIDE.includes(s.id));route()}});
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
-  SERIES=d.series.map((x,i)=>({...x,color:COLORS[i%COLORS.length],eps:x.eps.map(e=>{const d=new Date(e.at);if(e.nt){const m=new Date(d.toLocaleString('en-US',{timeZone:'Europe/Moscow'}));m.setHours(12,0,0,0);return{n:e.n,d:m,nt:1}}return{n:e.n,d}}),count:x.eps.length}));
+  SERIES=d.series.filter(x=>!HIDE.includes(x.id)).map((x,i)=>({...x,color:COLORS[i%COLORS.length],eps:x.eps.map(e=>{const d=new Date(e.at);if(e.nt){const m=new Date(d.toLocaleString('en-US',{timeZone:'Europe/Moscow'}));m.setHours(12,0,0,0);return{n:e.n,d:m,nt:1}}return{n:e.n,d}}),count:x.eps.length}));
   const u=new Date(d.updated);document.getElementById('upd').textContent=` Обновлено: ${fmt(u)}, ${hm(u)}.`;
   route();
 }).catch(()=>{app.innerHTML='<p class="empty">Не удалось загрузить расписание. Обновите страницу.</p>'});
