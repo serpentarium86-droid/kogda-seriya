@@ -944,29 +944,6 @@
   ]
  },
  {
-  "id": "kp-9008769",
-  "kp": 9008769,
-  "title": "Тревожные люди",
-  "orig": "Anxious People",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "комедия"
-  ],
-  "url": "https://www.kinopoisk.ru/film/9008769/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-07T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-5699476",
   "kp": 5699476,
   "title": "Над бездной",
@@ -1487,6 +1464,31 @@
    "комедия"
   ],
   "url": "https://www.kinopoisk.ru/film/13928833/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-5034547",
+  "kp": 5034547,
+  "title": "Блокадный футбол",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5034547.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "документальный",
+   "спорт",
+   "военный"
+  ],
+  "url": "https://www.kinopoisk.ru/film/5034547/",
   "eps": [
    {
     "n": 0,
