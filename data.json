@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:13:07Z",
+ "updated": "2026-12-24T12:58:28Z",
  "series": [
   {
    "id": "harry-potter",
@@ -533,18 +533,10 @@
     },
     {
      "n": 14,
-     "at": "2027-02-22T01:00:00+00:00"
-    },
-    {
-     "n": 15,
-     "at": "2027-03-01T01:30:00+00:00"
-    },
-    {
-     "n": 16,
      "at": "2027-02-22T01:30:00+00:00"
     },
     {
-     "n": 17,
+     "n": 15,
      "at": "2027-03-01T01:30:00+00:00"
     }
    ]
@@ -3919,6 +3911,10 @@
     {
      "n": 12,
      "at": "2026-12-23T12:30:00+00:00"
+    },
+    {
+     "n": 13,
+     "at": "2026-12-30T12:30:00+00:00"
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q105602572"
@@ -4186,254 +4182,6 @@
    ]
   },
   {
-   "id": "kp-432424",
-   "kp": 432424,
-   "title": "Сумерки. Сага. Рассвет: Часть 1",
-   "orig": "The Twilight Saga: Breaking Dawn - Part 1",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/432424.jpg",
-   "about": "«Су́мерки. Са́га. Рассве́т: Часть 1» (англ.",
-   "ru": true,
-   "genres": [
-    "фэнтези",
-    "драма",
-    "мелодрама"
-   ],
-   "url": "https://www.kinopoisk.ru/film/432424/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BC%D0%B5%D1%80%D0%BA%D0%B8._%D0%A1%D0%B0%D0%B3%D0%B0._%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82%3A_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_1"
-  },
-  {
-   "id": "kp-11474234",
-   "kp": 11474234,
-   "title": "Ёлки 13",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11474234.jpg",
-   "about": "«Ёлки 13» — будущий российский комедийный новогодний фильм. Является тринадцатой основной частью в серии фильмов, четырнадцатой по счёту, а также прямым продолжением «Ёлки 12». Главные роли в ленте исполнили Сергей Бурунов, Валентина Ляпина, Александр Шепс, Екатерина Шкуро, Сергей Романович, Глеб Калюжный, Полина Гухман, Татьяна Догилева и Фёдор Добронравов.",
-   "ru": true,
-   "genres": [
-    "комедия",
-    "семейный"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11474234/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%81%D0%BB%D0%BA%D0%B8_13"
-  },
-  {
-   "id": "kp-7044512",
-   "kp": 7044512,
-   "title": "Кай и Герда: Путешествие к Снежной королеве",
-   "orig": "Reisen mot nord",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7044512.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "мультфильм",
-    "фэнтези",
-    "приключения"
-   ],
-   "url": "https://www.kinopoisk.ru/film/7044512/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-8883334",
-   "kp": 8883334,
-   "title": "Падший",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883334.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/8883334/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-1313392",
-   "kp": 1313392,
-   "title": "Ноябрь 63",
-   "orig": "November 1963",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1313392.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "криминал",
-    "биография"
-   ],
-   "url": "https://www.kinopoisk.ru/film/1313392/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-11823383",
-   "kp": 11823383,
-   "title": "Чернила",
-   "orig": "Ink",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11823383.jpg",
-   "about": "«Чернила» — биографический фильм 2026 года режиссёра Дэнни Бойла. Сценарий фильма адаптирован Джеймсом Грэмом на основе собственной одноимённой пьесы.",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "драма",
-    "биография"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11823383/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%BB%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
-  },
-  {
-   "id": "kp-8073694",
-   "kp": 8073694,
-   "title": "Песни джиннов",
-   "orig": "Jinn Songs",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8073694.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "музыка",
-    "драма"
-   ],
-   "url": "https://www.kinopoisk.ru/film/8073694/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-14392051",
-   "kp": 14392051,
-   "title": "Созданный в Бездне: Тайна пробуждения",
-   "orig": "Made in Abyss: Mezameru Shinpi",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14392051.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "аниме",
-    "мультфильм",
-    "фэнтези"
-   ],
-   "url": "https://www.kinopoisk.ru/film/14392051/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-13360516",
-   "kp": 13360516,
-   "title": "Родная кровь",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13360516.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/13360516/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-13803967",
-   "kp": 13803967,
-   "title": "Взрослые под присмотром",
-   "orig": "Arkipelag",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13803967.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "драма",
-    "комедия",
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/13803967/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-13899005",
    "kp": 13899005,
    "title": "TheatreHD: Венская опера: Волшебная флейта",
@@ -4629,29 +4377,6 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
-   "id": "kp-11226275",
-   "kp": 11226275,
-   "title": "Бочка",
-   "orig": "",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11226275/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-17T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-12067104",
    "kp": 12067104,
    "title": "Как пережить брак",
@@ -4675,6 +4400,29 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BA_%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D1%82%D1%8C_%D0%B1%D1%80%D0%B0%D0%BA"
+  },
+  {
+   "id": "kp-11226275",
+   "kp": 11226275,
+   "title": "Бочка",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11226275/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-17T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
   },
   {
    "id": "kp-8230870",
@@ -7248,6 +6996,26 @@
    "about_src": "https://www.wikidata.org/entity/Q136231215"
   },
   {
+   "id": "film-q136391219",
+   "title": "Чернила",
+   "orig": "Ink",
+   "type": "Кино",
+   "platform": "мировая премьера",
+   "season": 0,
+   "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
+   "about": "Фильм Дэнни Бойла (2026). Жанр: драматический фильм, биографический фильм. Режиссёр: Дэнни Бойл. В ролях: Гай Пирс, Клэр Фой, Джонатан Хайд, Патрик Кеннеди.",
+   "ru": false,
+   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%BB%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q136391219"
+  },
+  {
    "id": "film-q136410908",
    "title": "Bad Day",
    "orig": "Bad Day",
@@ -7306,26 +7074,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q136458718"
-  },
-  {
-   "id": "film-q137356269",
-   "title": "Бадди",
-   "orig": "Buddy",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/4/4d/Buddy_%282026_film%29_poster.jpg",
-   "about": "Фильм Каспера Келли (2026). Жанр: чёрный юмор, фильм ужасов, слэшер. Режиссёр: Каспер Келли. В ролях: Майкл Шеннон, Тофер Грейс, Паттон Освальт, Кристин Милиоти.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%B4%D0%B8_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q137356269"
   },
   {
    "id": "film-q137612975",
@@ -7426,26 +7174,6 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9"
-  },
-  {
-   "id": "film-q134480207",
-   "title": "Выход 8",
-   "orig": "Exit 8",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/The_exit_8_film.jpeg",
-   "about": "Японский фильм в жанре психологического хоррора 2025 года. Жанр: психологические ужасы, психологический фильм ужасов, психологический фильм-триллер. Режиссёр: Гэнки Кавамура. В ролях: Кадзунари Ниномия, Нана Комацу, Кавачи Ямато.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%85%D0%BE%D0%B4_8",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-10T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q134480207"
   },
   {
    "id": "film-q134548431",

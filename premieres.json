@@ -438,29 +438,6 @@
   ]
  },
  {
-  "id": "kp-11226275",
-  "kp": 11226275,
-  "title": "Бочка",
-  "orig": "",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "триллер"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11226275/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-12067104",
   "kp": 12067104,
   "title": "Как пережить брак",
@@ -476,6 +453,29 @@
    "комедия"
   ],
   "url": "https://www.kinopoisk.ru/film/12067104/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-11226275",
+  "kp": 11226275,
+  "title": "Бочка",
+  "orig": "",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11226275/",
   "eps": [
    {
     "n": 0,
