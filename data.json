@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:52:04Z",
+ "updated": "2026-12-25T22:19:43Z",
  "series": [
   {
    "id": "harry-potter",
@@ -5647,30 +5647,6 @@
    ]
   },
   {
-   "id": "kp-8475943",
-   "kp": 8475943,
-   "title": "Паранормальные явления. Удушье",
-   "orig": "Wan zhi xi",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8475943.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы",
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/8475943/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-01-28T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-12120183",
    "kp": 12120183,
    "title": "Голос русалки",
@@ -6305,6 +6281,29 @@
    ]
   },
   {
+   "id": "kp-15331286",
+   "kp": 15331286,
+   "title": "Кукла. Наследие Аннабель",
+   "orig": "The Doll Ghawiah",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15331286.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15331286/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
    "id": "kp-13584633",
    "kp": 13584633,
    "title": "Астрал. Наследие",
@@ -6451,30 +6450,6 @@
    ]
   },
   {
-   "id": "kp-11279270",
-   "kp": 11279270,
-   "title": "Заклятье. Новая сущность",
-   "orig": "What Happened to Doris?",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11279270.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы",
-    "драма"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11279270/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-18T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-13310397",
    "kp": 13310397,
    "title": "Барабашка",
@@ -6539,29 +6514,6 @@
     "семейный"
    ],
    "url": "https://www.kinopoisk.ru/film/14087323/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-18T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-15331286",
-   "kp": 15331286,
-   "title": "Кукла. Наследие Аннабель",
-   "orig": "The Doll Ghawiah",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15331286.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы"
-   ],
-   "url": "https://www.kinopoisk.ru/film/15331286/",
    "eps": [
     {
      "n": 0,
