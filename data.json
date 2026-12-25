@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:55:35Z",
+ "updated": "2026-12-25T12:52:04Z",
  "series": [
   {
    "id": "harry-potter",
@@ -1670,6 +1670,50 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q134719215"
+  },
+  {
+   "id": "all-creatures-great-and-small",
+   "tvmaze": 42836,
+   "url": "https://www.tvmaze.com/shows/42836/all-creatures-great-and-small",
+   "title": "О всех созданиях - больших и малых",
+   "orig": "All Creatures Great and Small",
+   "type": "Сериал",
+   "platform": "5",
+   "season": 7,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646634.jpg",
+   "about": "«О всех созданиях — больших и малых» — телесериал 2020 года, основанный на одноимённых книгах о ветеринаре из Йоркшира, написанных Альфом Уайтом под псевдонимом Джеймс Хэрриот. Первый сезон из шести эпизодов и специального рождественского эпизода, был снят к 50-летию публикации первой книги из серии о Джеймсе Херриоте.",
+   "ru": false,
+   "eps": [
+    {
+     "n": 1,
+     "at": "2026-09-17T20:00:00+00:00"
+    },
+    {
+     "n": 2,
+     "at": "2026-09-24T20:00:00+00:00"
+    },
+    {
+     "n": 3,
+     "at": "2026-10-01T20:00:00+00:00"
+    },
+    {
+     "n": 4,
+     "at": "2026-10-08T20:00:00+00:00"
+    },
+    {
+     "n": 5,
+     "at": "2026-10-15T20:00:00+00:00"
+    },
+    {
+     "n": 6,
+     "at": "2026-10-22T20:00:00+00:00"
+    },
+    {
+     "n": 7,
+     "at": "2026-12-24T21:00:00+00:00"
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9E_%D0%B2%D1%81%D0%B5%D1%85_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D1%85_%E2%80%94_%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D1%85_%D0%B8_%D0%BC%D0%B0%D0%BB%D1%8B%D1%85_%28%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%2C_2020%29"
   },
   {
    "id": "frisco-king",
@@ -5254,6 +5298,31 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D0%BC-%D1%82%D0%B0%D0%B9%D0%BC_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
   },
   {
+   "id": "kp-8431006",
+   "kp": 8431006,
+   "title": "Искусственный интеллект",
+   "orig": "Artificial",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8431006.jpg",
+   "about": "«Искусственный интеллект» — биографический комедийно-драматический фильм режиссёра Луки Гуаданьино по сценарию Саймона Рича. Главные роли в фильме исполнили Эндрю Гарфилд, Юра Борисов и Моника Барбаро.",
+   "ru": true,
+   "genres": [
+    "биография",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8431006/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
+  },
+  {
    "id": "kp-6739719",
    "kp": 6739719,
    "title": "В чужой шкуре",
@@ -5278,31 +5347,6 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%92_%D1%87%D1%83%D0%B6%D0%BE%D0%B9_%D1%88%D0%BA%D1%83%D1%80%D0%B5_%28%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
-  },
-  {
-   "id": "kp-8431006",
-   "kp": 8431006,
-   "title": "Искусственный интеллект",
-   "orig": "Artificial",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8431006.jpg",
-   "about": "«Искусственный интеллект» — биографический комедийно-драматический фильм режиссёра Луки Гуаданьино по сценарию Саймона Рича. Главные роли в фильме исполнили Эндрю Гарфилд, Юра Борисов и Моника Барбаро.",
-   "ru": true,
-   "genres": [
-    "биография",
-    "драма"
-   ],
-   "url": "https://www.kinopoisk.ru/film/8431006/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-01-21T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
    "id": "kp-5123363",
@@ -6188,20 +6232,22 @@
    ]
   },
   {
-   "id": "kp-5449208",
-   "kp": 5449208,
-   "title": "Найти короля",
-   "orig": "Wangeul chajaseo",
+   "id": "kp-1180760",
+   "kp": 1180760,
+   "title": "Итакуа",
+   "orig": "Ithaqua",
    "type": "Кино",
    "platform": "в кинотеатрах России",
    "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5449208.jpg",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1180760.jpg",
    "about": "",
    "ru": true,
    "genres": [
-    "фантастика"
+    "ужасы",
+    "вестерн",
+    "боевик"
    ],
-   "url": "https://www.kinopoisk.ru/film/5449208/",
+   "url": "https://www.kinopoisk.ru/film/1180760/",
    "eps": [
     {
      "n": 0,
@@ -6598,32 +6644,6 @@
    ]
   },
   {
-   "id": "kp-6382694",
-   "kp": 6382694,
-   "title": "4 сорванца и дед-аферист",
-   "orig": "4 Kids Walk Into a Bank",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6382694.jpg",
-   "about": "«Как ограбить банк» — будущая американская чёрная комедия, режиссёрский дебют Фрэнки Шоу. Шоу также стала соавтором сценария, изначально написанного Мэттом Робинсоном.",
-   "ru": true,
-   "genres": [
-    "комедия",
-    "криминал",
-    "детектив"
-   ],
-   "url": "https://www.kinopoisk.ru/film/6382694/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-25T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BA_%D0%BE%D0%B3%D1%80%D0%B0%D0%B1%D0%B8%D1%82%D1%8C_%D0%B1%D0%B0%D0%BD%D0%BA_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2027%29"
-  },
-  {
    "id": "kp-7447222",
    "kp": 7447222,
    "title": "Ваня",
@@ -6709,6 +6729,31 @@
     "ужасы"
    ],
    "url": "https://www.kinopoisk.ru/film/11813650/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11487354",
+   "kp": 11487354,
+   "title": "Острый «чили» пальчик",
+   "orig": "Chili Finger",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11487354.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11487354/",
    "eps": [
     {
      "n": 0,
@@ -7027,46 +7072,6 @@
    "about_src": "https://www.wikidata.org/entity/Q136231215"
   },
   {
-   "id": "film-q136391219",
-   "title": "Чернила",
-   "orig": "Ink",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
-   "about": "Фильм Дэнни Бойла (2026). Жанр: драматический фильм, биографический фильм. Режиссёр: Дэнни Бойл. В ролях: Гай Пирс, Клэр Фой, Джонатан Хайд, Патрик Кеннеди.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%BB%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-11T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q136391219"
-  },
-  {
-   "id": "film-q136410908",
-   "title": "Bad Day",
-   "orig": "Bad Day",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bad_Day_poster.jpg",
-   "about": "Жанр: комедийный боевик. Режиссёр: Джейк Зиманский. В ролях: Эд О’Нилл, Кэмерон Диас, Бен Шварц, Роб Кордри.",
-   "ru": false,
-   "url": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-11T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q136410908"
-  },
-  {
    "id": "film-q136428321",
    "title": "Плетёный муж",
    "orig": "Wicker",
@@ -7085,26 +7090,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q136428321"
-  },
-  {
-   "id": "film-q136458718",
-   "title": "Роза",
-   "orig": "Rose",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/Rose_2026_film_poster.jpg",
-   "about": "Исторический фильм 2026 года. Жанр: драматический фильм, исторический фильм. Режиссёр: Маркус Шляйнцер. В ролях: Сандра Хюллер, Роберт Гвиздек, Мария-Виктория Драгус, Годехард Гиз.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-11T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q136458718"
   },
   {
    "id": "film-q137612975",
