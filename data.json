@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:54:19Z",
+ "updated": "2026-12-26T12:09:45Z",
  "series": [
   {
    "id": "harry-potter",
@@ -2267,7 +2267,7 @@
    "type": "Сериал",
    "platform": "Great American Pure Flix",
    "season": 2026,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/573/1432539.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648629.jpg",
    "about": "",
    "ru": false,
    "eps": [
@@ -4206,31 +4206,6 @@
     {
      "n": 13,
      "at": "2026-12-19T15:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "kp-13899005",
-   "kp": 13899005,
-   "title": "TheatreHD: Венская опера: Волшебная флейта",
-   "orig": "Wiener Staatsoper: Die Zauberflöte",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13899005.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "фэнтези",
-    "драма",
-    "мелодрама"
-   ],
-   "url": "https://www.kinopoisk.ru/film/13899005/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-12T09:00:00+00:00",
-     "nt": 1
     }
    ]
   },
