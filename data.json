@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:13:59Z",
+ "updated": "2026-12-27T03:33:15Z",
  "series": [
   {
    "id": "harry-potter",
@@ -5601,29 +5601,6 @@
    ]
   },
   {
-   "id": "kp-14087331",
-   "kp": 14087331,
-   "title": "Паранормальное явление. Исчезнувшие",
-   "orig": "Cat Cam",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы"
-   ],
-   "url": "https://www.kinopoisk.ru/film/14087331/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-01-28T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-6554085",
    "kp": 6554085,
    "title": "Красные скалы",
@@ -5638,6 +5615,30 @@
     "драма"
    ],
    "url": "https://www.kinopoisk.ru/film/6554085/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13830270",
+   "kp": 13830270,
+   "title": "Лето нашей страсти",
+   "orig": "Días de agosto",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13830270.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мелодрама",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13830270/",
    "eps": [
     {
      "n": 0,
@@ -5843,21 +5844,20 @@
    ]
   },
   {
-   "id": "kp-13830270",
-   "kp": 13830270,
-   "title": "Лето нашей страсти",
-   "orig": "Días de agosto",
+   "id": "kp-14087331",
+   "kp": 14087331,
+   "title": "Паранормальное явление. Исчезнувшие",
+   "orig": "Cat Cam",
    "type": "Кино",
    "platform": "в кинотеатрах России",
    "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13830270.jpg",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
    "about": "",
    "ru": true,
    "genres": [
-    "мелодрама",
-    "триллер"
+    "ужасы"
    ],
-   "url": "https://www.kinopoisk.ru/film/13830270/",
+   "url": "https://www.kinopoisk.ru/film/14087331/",
    "eps": [
     {
      "n": 0,
@@ -5932,6 +5932,27 @@
     "драма"
    ],
    "url": "https://www.kinopoisk.ru/film/15308920/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8915211",
+   "kp": 8915211,
+   "title": "Мы одной крови",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [],
+   "url": "https://www.kinopoisk.ru/film/8915211/",
    "eps": [
     {
      "n": 0,
@@ -6189,20 +6210,22 @@
    ]
   },
   {
-   "id": "kp-13547411",
-   "kp": 13547411,
-   "title": "Астрал. Пожиратель снов",
-   "orig": "Parasomnia",
+   "id": "kp-11204951",
+   "kp": 11204951,
+   "title": "Челюсти: Кровавая бухта",
+   "orig": "The Bay",
    "type": "Кино",
    "platform": "в кинотеатрах России",
    "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547411.jpg",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11204951.jpg",
    "about": "",
    "ru": true,
    "genres": [
-    "ужасы"
+    "ужасы",
+    "триллер",
+    "драма"
    ],
-   "url": "https://www.kinopoisk.ru/film/13547411/",
+   "url": "https://www.kinopoisk.ru/film/11204951/",
    "eps": [
     {
      "n": 0,
@@ -6420,6 +6443,29 @@
     "драма"
    ],
    "url": "https://www.kinopoisk.ru/film/11990785/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13547411",
+   "kp": 13547411,
+   "title": "Астрал. Пожиратель снов",
+   "orig": "Parasomnia",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547411.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13547411/",
    "eps": [
     {
      "n": 0,
@@ -6709,29 +6755,6 @@
     "фантастика"
    ],
    "url": "https://www.kinopoisk.ru/film/10283188/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-02-25T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "kp-11024790",
-   "kp": 11024790,
-   "title": "Проклятое приложение",
-   "orig": "Gwisin bureuneun aep: yeong",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "ужасы"
-   ],
-   "url": "https://www.kinopoisk.ru/film/11024790/",
    "eps": [
     {
      "n": 0,
