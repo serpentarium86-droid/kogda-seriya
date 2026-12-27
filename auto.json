@@ -1,33 +1,15 @@
 [
  {
-  "tvmaze": 77778,
-  "title": "Институт",
-  "type": "Сериал",
-  "orig": "The Institute"
- },
- {
-  "tvmaze": 34685,
-  "title": "Позолоченный век",
-  "type": "Сериал",
-  "orig": "The Gilded Age"
- },
- {
   "tvmaze": 56778,
   "title": "Непослушная мартышка",
   "type": "Сериал",
   "orig": "Bad Monkey"
  },
  {
-  "tvmaze": 66811,
-  "title": "Ноктюрн",
+  "tvmaze": 3371,
+  "title": "Unforgotten",
   "type": "Сериал",
-  "orig": "Nocturne"
- },
- {
-  "tvmaze": 41632,
-  "title": "Эмили в Париже",
-  "type": "Сериал",
-  "orig": "Emily in Paris"
+  "orig": "Unforgotten"
  },
  {
   "tvmaze": 63266,
@@ -36,40 +18,22 @@
   "orig": "Animal Control"
  },
  {
-  "tvmaze": 63498,
-  "title": "Клиника святого Дэниса (телесериал)",
-  "type": "Сериал",
-  "orig": "St. Denis Medical"
- },
- {
-  "tvmaze": 84605,
-  "title": "The Fall and Rise of Reggie Dinkins",
-  "type": "Сериал",
-  "orig": "The Fall and Rise of Reggie Dinkins"
- },
- {
-  "tvmaze": 49930,
-  "title": "Зачистка",
-  "type": "Сериал",
-  "orig": "The Cleaner"
- },
- {
   "tvmaze": 82227,
   "title": "Клюшка",
   "type": "Сериал",
   "orig": "Stick"
  },
  {
-  "tvmaze": 84261,
-  "title": "12 12 12",
+  "tvmaze": 63510,
+  "title": "Чёрный снег (телесериал)",
   "type": "Сериал",
-  "orig": "12 12 12"
+  "orig": "Black Snow"
  },
  {
-  "tvmaze": 42836,
-  "title": "О всех созданиях - больших и малых",
+  "tvmaze": 3142,
+  "title": "Доктор Фостер",
   "type": "Сериал",
-  "orig": "All Creatures Great and Small"
+  "orig": "Doctor Foster"
  },
  {
   "tvmaze": 85216,
@@ -84,52 +48,22 @@
   "orig": "P-Valley"
  },
  {
-  "tvmaze": 68919,
-  "title": "Людвиг",
+  "tvmaze": 90324,
+  "title": "The Rockford Files",
   "type": "Сериал",
-  "orig": "Ludwig"
+  "orig": "The Rockford Files"
  },
  {
-  "tvmaze": 31396,
-  "title": "Чёрный клевер",
-  "type": "Аниме",
-  "orig": "Black Clover"
- },
- {
-  "tvmaze": 80059,
-  "title": "Другая сестра Беннет",
+  "tvmaze": 75144,
+  "title": "Baywatch",
   "type": "Сериал",
-  "orig": "The Other Bennet Sister"
+  "orig": "Baywatch"
  },
  {
-  "tvmaze": 65072,
-  "title": "Universal Basic Guys",
-  "type": "Мультсериал",
-  "orig": "Universal Basic Guys"
- },
- {
-  "tvmaze": 58638,
-  "title": "Гримсбург",
-  "type": "Мультсериал",
-  "orig": "Grimsburg"
- },
- {
-  "tvmaze": 63973,
-  "title": "Макстон Холл — Мир между нами",
+  "tvmaze": 2091,
+  "title": "Когда зовёт сердце",
   "type": "Сериал",
-  "orig": "Maxton Hall"
- },
- {
-  "tvmaze": 80035,
-  "title": "It's Florida, Man",
-  "type": "Сериал",
-  "orig": "It's Florida, Man"
- },
- {
-  "tvmaze": 53689,
-  "title": "Tokyo Revengers",
-  "type": "Аниме",
-  "orig": "Tokyo Revengers"
+  "orig": "When Calls the Heart"
  },
  {
   "tvmaze": 65860,
@@ -138,10 +72,40 @@
   "orig": "Åremorden"
  },
  {
-  "tvmaze": 79151,
-  "title": "Ranma ½",
-  "type": "Аниме",
-  "orig": "Ranma ½"
+  "tvmaze": 58638,
+  "title": "Гримсбург",
+  "type": "Мультсериал",
+  "orig": "Grimsburg"
+ },
+ {
+  "tvmaze": 91281,
+  "title": "The Day",
+  "type": "Сериал",
+  "orig": "The Day"
+ },
+ {
+  "tvmaze": 75360,
+  "title": "Отлив (сериал)",
+  "type": "Сериал",
+  "orig": "The Twin"
+ },
+ {
+  "tvmaze": 80035,
+  "title": "It's Florida, Man",
+  "type": "Сериал",
+  "orig": "It's Florida, Man"
+ },
+ {
+  "tvmaze": 64815,
+  "title": "Убийство на борту",
+  "type": "Сериал",
+  "orig": "The Good Ship Murder"
+ },
+ {
+  "tvmaze": 65072,
+  "title": "Universal Basic Guys",
+  "type": "Мультсериал",
+  "orig": "Universal Basic Guys"
  },
  {
   "tvmaze": 93302,
@@ -150,46 +114,10 @@
   "orig": "Wentworth: Halfway Home"
  },
  {
-  "tvmaze": 77158,
-  "title": "Amandaland",
+  "tvmaze": 46668,
+  "title": "Tyler Perry's Ruthless",
   "type": "Сериал",
-  "orig": "Amandaland"
- },
- {
-  "tvmaze": 75058,
-  "title": "Тайны Эйнсли МакГрегор",
-  "type": "Сериал",
-  "orig": "Ainsley MacGregor Mysteries"
- },
- {
-  "tvmaze": 52178,
-  "title": "Пожиратель звёзд",
-  "type": "Дунхуа",
-  "orig": "Swallowed Star"
- },
- {
-  "tvmaze": 73598,
-  "title": "Sasaki and Peeps",
-  "type": "Аниме",
-  "orig": "Sasaki and Peeps"
- },
- {
-  "tvmaze": 69696,
-  "title": "Магия вернувшегося должна быть особенной",
-  "type": "Аниме",
-  "orig": "A Returner's Magic Should Be Special"
- },
- {
-  "tvmaze": 83670,
-  "title": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
-  "type": "Аниме",
-  "orig": "The Exiled Heavy Knight Knows How to Game the System"
- },
- {
-  "tvmaze": 77259,
-  "title": "Тёмный демон",
-  "type": "Аниме",
-  "orig": "Tougen Anki: Legend of the Cursed Blood"
+  "orig": "Tyler Perry's Ruthless"
  },
  {
   "tvmaze": 93969,
@@ -198,40 +126,10 @@
   "orig": "Dragon Ball Super: Beerus"
  },
  {
-  "tvmaze": 75572,
-  "title": "Blue Box",
-  "type": "Аниме",
-  "orig": "Blue Box"
- },
- {
-  "tvmaze": 91404,
-  "title": "The Secret Diary of Adrian Mole Aged 13¾",
-  "type": "Сериал",
-  "orig": "The Secret Diary of Adrian Mole Aged 13¾"
- },
- {
-  "tvmaze": 65593,
-  "title": "Волшебник ледяного клинка правит миром",
-  "type": "Аниме",
-  "orig": "The Iceblade Sorcerer Shall Rule the World"
- },
- {
-  "tvmaze": 90251,
-  "title": "Ледяная стена",
-  "type": "Аниме",
-  "orig": "The Ramparts of Ice"
- },
- {
-  "tvmaze": 2871,
-  "title": "Ace of Diamond",
-  "type": "Аниме",
-  "orig": "Ace of Diamond"
- },
- {
-  "tvmaze": 94499,
-  "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью: Я могу накладывать «очки усиления» не только на оружие, но и на что угодно, в любой момент отменяя эффект по собственной воле, а с теми, кто остался, всё нормально?",
-  "type": "Аниме",
-  "orig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+  "tvmaze": 52178,
+  "title": "Пожиратель звёзд",
+  "type": "Дунхуа",
+  "orig": "Swallowed Star"
  },
  {
   "tvmaze": 78625,
@@ -240,22 +138,22 @@
   "orig": "Disney Twisted-Wonderland: The Animation"
  },
  {
-  "tvmaze": 55377,
-  "title": "The Detective is Already Dead",
+  "tvmaze": 77259,
+  "title": "Тёмный демон",
   "type": "Аниме",
-  "orig": "The Detective is Already Dead"
+  "orig": "Tougen Anki: Legend of the Cursed Blood"
  },
  {
-  "tvmaze": 80525,
-  "title": "Family Planning",
-  "type": "Сериал",
-  "orig": "Family Planning"
+  "tvmaze": 75572,
+  "title": "Blue Box",
+  "type": "Аниме",
+  "orig": "Blue Box"
  },
  {
-  "tvmaze": 59405,
-  "title": "Пощади меня, великий господин!",
-  "type": "Дунхуа",
-  "orig": "Spare Me, Great Lord!"
+  "tvmaze": 4202,
+  "title": "Monogatari Series",
+  "type": "Аниме",
+  "orig": "Monogatari Series"
  },
  {
   "tvmaze": 82481,
@@ -264,9 +162,111 @@
   "orig": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
  },
  {
-  "tvmaze": 93848,
-  "title": "Магический исследователь",
+  "tvmaze": 61375,
+  "title": "Aoashi",
   "type": "Аниме",
-  "orig": "Magical Explorer"
+  "orig": "Aoashi"
+ },
+ {
+  "tvmaze": 2871,
+  "title": "Ace of Diamond",
+  "type": "Аниме",
+  "orig": "Ace of Diamond"
+ },
+ {
+  "tvmaze": 55377,
+  "title": "Детектив уже мёртв",
+  "type": "Аниме",
+  "orig": "The Detective is Already Dead"
+ },
+ {
+  "tvmaze": 59405,
+  "title": "Пощади меня, великий господин!",
+  "type": "Дунхуа",
+  "orig": "Spare Me, Great Lord!"
+ },
+ {
+  "tvmaze": 94518,
+  "title": "Full Clearing Another World under a Goddess with Zero Believers",
+  "type": "Аниме",
+  "orig": "Full Clearing Another World under a Goddess with Zero Believers"
+ },
+ {
+  "tvmaze": 92733,
+  "title": "Псайрен",
+  "type": "Аниме",
+  "orig": "PSYREN"
+ },
+ {
+  "tvmaze": 54894,
+  "title": "Безупречный мир",
+  "type": "Дунхуа",
+  "orig": "Wanmei Shijie"
+ },
+ {
+  "tvmaze": 80525,
+  "title": "Family Planning",
+  "type": "Сериал",
+  "orig": "Family Planning"
+ },
+ {
+  "tvmaze": 49302,
+  "title": "Путешествие к бессмертию",
+  "type": "Дунхуа",
+  "orig": "Fanren Xiu Xian Chuan Zhi Fanren Feng Qi Tian Nan"
+ },
+ {
+  "tvmaze": 48793,
+  "title": "Переворот военного движения",
+  "type": "Дунхуа",
+  "orig": "Wu Dong Qian Kun"
+ },
+ {
+  "tvmaze": 94436,
+  "title": "There Is Also a Hole in the Student Organization!",
+  "type": "Аниме",
+  "orig": "There Is Also a Hole in the Student Organization!"
+ },
+ {
+  "tvmaze": 80679,
+  "title": "Hotel Inhumans",
+  "type": "Аниме",
+  "orig": "Hotel Inhumans"
+ },
+ {
+  "tvmaze": 69679,
+  "title": "Боевой континент 2: Непревзойдённый клан Тан",
+  "type": "Дунхуа",
+  "orig": "Soul Land 2: The Unrivaled Tang Sect"
+ },
+ {
+  "tvmaze": 68583,
+  "title": "Окутывая небеса",
+  "type": "Дунхуа",
+  "orig": "Shrouding the Heavens"
+ },
+ {
+  "tvmaze": 71544,
+  "title": "Противостояние Святого",
+  "type": "Дунхуа",
+  "orig": "Xian Ni"
+ },
+ {
+  "tvmaze": 49652,
+  "title": "Вечная воля",
+  "type": "Дунхуа",
+  "orig": "Yi Nian Yong Heng"
+ },
+ {
+  "tvmaze": 69998,
+  "title": "Лазурное наследие",
+  "type": "Дунхуа",
+  "orig": "Cang Yuan Tu"
+ },
+ {
+  "tvmaze": 62143,
+  "title": "Противостоящий Небесам",
+  "type": "Дунхуа",
+  "orig": "Against the Sky Supreme"
  }
 ]
