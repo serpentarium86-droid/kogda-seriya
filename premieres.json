@@ -192,6 +192,30 @@
   ]
  },
  {
+  "id": "kp-7464246",
+  "kp": 7464246,
+  "title": "ДримКвил. Корпорация грез",
+  "orig": "Dreamquil",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "фантастика",
+   "триллер"
+  ],
+  "url": "https://www.kinopoisk.ru/film/7464246/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-11226275",
   "kp": 11226275,
   "title": "Бочка",
@@ -230,30 +254,6 @@
    "драма"
   ],
   "url": "https://www.kinopoisk.ru/film/8230870/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-7464246",
-  "kp": 7464246,
-  "title": "ДримКвил. Корпорация грез",
-  "orig": "Dreamquil",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "фантастика",
-   "триллер"
-  ],
-  "url": "https://www.kinopoisk.ru/film/7464246/",
   "eps": [
    {
     "n": 0,
@@ -818,30 +818,6 @@
   ]
  },
  {
-  "id": "kp-5501641",
-  "kp": 5501641,
-  "title": "Талант к убийству",
-  "orig": "A Talent for Murder",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5501641.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "триллер",
-   "драма"
-  ],
-  "url": "https://www.kinopoisk.ru/film/5501641/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-14T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
   "id": "kp-10430772",
   "kp": 10430772,
   "title": "Бункер",
@@ -857,6 +833,30 @@
    "драма"
   ],
   "url": "https://www.kinopoisk.ru/film/10430772/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-5501641",
+  "kp": 5501641,
+  "title": "Талант к убийству",
+  "orig": "A Talent for Murder",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5501641.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/5501641/",
   "eps": [
    {
     "n": 0,
