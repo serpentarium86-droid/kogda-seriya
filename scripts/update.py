@@ -312,9 +312,19 @@ if kp is not None:
     json.dump(kp, open('premieres.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 kp = [m for m in load('premieres.json', []) if m['eps'][0]['at'] >= cutoff]
 norm = lambda t: re.sub(r'[^а-яёa-z0-9]', '', (t or '').lower())
+# Фильмы, добавленные вручную через админку: они важнее найденных автоматически
+films = [{'id': 'film-' + f['q'].lower(), 'title': f['title'], 'orig': f.get('orig', ''), 'type': 'Кино',
+          'platform': 'в России' if f.get('ru') else 'мировая премьера', 'season': 0, 'poster': f['poster'],
+          'about': f.get('about', ''), 'ru': bool(f.get('ru')), 'url': f.get('url') or f"https://www.wikidata.org/wiki/{f['q']}",
+          'eps': [{'n': 0, 'at': f['date'] + 'T09:00:00+00:00', 'nt': 1}]} for f in load('films.json', [])]
+film_ids = {f['id'] for f in films}
+film_names = {norm(n) for f in films for n in (f['title'], f['orig'])} - {''}
+is_new = lambda m: m['id'] not in film_ids and norm(m['title']) not in film_names and norm(m['orig']) not in film_names
+kp = [m for m in kp if is_new(m)]
+out += [f for f in films if f['eps'][0]['at'] >= cutoff]
 kp_names = {norm(m['title']) for m in kp} | {norm(m['orig']) for m in kp if m['orig']}
 out += kp + [m for m in load('movies.json', []) if m['eps'][0]['at'] >= cutoff
-             and norm(m['title']) not in kp_names and norm(m['orig']) not in kp_names]
+             and is_new(m) and norm(m['title']) not in kp_names and norm(m['orig']) not in kp_names]
 # Описания на русском: кэш about.json, новые ищем в Википедии/Викиданных
 cache = load('about.json', {})
 need = [f"kp:{x['kp']}" if x.get('kp') else ('film:' + x['id'][5:].upper()) if x['type'] == 'Кино' else f"tv:{x['tvmaze']}" for x in out]
@@ -326,6 +336,14 @@ if missing:
 for x, k in zip(out, need):
     if not x.get('about') and cache.get(k):
         x['about'] = cache[k]['text']; x['about_src'] = cache[k]['src']
+# Правки из админки для того, что сайт подобрал сам: {id: {title, type, about, ru, poster, platform, date}}
+edits, manual_ids = load('edits.json', {}), {m['tvmaze'] for m in manual}
+for x in out:
+    ed = edits.get(x['id'])
+    if not ed or x.get('tvmaze') in manual_ids or x['id'] in film_ids: continue
+    x.update({k: ed[k] for k in ('title', 'type', 'about', 'ru', 'poster', 'platform') if k in ed})
+    if ed.get('date') and x['type'] == 'Кино': x['eps'][0]['at'] = ed['date'] + 'T09:00:00+00:00'
+    if ed.get('about_src') == '' or not x['about']: x.pop('about_src', None)
 hidden = set(load('hide.json', []))  # скрытые через админку
 out = [x for x in out if x['id'] not in hidden]
 json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'series': out},

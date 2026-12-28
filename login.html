@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Вход · Когда серия</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--bg2:light-dark(#f3f4f6,#1b1f25);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#646b78,#9aa3b2);--line:light-dark(#e6e8ec,#272c34);--acc:#e8173f;--ok:#16a34a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Manrope,system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.top{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:800;font-size:19px;text-decoration:none;color:inherit}.logo b{color:var(--acc)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;padding:10px 12px 12px;font-weight:700;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
+h1{font-size:24px;margin:20px 0 6px}h2{font-size:17px;margin:22px 0 8px}
+.sub,.note{color:var(--mute)}.note{font-size:13px}
+.box{background:var(--bg2);border-radius:14px;padding:16px;margin:14px 0}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;font-size:16px}
+textarea{min-height:90px}
+.btn{min-height:44px;border:0;border-radius:10px;padding:0 16px;font-weight:800;background:var(--acc);color:#fff;cursor:pointer}
+.btn.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.item{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.item img{width:44px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:var(--bg2);flex:none}
+.item .mid{flex:1}.item b{display:block;line-height:1.25}.item span{font-size:13px;color:var(--mute)}
+.item .tag,.tag{color:#fff;display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--ok);color:#fff;margin-left:4px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:700;z-index:20;max-width:90vw}
+.big{font-size:30px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid .box{margin:0}
+.srow{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.srow:last-child{border:0}.srow span{overflow-wrap:anywhere}
+.bars{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:12px}.bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bars i{display:block;width:100%;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}.bars span{font-size:11px;color:var(--mute);margin-top:4px}
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,calc(100% - 24px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog .wrap{padding:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="top"><a class="logo" href="./">Когда <b>серия</b></a></div></div></header>
+<main class="wrap" id="app" style="max-width:460px"></main>
+<script>
+{
+/* Токен GitHub шифруется паролем (PBKDF2 + AES-GCM) и лежит только в этом браузере.
+   Расшифрованный токен живёт в sessionStorage до закрытия вкладки. */
+const REPO='serpentarium86-droid/kogda-seriya',KEY='admin_vault',ITER=600000;
+const app=document.getElementById('app'),g=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const derive=async(pw,salt,iter)=>crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:iter},
+  await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+async function lock(token,pw){
+  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await derive(pw,salt,ITER),new TextEncoder().encode(token));
+  localStorage.setItem(KEY,JSON.stringify({v:1,iter:ITER,salt:b64(salt),iv:b64(iv),data:b64(data)}));
+}
+async function unlock(v,pw){
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:un(v.iv)},await derive(pw,un(v.salt),v.iter),un(v.data)));
+}
+/* '' — токен подходит, иначе текст ошибки */
+async function check(token){
+  let r;try{r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'}})}
+  catch(e){return 'Нет связи с GitHub. Проверьте интернет и попробуйте ещё раз'}
+  if(r.status===401)return 'GitHub не принимает этот токен: он истёк, удалён или скопирован не целиком';
+  return r.ok?'':'GitHub ответил ошибкой '+r.status;
+}
+const enter=t=>{sessionStorage.setItem('gh_session',t);location.replace('admin.html'+location.hash)};
+const vault=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+const user='<input type="text" name="username" value="admin" autocomplete="username" hidden>';
+function submit(f){
+  const b=g('go'),t=b.textContent,er=g('er');
+  g('f').onsubmit=async e=>{e.preventDefault();er.hidden=true;b.disabled=true;b.textContent='Проверяю…';
+    let m;try{m=await f()}catch(x){m='Ошибка: '+x.message}
+    if(m){er.textContent=m;er.hidden=false;b.disabled=false;b.textContent=t}};
+}
+const err='<p id="er" role="alert" style="color:var(--acc)" hidden></p>';
+
+function askPassword(note=''){
+  app.innerHTML=`<h1>Вход в админку</h1>${note?`<p style="color:var(--acc)">${esc(note)}</p>`:''}
+<form class="box" id="f">${user}<label for="pw">Пароль</label><input id="pw" type="password" name="password" autocomplete="current-password" required autofocus>${err}
+<div class="row" style="margin-top:12px"><button class="btn" id="go" style="flex:1">Войти</button></div></form>
+<p><button class="btn sec sm" id="re">Забыли пароль или нужен новый токен</button></p>`;
+  submit(async()=>{
+    let t;try{t=await unlock(vault(),g('pw').value)}catch(e){return 'Пароль не подошёл'}
+    const m=await check(t);if(m)return m;enter(t)});
+  g('re').onclick=()=>setup();
+}
+function setup(note=''){
+  app.innerHTML=`<h1>${vault()?'Новый вход':'Первый вход'}</h1>${note?`<p style="color:var(--acc)">${esc(note)}</p>`:''}
+<p class="sub">Один раз вставьте токен GitHub и придумайте пароль. Дальше в этом браузере нужен будет только пароль.</p>
+<form class="box" id="f">${user}<label for="tk">Токен GitHub</label><input id="tk" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" required style="-webkit-text-security:disc">
+<label for="pw">Придумайте пароль, от 8 символов</label><input id="pw" type="password" name="new-password" autocomplete="new-password" minlength="8" required>
+<label for="p2">Повторите пароль</label><input id="p2" type="password" autocomplete="new-password" minlength="8" required>${err}
+<div class="row" style="margin-top:12px"><button class="btn" id="go" style="flex:1">Сохранить и войти</button></div></form>
+<details class="box"><summary><b>Как получить токен</b></summary><ol style="padding-left:20px">
+<li>Откройте <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">создание токена на GitHub</a>.</li>
+<li>Repository access: <b>Only select repositories</b> → kogda-seriya.</li>
+<li>Permissions → Repository: <b>Contents: Read and write</b> и <b>Actions: Read and write</b>.</li>
+<li>Нажмите Generate token, скопируйте и вставьте сюда.</li></ol></details>
+${vault()?'<p><button class="btn sec sm" id="bk">Назад к паролю</button></p>':''}`;
+  submit(async()=>{
+    const t=g('tk').value.trim(),p=g('pw').value;
+    if(p!==g('p2').value)return 'Пароли не совпадают';
+    const m=await check(t);if(m)return m;
+    await lock(t,p);enter(t)});
+  if(g('bk'))g('bk').onclick=()=>askPassword();
+}
+
+try{localStorage.removeItem('gh_token')}catch(e){} // старый вход хранил токен открыто
+const expired=location.search==='?expired';
+if(!window.isSecureContext||!crypto.subtle)app.innerHTML=`<h1>Вход закрыт</h1><p>Этот адрес открыт без защиты (http), поэтому вводить здесь токен или пароль опасно.</p><p><a class="btn" style="display:inline-grid;place-items:center;text-decoration:none" href="https://${esc(location.host+location.pathname)}">Открыть по https</a></p><p class="note">Если браузер ругается на сертификат, значит, он для домена ещё не выпущен. Подождите и попробуйте позже.</p>`;
+else if(expired)setup('GitHub больше не принимает сохранённый токен. Создайте новый.');
+else if(vault())askPassword();else setup();
+}
+</script>
+</body>
+</html>
