@@ -5,7 +5,7 @@ on:
     - cron: '0 15 * * 0'    # воскресенье 18:00 МСК: подбор сериалов на неделю
   workflow_dispatch:
   push:
-    paths: ['shows.json', 'hide.json']
+    paths: ['shows.json', 'hide.json', 'scripts/**']
 permissions:
   contents: write
 concurrency: update
@@ -26,9 +26,10 @@ jobs:
           else
             python scripts/update.py
           fi
+          python scripts/pages.py
       - name: Сохранить
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json auto.json movies.json about.json premieres.json
+          git add -A data.json auto.json movies.json about.json premieres.json s sitemap.xml robots.txt
           git diff --cached --quiet || (git commit -m "Обновлены сериалы" && git pull --rebase && git push)
