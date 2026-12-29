@@ -121,6 +121,30 @@
   ]
  },
  {
+  "id": "kp-7464246",
+  "kp": 7464246,
+  "title": "ДримКвил. Корпорация грез",
+  "orig": "Dreamquil",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "фантастика",
+   "триллер"
+  ],
+  "url": "https://www.kinopoisk.ru/film/7464246/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2026-12-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-12717520",
   "kp": 12717520,
   "title": "На ход ноги",
@@ -145,20 +169,20 @@
   ]
  },
  {
-  "id": "kp-9097144",
-  "kp": 9097144,
-  "title": "Времена любви",
+  "id": "kp-11226275",
+  "kp": 11226275,
+  "title": "Бочка",
   "orig": "",
   "type": "Кино",
   "platform": "в кинотеатрах России",
   "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
   "about": "",
   "ru": true,
   "genres": [
-   "драма"
+   "триллер"
   ],
-  "url": "https://www.kinopoisk.ru/film/9097144/",
+  "url": "https://www.kinopoisk.ru/film/11226275/",
   "eps": [
    {
     "n": 0,
@@ -192,44 +216,20 @@
   ]
  },
  {
-  "id": "kp-7464246",
-  "kp": 7464246,
-  "title": "ДримКвил. Корпорация грез",
-  "orig": "Dreamquil",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "фантастика",
-   "триллер"
-  ],
-  "url": "https://www.kinopoisk.ru/film/7464246/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2026-12-17T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-11226275",
-  "kp": 11226275,
-  "title": "Бочка",
+  "id": "kp-9097144",
+  "kp": 9097144,
+  "title": "Времена любви",
   "orig": "",
   "type": "Кино",
   "platform": "в кинотеатрах России",
   "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
   "about": "",
   "ru": true,
   "genres": [
-   "триллер"
+   "драма"
   ],
-  "url": "https://www.kinopoisk.ru/film/11226275/",
+  "url": "https://www.kinopoisk.ru/film/9097144/",
   "eps": [
    {
     "n": 0,
@@ -978,6 +978,31 @@
    {
     "n": 0,
     "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-817623",
+  "kp": 817623,
+  "title": "Воспоминания о Марни",
+  "orig": "Omoide no Mani",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817623.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "аниме",
+   "мультфильм",
+   "драма"
+  ],
+  "url": "https://www.kinopoisk.ru/film/817623/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -1781,6 +1806,30 @@
   ]
  },
  {
+  "id": "kp-12276",
+  "kp": 12276,
+  "title": "9 1/2 недель",
+  "orig": "Nine 1/2 Weeks",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12276.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "драма",
+   "мелодрама"
+  ],
+  "url": "https://www.kinopoisk.ru/film/12276/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-1083065",
   "kp": 1083065,
   "title": "Сцены из супружеской жизни",
@@ -2255,6 +2304,31 @@
    "семейный"
   ],
   "url": "https://www.kinopoisk.ru/film/14087323/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
+  "id": "kp-15930275",
+  "kp": 15930275,
+  "title": "Ты, фейерверки и обещание",
+  "orig": "Kimi to Hanabi to Yakusoku to",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15930275.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "аниме",
+   "мультфильм",
+   "мелодрама"
+  ],
+  "url": "https://www.kinopoisk.ru/film/15930275/",
   "eps": [
    {
     "n": 0,

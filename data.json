@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:22:50Z",
+ "updated": "2026-12-29T14:16:22Z",
  "series": [
   {
    "id": "harry-potter",
@@ -7061,6 +7061,31 @@
    ]
   },
   {
+   "id": "kp-7464246",
+   "kp": 7464246,
+   "title": "ДримКвил. Корпорация грез",
+   "orig": "Dreamquil",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
+   "about": "«ДримКвил. Корпорация грёз» — психологический триллер режиссёра Алекс Прэйджер по сценарию написанному ей совместно с Ванессой Прэйджер.",
+   "ru": true,
+   "genres": [
+    "фантастика",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7464246/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-17T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%BC%D0%9A%D0%B2%D0%B8%D0%BB._%D0%9A%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B3%D1%80%D1%91%D0%B7"
+  },
+  {
    "id": "kp-12717520",
    "kp": 12717520,
    "title": "На ход ноги",
@@ -7085,28 +7110,27 @@
    ]
   },
   {
-   "id": "kp-9097144",
-   "kp": 9097144,
-   "title": "Времена любви",
+   "id": "kp-11226275",
+   "kp": 11226275,
+   "title": "Бочка",
    "orig": "",
    "type": "Кино",
    "platform": "в кинотеатрах России",
    "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
-   "about": "«Времена любви» — российская драма режиссёра Никиты Миклушова. Национальная премьера состоялась 8 августа 2026 года на кинофестивале «Окно в Европу». Московская премьера прошла 28 августа 2026 года в рамках эха «Окна в Европу» в киноцентре «Октябрь».",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
+   "about": "",
    "ru": true,
    "genres": [
-    "драма"
+    "триллер"
    ],
-   "url": "https://www.kinopoisk.ru/film/9097144/",
+   "url": "https://www.kinopoisk.ru/film/11226275/",
    "eps": [
     {
      "n": 0,
      "at": "2026-12-17T09:00:00+00:00",
      "nt": 1
     }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
+   ]
   },
   {
    "id": "kp-12067104",
@@ -7134,52 +7158,28 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BA_%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D1%82%D1%8C_%D0%B1%D1%80%D0%B0%D0%BA"
   },
   {
-   "id": "kp-7464246",
-   "kp": 7464246,
-   "title": "ДримКвил. Корпорация грез",
-   "orig": "Dreamquil",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7464246.jpg",
-   "about": "«ДримКвил. Корпорация грёз» — психологический триллер режиссёра Алекс Прэйджер по сценарию написанному ей совместно с Ванессой Прэйджер.",
-   "ru": true,
-   "genres": [
-    "фантастика",
-    "триллер"
-   ],
-   "url": "https://www.kinopoisk.ru/film/7464246/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-17T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%BC%D0%9A%D0%B2%D0%B8%D0%BB._%D0%9A%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B3%D1%80%D1%91%D0%B7"
-  },
-  {
-   "id": "kp-11226275",
-   "kp": 11226275,
-   "title": "Бочка",
+   "id": "kp-9097144",
+   "kp": 9097144,
+   "title": "Времена любви",
    "orig": "",
    "type": "Кино",
    "platform": "в кинотеатрах России",
    "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11226275.jpg",
-   "about": "",
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9097144.jpg",
+   "about": "«Времена любви» — российская драма режиссёра Никиты Миклушова. Национальная премьера состоялась 8 августа 2026 года на кинофестивале «Окно в Европу». Московская премьера прошла 28 августа 2026 года в рамках эха «Окна в Европу» в киноцентре «Октябрь».",
    "ru": true,
    "genres": [
-    "триллер"
+    "драма"
    ],
-   "url": "https://www.kinopoisk.ru/film/11226275/",
+   "url": "https://www.kinopoisk.ru/film/9097144/",
    "eps": [
     {
      "n": 0,
      "at": "2026-12-17T09:00:00+00:00",
      "nt": 1
     }
-   ]
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
   },
   {
    "id": "kp-8230870",
@@ -7930,6 +7930,32 @@
      "nt": 1
     }
    ]
+  },
+  {
+   "id": "kp-817623",
+   "kp": 817623,
+   "title": "Воспоминания о Марни",
+   "orig": "Omoide no Mani",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817623.jpg",
+   "about": "«Воспоминания о Марни» — полнометражный анимационный фильм производства Studio Ghibli, режиссёр Хиромаса Ёнэбаяси. Премьера состоялась 19 июля 2014 года.",
+   "ru": true,
+   "genres": [
+    "аниме",
+    "мультфильм",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/817623/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_%D0%BE_%D0%9C%D0%B0%D1%80%D0%BD%D0%B8"
   },
   {
    "id": "kp-7400696",
@@ -8741,6 +8767,31 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BC%D0%B5%D1%80%D0%BA%D0%B8._%D0%A1%D0%B0%D0%B3%D0%B0._%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82%3A_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2"
   },
   {
+   "id": "kp-12276",
+   "kp": 12276,
+   "title": "9 1/2 недель",
+   "orig": "Nine 1/2 Weeks",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12276.jpg",
+   "about": "«Девять с половиной недель» — американский художественный фильм в жанре эротической мелодрамы Эдриана Лайна по одноимённому роману Элизабет Макнейл. Премьера состоялась 14 февраля 1986 года.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12276/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D1%8C_%D1%81_%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%B9_%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C"
+  },
+  {
    "id": "kp-1083065",
    "kp": 1083065,
    "title": "Сцены из супружеской жизни",
@@ -9219,6 +9270,31 @@
     "семейный"
    ],
    "url": "https://www.kinopoisk.ru/film/14087323/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15930275",
+   "kp": 15930275,
+   "title": "Ты, фейерверки и обещание",
+   "orig": "Kimi to Hanabi to Yakusoku to",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15930275.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "аниме",
+    "мультфильм",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15930275/",
    "eps": [
     {
      "n": 0,
