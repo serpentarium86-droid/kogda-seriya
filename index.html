@@ -94,15 +94,16 @@ b .ru{display:inline-block;font-size:11px!important;font-weight:800;background:#
 .note{font-size:13px;color:var(--mute);margin-top:24px}
 footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-size:13px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.acts button,#install{flex:1;text-align:center;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}#install{display:block;margin:0 0 14px}#install[hidden]{display:none}
+.tgb{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0 0 14px;padding:8px 16px;border-radius:10px;background:#1b75a8;color:#fff;font-size:15px;font-weight:700;text-decoration:none}.tgb svg{flex:none}.tgi{flex:none;width:40px;height:40px;border-radius:50%;background:#1b75a8;color:#fff;display:grid;place-items:center}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Сериал или фильм" aria-label="Поиск сериала или фильма"></div>
+<div class="top"><a class="logo" href="#today">Когда <b>серия</b></a><input id="q" type="search" placeholder="Сериал или фильм" aria-label="Поиск сериала или фильма"><a class="tgi" href="https://t.me/kogdaseriya" target="_blank" rel="noopener" aria-label="Наш канал в Telegram"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.9 4.1 18.7 19c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 12.800l-4.700-1.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.600.2 1.400 1.400z"/></svg></a></div>
 <nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все</a><a href="#my">Мои</a></nav>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
-<footer><div class="wrap"><button type="button" id="install" hidden>Установить как приложение</button>Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="podborki/" style="color:inherit">Подборки</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
+<footer><div class="wrap"><a class="tgb" href="https://t.me/kogdaseriya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.9 4.1 18.7 19c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 12.800l-4.700-1.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.600.2 1.400 1.400z"/></svg><span>Новые серии каждое утро в Telegram</span></a><button type="button" id="install" hidden>Установить как приложение</button>Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="podborki/" style="color:inherit">Подборки</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
 
 
 <script>

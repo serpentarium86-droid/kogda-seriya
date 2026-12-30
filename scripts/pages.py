@@ -68,7 +68,8 @@ h1{font-size:26px;line-height:1.2;margin:20px 0 6px}h2{font-size:19px;margin:26p
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.acts button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}.cd{font-weight:800;margin-top:4px}
 .rows h3{font-size:16px;margin:18px 0 4px}.rows a,.rows .r{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}.rows img{width:48px;height:72px;object-fit:cover;border-radius:7px;background:var(--bg2);flex:none}.rows span{color:var(--mute);font-size:14px;min-width:0}.rows b{display:block;color:var(--ink);font-size:16px;line-height:1.3}
 .links{display:flex;flex-wrap:wrap;gap:8px}.links a{background:var(--bg2);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600}
-footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0;color:var(--mute);font-size:13px}"""
+footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0;color:var(--mute);font-size:13px}
+.tgb{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0 0 14px;padding:8px 16px;border-radius:10px;background:#1b75a8;color:#fff;font-size:15px;font-weight:700;text-decoration:none}.tgb svg{flex:none}"""
 
 LOCAL_JS = """<script>for(const el of document.querySelectorAll('[data-at]')){const d=new Date(el.dataset.at);if(isNaN(d))continue;
 const o={weekday:'short',day:'numeric',month:'long'};if(!el.dataset.nt)Object.assign(o,{hour:'2-digit',minute:'2-digit'});
@@ -90,7 +91,7 @@ def page(base, path, title, desc, body, image='', ld=None, depth=2, noindex=Fals
 <meta property="og:site_name" content="Когда серия"><link rel="icon" href="{up}favicon.ico" sizes="48x48"><link rel="icon" href="{up}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{up}icons/apple-180.png"><link rel="manifest" href="{up}manifest.webmanifest"><style>{CSS}</style>{ldj}</head>
 <body><header><div class="wrap"><a class="logo" href="{up}">Когда <b>серия</b></a></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap">Когда серия · даты выхода серий сериалов, аниме и премьер фильмов. <a href="{up}">Расписание на неделю</a> · <a href="{up}s/">Все сериалы и фильмы</a> · <a href="{up}podborki/">Подборки</a> · <a href="{up}privacy.html">Политика конфиденциальности</a><br>
+<footer><div class="wrap"><a class="tgb" href="https://t.me/kogdaseriya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.9 4.1 18.7 19c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 12.800l-4.700-1.500c-1-.3-1-1 .2-1.500L20.500 2.700c.9-.3 1.600.2 1.400 1.400z"/></svg><span>Новые серии каждое утро в Telegram</span></a>Когда серия · даты выхода серий сериалов, аниме и премьер фильмов. <a href="{up}">Расписание на неделю</a> · <a href="{up}s/">Все сериалы и фильмы</a> · <a href="{up}podborki/">Подборки</a> · <a href="{up}privacy.html">Политика конфиденциальности</a><br>
 Данные: TVmaze (CC BY-SA), Викиданные и Википедия (CC BY-SA), премьеры в России: Кинопоиск.</div></footer>
 {LOCAL_JS}<script src="{up}actions.js"></script>
 <script>if(!/^(localhost|127\\.)/.test(location.hostname)){{const s=screen;new Image().src='https://counter.yadro.ru/hit?r'+escape(document.referrer)+(s?';s'+s.width+'*'+s.height+'*'+(s.colorDepth||s.pixelDepth):'')+';u'+escape(location.href)+';h'+escape(document.title.substring(0,150))+';'+Math.random()}}</script>
