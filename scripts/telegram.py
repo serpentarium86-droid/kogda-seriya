@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Посты в Telegram-канал: что выходит сегодня (по Москве), а с --week — главное на неделе.
+"""Посты в Telegram-канал: что выходит сегодня (по Москве), с --week — главное на неделе,
+с --premiere — отдельный пост о громкой премьере дня. --date=ГГГГ-ММ-ДД вместе с --dry показывает другой день.
 Берёт data.json, публикует альбом постеров с подписью-списком и ссылками на страницы сайта.
 Секреты: TG_TOKEN (токен бота от @BotFather), TG_CHAT (@имя_канала).
 Запуск без TG_TOKEN или с --dry печатает пост, ничего не отправляя."""
@@ -214,6 +215,95 @@ def build_week(base, groups, start):
         max(groups, key=len).pop()
 
 
+# ---- Премьера дня ----
+
+LOUD_SHOW = 101      # порог show_score для сериала; выбранные вручную в shows.json проходят всегда
+
+
+def premieres(data, hidden, picked, day):
+    """Громкие премьеры дня: не больше одного сериала и одного фильма. [(сериал, сколько серий сегодня)]"""
+    shows, films = [], []
+    for _, x, nums in today_items(data, hidden, day):
+        if x['type'] == 'Кино':
+            # только прокат в России: «мировые» даты из Викиданных бывают датой проката в одной из стран
+            if x.get('kp'):
+                films.append(x)
+        elif 1 in nums and x.get('about') and re.search('[а-яё]', x['title'], re.I):
+            score = show_score(x, picked)
+            print('сериал:', round(score, 1), x['title'], sep=' | ', file=sys.stderr)
+            if score >= LOUD_SHOW or str(x.get('tvmaze')) in picked:
+                shows.append((score, x, len(nums)))
+    key = os.environ.get('KP_API_KEY')
+    rank = kp_popular(key) if key and films else {}
+    loud = []
+    for x in films:
+        place = rank.get(x['kp'])
+        print('кино:', x['title'], f'популярное: {place or "нет"}', sep=' | ', file=sys.stderr)
+        if place:
+            loud.append((-place, x, 0))
+    best = lambda rows: [max(rows, key=lambda r: r[0])[1:]] if rows else []
+    return best(shows) + best(loud)
+
+
+def film_facts(x):
+    """Возраст и длительность с Кинопоиска, если есть."""
+    key = os.environ.get('KP_API_KEY')
+    if not key or not x.get('kp'):
+        return []
+    j = fetch(f'{KP_API}{x["kp"]}', {'X-API-KEY': key})
+    out = []
+    age = re.search(r'\d+', j.get('ratingAgeLimits') or '')
+    if age:
+        out.append(age[0] + '+')
+    n = j.get('filmLength') or 0
+    if n:
+        out.append(' '.join(b for b in (f'{n // 60} ч' if n >= 60 else '', f'{n % 60} мин' if n % 60 else '') if b))
+    return out
+
+
+def build_premiere(base, x, count):
+    """(подпись, кнопки, варианты постера от большого к маленькому)"""
+    url = base + 's/' + urllib.parse.quote(x['id']) + '/'
+    if x['type'] == 'Кино':
+        icon, sub = '🎬', 'Сегодня в кинотеатрах России'
+        facts = [g for g in [', '.join(x.get('genres') or []).capitalize(), *film_facts(x)] if g]
+    else:
+        season = int(x['season']) if str(x.get('season')).isdigit() else 0
+        icon = '🍿'
+        if 1 < season < 1900:
+            sub = f'Сегодня выходит {season}-й сезон'
+        elif season == 1 and x['type'] == 'Сериал':
+            sub = 'Сегодня выходит новый сериал'
+        else:
+            sub = 'Сегодня премьера ' + {'Аниме': 'аниме', 'Дунхуа': 'дунхуа', 'Мультсериал': 'мультсериала'}.get(x['type'], 'сезона')
+        n = count % 100
+        word = 'серий' if 11 <= n <= 14 else {1: 'серия', 2: 'серии', 3: 'серии', 4: 'серии'}.get(n % 10, 'серий')
+        facts = [b for b in [x.get('platform'), f'сразу {count} {word}' if count > 1 else ''] if b]
+    head = f'{icon} <b>{html.escape(x["title"])}</b>\n{sub}'
+    if facts:
+        head += '\n' + html.escape(' · '.join(facts))
+    about = (x.get('about') or '').replace('\u0301', '')
+    room = CAPTION_MAX - vis(head) - 2
+    if len(about.encode('utf-16-le')) // 2 > room:
+        about = about[:room - 40].rsplit(' ', 1)[0] + '…'
+    text = head + (f'\n\n{html.escape(about)}' if about else '')
+    share = 'https://t.me/share/url?' + urllib.parse.urlencode({'url': url, 'text': f'{x["title"]}: {sub[0].lower()}{sub[1:]}'},
+                                                              quote_via=urllib.parse.quote)
+    buttons = {'inline_keyboard': [[{'text': 'Подробнее и где смотреть', 'url': url}], [{'text': 'Поделиться', 'url': share}]]}
+    big = x['poster'].replace('/medium_portrait/', '/original_untouched/').replace('/posters/kp_small/', '/posters/kp/')
+    return text, buttons, list(dict.fromkeys([big, x['poster']]))
+
+
+def publish_premiere(chat, text, buttons, posters):
+    common = {'chat_id': chat, 'parse_mode': 'HTML', 'reply_markup': buttons}
+    for p in posters:
+        try:
+            return tg('sendPhoto', {**common, 'photo': p, 'caption': text})
+        except SystemExit as e:
+            print(e, '\n→ пробую другой вариант')
+    tg('sendMessage', {**common, 'text': text})
+
+
 def tg(method, payload):
     token = os.environ['TG_TOKEN']
     req = urllib.request.Request(f'https://api.telegram.org/bot{token}/{method}',
@@ -247,10 +337,25 @@ def main():
         chat = '@' + chat
     base = site_url()
     day = datetime.now(MSK).date()
+    other = [a[7:] for a in sys.argv if a.startswith('--date=') and len(a) > 7]
+    if other and dry:
+        day = datetime.strptime(other[0], '%Y-%m-%d').date()
     data, hidden = load('data.json', {}), set(load('hide.json', []))
+    picked = {str(x.get('tvmaze')) for x in load('shows.json', [])}
+    if '--premiere' in sys.argv:
+        found = premieres(data, hidden, picked, day)
+        if not found:
+            print('Громких премьер сегодня нет, пост не нужен')
+        for x, count in found:
+            text, buttons, posters = build_premiere(base, x, count)
+            if dry:
+                print(text, buttons, *posters, '', sep='\n')
+            else:
+                publish_premiere(chat, text, buttons, posters)
+                print('Опубликовано:', x['title'])
+        return
     if '--week' in sys.argv:
         start = day + timedelta(days=1)
-        picked = {str(x.get('tvmaze')) for x in load('shows.json', [])}
         groups = week_items(data, hidden, picked, start)
         if not any(groups):
             print('На неделе ничего не выходит, пост не нужен')

@@ -2,14 +2,19 @@ name: Пост в Telegram
 on:
   schedule:
     - cron: '0 6 * * *'     # каждый день 09:00 МСК: «Сегодня выходят»
+    - cron: '0 9 * * *'     # каждый день 12:00 МСК: громкая премьера дня, если есть
     - cron: '0 17 * * 0'    # воскресенье 20:00 МСК: «Главное на неделе»
   workflow_dispatch:
     inputs:
       post:
-        description: Какой пост опубликовать (week-check только показывает пост в журнале)
+        description: Какой пост опубликовать (check только показывает его в журнале)
         type: choice
-        options: [today, week, week-check]
+        options: [today, week, premiere, week-check, premiere-check]
         default: today
+      date:
+        description: Дата для check, например 2027-01-14 (пусто = сегодня)
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -25,14 +30,19 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           KP_API_KEY: ${{ secrets.KP_API_KEY }}
-          WEEK: ${{ github.event.schedule == '0 17 * * 0' || inputs.post == 'week' }}
-          CHECK: ${{ inputs.post == 'week-check' }}
+          CRON: ${{ github.event.schedule }}
+          POST: ${{ inputs.post }}
+          DATE: ${{ inputs.date }}
         run: |
           if [ -z "$TG_TOKEN" ]; then echo "Секрет TG_TOKEN не задан"; exit 1; fi
-          if [ "$CHECK" = "true" ]; then
-            python scripts/telegram.py --week --dry
-          elif [ "$WEEK" = "true" ]; then
-            python scripts/telegram.py --week
-          else
-            python scripts/telegram.py
-          fi
+          case "$CRON" in
+            '0 9 * * *') POST=premiere ;;
+            '0 17 * * 0') POST=week ;;
+          esac
+          case "$POST" in
+            week) python scripts/telegram.py --week ;;
+            premiere) python scripts/telegram.py --premiere ;;
+            week-check) python scripts/telegram.py --week --dry "--date=$DATE" ;;
+            premiere-check) python scripts/telegram.py --premiere --dry "--date=$DATE" ;;
+            *) python scripts/telegram.py ;;
+          esac
