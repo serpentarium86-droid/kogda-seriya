@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:spare-me-great-lord-3-16-@kogdaseriya.ru
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T020000Z
+DTEND:20270102T030000Z
+SUMMARY:Пощади меня\, великий господин!: 16 се
+ рия
+URL:https://kogdaseriya.ru/s/spare-me-great-lord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пощади меня\, великий господин!: 16 
+ серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

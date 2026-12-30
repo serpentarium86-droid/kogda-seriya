@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-2-@kogdaseriya.ru
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Мэйфейрские ведьмы: 2 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-3-@kogdaseriya.ru
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Мэйфейрские ведьмы: 3 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-4-@kogdaseriya.ru
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Мэйфейрские ведьмы: 4 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-5-@kogdaseriya.ru
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Мэйфейрские ведьмы: 5 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-6-@kogdaseriya.ru
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Мэйфейрские ведьмы: 6 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-7-@kogdaseriya.ru
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Мэйфейрские ведьмы: 7 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anne-rice-s-mayfair-witches-3-8-@kogdaseriya.ru
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Мэйфейрские ведьмы: 8 серия
+URL:https://kogdaseriya.ru/s/anne-rice-s-mayfair-witches/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Мэйфейрские ведьмы: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

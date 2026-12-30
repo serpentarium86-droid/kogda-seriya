@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wentworth-halfway-home-1-5-@kogdaseriya.ru
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T020000Z
+SUMMARY:Wentworth: Halfway Home: 5 серия
+URL:https://kogdaseriya.ru/s/wentworth-halfway-home/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wentworth: Halfway Home: 5 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wentworth-halfway-home-1-6-@kogdaseriya.ru
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T020000Z
+SUMMARY:Wentworth: Halfway Home: 6 серия
+URL:https://kogdaseriya.ru/s/wentworth-halfway-home/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wentworth: Halfway Home: 6 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

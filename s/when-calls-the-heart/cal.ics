@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:when-calls-the-heart-14-1-@kogdaseriya.ru
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T020000Z
+SUMMARY:Когда зовёт сердце: 1 серия
+URL:https://kogdaseriya.ru/s/when-calls-the-heart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Когда зовёт сердце: 1 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:when-calls-the-heart-14-2-@kogdaseriya.ru
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T020000Z
+SUMMARY:Когда зовёт сердце: 2 серия
+URL:https://kogdaseriya.ru/s/when-calls-the-heart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Когда зовёт сердце: 2 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:when-calls-the-heart-14-3-@kogdaseriya.ru
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T010000Z
+DTEND:20270118T020000Z
+SUMMARY:Когда зовёт сердце: 3 серия
+URL:https://kogdaseriya.ru/s/when-calls-the-heart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Когда зовёт сердце: 3 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:when-calls-the-heart-14-4-@kogdaseriya.ru
+DTSTAMP:20270125T000000Z
+DTSTART:20270125T010000Z
+DTEND:20270125T020000Z
+SUMMARY:Когда зовёт сердце: 4 серия
+URL:https://kogdaseriya.ru/s/when-calls-the-heart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Когда зовёт сердце: 4 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:when-calls-the-heart-14-5-@kogdaseriya.ru
+DTSTAMP:20270201T000000Z
+DTSTART:20270201T010000Z
+DTEND:20270201T020000Z
+SUMMARY:Когда зовёт сердце: 5 серия
+URL:https://kogdaseriya.ru/s/when-calls-the-heart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Когда зовёт сердце: 5 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-detective-is-already-dead-2-13-@kogdaseriya.ru
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T123000Z
+DTEND:20261230T133000Z
+SUMMARY:Детектив уже мёртв: 13 серия
+URL:https://kogdaseriya.ru/s/the-detective-is-already-dead/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Детектив уже мёртв: 13 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

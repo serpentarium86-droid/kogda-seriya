@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-2-@kogdaseriya.ru
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Disney Twisted-Wonderland: The Animation: 2 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 2 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-3-@kogdaseriya.ru
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Disney Twisted-Wonderland: The Animation: 3 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 3 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-4-@kogdaseriya.ru
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Disney Twisted-Wonderland: The Animation: 4 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 4 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-5-@kogdaseriya.ru
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Disney Twisted-Wonderland: The Animation: 5 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 5 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-6-@kogdaseriya.ru
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Disney Twisted-Wonderland: The Animation: 6 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-7-@kogdaseriya.ru
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Disney Twisted-Wonderland: The Animation: 7 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disney-twisted-wonderland-the-animation-2-8-@kogdaseriya.ru
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Disney Twisted-Wonderland: The Animation: 8 серия
+URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Disney Twisted-Wonderland: The Animation: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

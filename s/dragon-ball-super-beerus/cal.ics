@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-13-@kogdaseriya.ru
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T141500Z
+DTEND:20270103T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 13 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 13 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-14-@kogdaseriya.ru
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T141500Z
+DTEND:20270110T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 14 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 14 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-15-@kogdaseriya.ru
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T141500Z
+DTEND:20270117T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 15 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 15 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-16-@kogdaseriya.ru
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T141500Z
+DTEND:20270124T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 16 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 16 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-17-@kogdaseriya.ru
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T141500Z
+DTEND:20270131T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 17 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 17 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-18-@kogdaseriya.ru
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T141500Z
+DTEND:20270207T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 18 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 18 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ball-super-beerus-1-19-@kogdaseriya.ru
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T141500Z
+DTEND:20270214T151500Z
+SUMMARY:Dragon Ball Super: Beerus: 19 серия
+URL:https://kogdaseriya.ru/s/dragon-ball-super-beerus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Ball Super: Beerus: 19 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

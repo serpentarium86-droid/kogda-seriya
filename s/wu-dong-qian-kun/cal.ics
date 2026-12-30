@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-8-@kogdaseriya.ru
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T030000Z
+SUMMARY:Переворот военного движения: 8 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 8 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-9-@kogdaseriya.ru
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T030000Z
+SUMMARY:Переворот военного движения: 9 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 9 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-10-@kogdaseriya.ru
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T020000Z
+DTEND:20270117T030000Z
+SUMMARY:Переворот военного движения: 10 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 10 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-11-@kogdaseriya.ru
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T020000Z
+DTEND:20270124T030000Z
+SUMMARY:Переворот военного движения: 11 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 11 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-12-@kogdaseriya.ru
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T020000Z
+DTEND:20270131T030000Z
+SUMMARY:Переворот военного движения: 12 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 12 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-13-@kogdaseriya.ru
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T020000Z
+DTEND:20270207T030000Z
+SUMMARY:Переворот военного движения: 13 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 13 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-14-@kogdaseriya.ru
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T020000Z
+DTEND:20270214T030000Z
+SUMMARY:Переворот военного движения: 14 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 14 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-15-@kogdaseriya.ru
+DTSTAMP:20270221T000000Z
+DTSTART:20270221T020000Z
+DTEND:20270221T030000Z
+SUMMARY:Переворот военного движения: 15 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 15 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-16-@kogdaseriya.ru
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T020000Z
+DTEND:20270228T030000Z
+SUMMARY:Переворот военного движения: 16 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 16 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-17-@kogdaseriya.ru
+DTSTAMP:20270307T000000Z
+DTSTART:20270307T020000Z
+DTEND:20270307T030000Z
+SUMMARY:Переворот военного движения: 17 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 17 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-18-@kogdaseriya.ru
+DTSTAMP:20270314T000000Z
+DTSTART:20270314T020000Z
+DTEND:20270314T030000Z
+SUMMARY:Переворот военного движения: 18 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 18 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-19-@kogdaseriya.ru
+DTSTAMP:20270321T000000Z
+DTSTART:20270321T020000Z
+DTEND:20270321T030000Z
+SUMMARY:Переворот военного движения: 19 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 19 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-20-@kogdaseriya.ru
+DTSTAMP:20270328T000000Z
+DTSTART:20270328T020000Z
+DTEND:20270328T030000Z
+SUMMARY:Переворот военного движения: 20 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 20 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-21-@kogdaseriya.ru
+DTSTAMP:20270404T000000Z
+DTSTART:20270404T020000Z
+DTEND:20270404T030000Z
+SUMMARY:Переворот военного движения: 21 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 21 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-22-@kogdaseriya.ru
+DTSTAMP:20270411T000000Z
+DTSTART:20270411T020000Z
+DTEND:20270411T030000Z
+SUMMARY:Переворот военного движения: 22 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 22 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-23-@kogdaseriya.ru
+DTSTAMP:20270418T000000Z
+DTSTART:20270418T020000Z
+DTEND:20270418T030000Z
+SUMMARY:Переворот военного движения: 23 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 23 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wu-dong-qian-kun-7-24-@kogdaseriya.ru
+DTSTAMP:20270425T000000Z
+DTSTART:20270425T020000Z
+DTEND:20270425T030000Z
+SUMMARY:Переворот военного движения: 24 сери
+ я
+URL:https://kogdaseriya.ru/s/wu-dong-qian-kun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Переворот военного движения: 24 се
+ рия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

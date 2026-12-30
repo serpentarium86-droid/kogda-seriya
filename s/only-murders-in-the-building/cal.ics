@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:only-murders-in-the-building-6-6-@kogdaseriya.ru
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Убийства в одном здании: 6 серия
+URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Убийства в одном здании: 6 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-murders-in-the-building-6-7-@kogdaseriya.ru
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Убийства в одном здании: 7 серия
+URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Убийства в одном здании: 7 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-murders-in-the-building-6-8-@kogdaseriya.ru
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Убийства в одном здании: 8 серия
+URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Убийства в одном здании: 8 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-murders-in-the-building-6-9-@kogdaseriya.ru
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Убийства в одном здании: 9 серия
+URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Убийства в одном здании: 9 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-murders-in-the-building-6-10-@kogdaseriya.ru
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Убийства в одном здании: 10 серия
+URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Убийства в одном здании: 10 серия
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

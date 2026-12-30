@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kp-5900225-0-0-0@kogdaseriya.ru
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Волшебник Изумрудного города. Вели
+ кий и Ужасный: премьера
+URL:https://kogdaseriya.ru/s/kp-5900225/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Волшебник Изумрудного города. Ве
+ ликий и Ужасный: премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
