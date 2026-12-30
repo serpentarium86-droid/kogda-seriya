@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       post:
-        description: Какой пост опубликовать
+        description: Какой пост опубликовать (week-check только показывает пост в журнале)
         type: choice
-        options: [today, week]
+        options: [today, week, week-check]
         default: today
 permissions:
   contents: read
@@ -26,9 +26,12 @@ jobs:
           TG_CHAT: ${{ secrets.TG_CHAT }}
           KP_API_KEY: ${{ secrets.KP_API_KEY }}
           WEEK: ${{ github.event.schedule == '0 17 * * 0' || inputs.post == 'week' }}
+          CHECK: ${{ inputs.post == 'week-check' }}
         run: |
           if [ -z "$TG_TOKEN" ]; then echo "Секрет TG_TOKEN не задан"; exit 1; fi
-          if [ "$WEEK" = "true" ]; then
+          if [ "$CHECK" = "true" ]; then
+            python scripts/telegram.py --week --dry
+          elif [ "$WEEK" = "true" ]; then
             python scripts/telegram.py --week
           else
             python scripts/telegram.py

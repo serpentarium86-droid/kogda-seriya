@@ -113,14 +113,43 @@ def show_score(x, picked):
     return score
 
 
-def film_score(x):
-    """Сколько людей ждут фильм на Кинопоиске; без ключа у всех 0 и порядок по дате."""
+KP_API = 'https://kinopoiskapiunofficial.tech/api/v2.2/films/'
+
+
+def kp_popular(key):
+    """Место фильма в списке популярного на Кинопоиске: {id: место}."""
+    rank = {}
+    for page in range(1, 6):
+        j = fetch(f'{KP_API}collections?type=TOP_POPULAR_ALL&page={page}', {'X-API-KEY': key})
+        for f in j.get('items') or []:
+            rank.setdefault(f.get('kinopoiskId'), len(rank) + 1)
+        time.sleep(0.2)
+        if page >= (j.get('totalPages') or 0):
+            break
+    return rank
+
+
+def film_scores(films):
+    """Популярность фильмов: место в популярном Кинопоиска, затем число ожидающих.
+    Для громких российских премьер Кинопоиск часто не отдаёт ни того ни другого,
+    поэтому российские фильмы (без оригинального названия) получают запас."""
     key = os.environ.get('KP_API_KEY')
-    if not key or not x.get('kp'):
-        return 0
-    j = fetch(f'https://kinopoiskapiunofficial.tech/api/v2.2/films/{x["kp"]}', {'X-API-KEY': key})
-    time.sleep(0.2)
-    return (j.get('ratingAwaitCount') or 0) + (j.get('ratingKinopoiskVoteCount') or 0) / 10
+    rank = kp_popular(key) if key and films else {}
+    out = []
+    for x in films:
+        score, why = (0 if x.get('orig') else 1000), []
+        if key and x.get('kp'):
+            j = fetch(f'{KP_API}{x["kp"]}', {'X-API-KEY': key})
+            time.sleep(0.2)
+            wait, votes = j.get('ratingAwaitCount') or 0, j.get('ratingKinopoiskVoteCount') or 0
+            score += wait + votes / 10
+            why = [f'ждут {wait}', f'оценок {votes}']
+        if x.get('kp') in rank:
+            score += 1_000_000 - rank[x['kp']] * 1000
+            why.append(f'популярное: {rank[x["kp"]]} место')
+        out.append(score)
+        print('кино:', round(score), x['title'], *why, sep=' | ', file=sys.stderr)
+    return out
 
 
 def week_items(data, hidden, picked, start):
@@ -137,9 +166,11 @@ def week_items(data, hidden, picked, start):
         row = (eps[0][0], x, sorted(n for _, n in eps))
         if x['type'] == 'Кино':
             if 'TheatreHD' not in x['title'] and not x['title'].startswith('Театр в кино'):
-                films.append((film_score(x), row))
+                films.append(row)
         else:
             (new if 1 in row[2] else more).append((show_score(x, picked), row))
+    films = list(zip(film_scores([r[1] for r in films]), films))
+
     def top(rows, n):
         best = sorted(rows, key=lambda r: (-r[0], r[1][0]))[:n]
         return sorted((r[1] for r in best), key=lambda r: r[0])
