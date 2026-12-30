@@ -70,6 +70,21 @@ FILMS_Q = '''SELECT ?film ?date ?place ?ru ?en ?ruwiki ?enwiki WHERE {
   OPTIONAL { ?enwiki schema:about ?film ; schema:isPartOf <https://en.wikipedia.org/> }
 }'''
 
+DATES_Q = '''SELECT ?film ?date ?place WHERE {
+  VALUES ?film { %s }
+  ?film p:P577 ?st . ?st ps:P577 ?date .
+  OPTIONAL { ?st pq:P291 ?place }
+}'''
+
+def all_dates(qids):
+    # Все даты выхода фильмов (не только в окне), чтобы не выдать поздний прокат в одной стране за премьеру
+    out = {}
+    for i in range(0, len(qids), 150):
+        for b in sparql(DATES_Q % ' '.join('wd:' + q for q in qids[i:i+150])) or []:
+            q = b['film']['value'].rsplit('/', 1)[-1]
+            out.setdefault(q, []).append((b['date']['value'][:10], b.get('place', {}).get('value', '').rsplit('/', 1)[-1]))
+    return out
+
 def movies():
     # Фильмы с премьерой от «2 недели назад» до «+3 месяца» (Викиданные, CC0), постеры из Википедии.
     today = datetime.date.today()
@@ -82,6 +97,8 @@ def movies():
                                  'link': b.get('ruwiki', {}).get('value') or b.get('enwiki', {}).get('value'),
                                  'enwiki': b.get('enwiki', {}).get('value'), 'ruwiki': b.get('ruwiki', {}).get('value'), 'dates': []})
         f['dates'].append((b['date']['value'][:10], b.get('place', {}).get('value', '').rsplit('/', 1)[-1]))
+    full = all_dates(list(films))
+    start = (today - datetime.timedelta(days=14)).isoformat()
     links = [l for f in films.values() for l in (f['enwiki'], f['ruwiki']) if l]
     posters = wiki_posters(links)
     out = []
@@ -91,8 +108,14 @@ def movies():
         if not poster or not title: continue  # без обложки не показываем
         ds = sorted(f['dates'])
         rus = [d for d, p in ds if p == 'Q159']
-        world = [d for d, p in ds if p in ('Q30', '')] or [d for d, p in ds]
-        date, where = (rus[0], 'в России') if rus else (world[0], 'мировая премьера')
+        if rus:
+            date, where = rus[0], 'в России'
+        else:
+            # мировая премьера = самый ранний выход в США или без страны (иначе самый ранний вообще) за всю историю фильма
+            allds = sorted(full.get(f['q']) or ds)
+            world = [d for d, p in allds if p in ('Q30', '')] or [d for d, p in allds]
+            if world[0] < start: continue  # фильм уже вышел раньше, а в окне только прокат в отдельной стране
+            date, where = world[0], 'мировая премьера'
         out.append({'id': 'film-' + f['q'].lower(), 'title': title, 'orig': f['en'] or '', 'type': 'Кино',
                     'platform': where, 'season': 0, 'poster': poster, 'about': '', 'ru': bool(rus),
                     'url': f['link'] or f'https://www.wikidata.org/wiki/{f["q"]}',
