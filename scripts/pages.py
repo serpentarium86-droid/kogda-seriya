@@ -4,6 +4,7 @@ s/<id>/index.html — страница каждого сериала и филь
 s/index.html — каталог, sitemap.xml и robots.txt.
 Запускается в GitHub Action после update.py. Только стандартная библиотека."""
 import html, json, os, shutil
+from urllib.parse import urlencode
 from datetime import datetime, timedelta, timezone
 
 MSK = timezone(timedelta(hours=3))
@@ -62,30 +63,70 @@ h1{font-size:26px;line-height:1.2;margin:20px 0 6px}h2{font-size:19px;margin:26p
 .btn{display:inline-block;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:12px 18px;margin:6px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}.grid a{text-decoration:none;font-size:14px;font-weight:600}.grid img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;background:var(--bg2);display:block;margin-bottom:4px}
 .list a{display:block;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none}.list span{color:var(--mute);font-size:14px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.acts button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}.cd{font-weight:800;margin-top:4px}
 footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0;color:var(--mute);font-size:13px}"""
 
 LOCAL_JS = """<script>for(const el of document.querySelectorAll('[data-at]')){const d=new Date(el.dataset.at);if(isNaN(d))continue;
 const o={weekday:'short',day:'numeric',month:'long'};if(!el.dataset.nt)Object.assign(o,{hour:'2-digit',minute:'2-digit'});
-el.textContent=d.toLocaleString('ru-RU',o)}</script>"""
+el.textContent=d.toLocaleString('ru-RU',o)}
+const cd=document.querySelector('[data-cd]');if(cd){const f=()=>{const m=Math.floor((new Date(cd.dataset.cd)-Date.now())/6e4);cd.hidden=m<0;
+cd.textContent='Осталось: '+[[Math.floor(m/1440),'дн'],[Math.floor(m/60)%24,'ч'],[m%60,'мин']].filter((x,i)=>x[0]||i===2).map(x=>x.join(' ')).join(' ')};f();setInterval(f,3e4)}</script>"""
 
 
 def page(base, path, title, desc, body, image='', ld=None, depth=2):
     up = '../' * depth
     canon = base + path
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
-    img = f'<meta property="og:image" content="{e(image)}">' if image else ''
+    img = f'<meta property="og:image" content="{e(image or base + "icons/og.png")}">'
     return f"""<!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">{img}
-<meta property="og:site_name" content="Когда серия"><style>{CSS}</style>{ldj}</head>
+<meta property="og:site_name" content="Когда серия"><link rel="icon" href="{up}favicon.ico" sizes="48x48"><link rel="icon" href="{up}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{up}icons/apple-180.png"><link rel="manifest" href="{up}manifest.webmanifest"><style>{CSS}</style>{ldj}</head>
 <body><header><div class="wrap"><a class="logo" href="{up}">Когда <b>серия</b></a></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Когда серия · даты выхода серий сериалов, аниме и премьер фильмов. <a href="{up}">Расписание на неделю</a> · <a href="{up}s/">Все сериалы и фильмы</a> · <a href="{up}privacy.html">Политика конфиденциальности</a><br>
 Данные: TVmaze (CC BY-SA), Викиданные и Википедия (CC BY-SA), премьеры в России: Кинопоиск.</div></footer>
-{LOCAL_JS}
+{LOCAL_JS}<script src="{up}actions.js"></script>
 <script>if(!/^(localhost|127\\.)/.test(location.hostname)){{const s=screen;new Image().src='https://counter.yadro.ru/hit?r'+escape(document.referrer)+(s?';s'+s.width+'*'+s.height+'*'+(s.colorDepth||s.pixelDepth):'')+';u'+escape(location.href)+';h'+escape(document.title.substring(0,150))+';'+Math.random()}}</script>
 </body></html>"""
+
+
+def moment(ep):
+    """Начало и конец события: на весь день, если точное время неизвестно, иначе час."""
+    dt = datetime.fromisoformat(ep['at'])
+    if ep.get('nt'):
+        d = dt.astimezone(MSK).date()
+        return f'{d:%Y%m%d}', f'{d + timedelta(days=1):%Y%m%d}'
+    u = dt.astimezone(timezone.utc)
+    return f'{u:%Y%m%dT%H%M%SZ}', f'{u + timedelta(hours=1):%Y%m%dT%H%M%SZ}'
+
+
+def ev_name(x, ep):
+    return f'{x["title"]}: премьера' if is_movie(x) else f'{x["title"]}: {ep["n"]} серия'
+
+
+def ics(base, x, eps):
+    esc = lambda s: s.replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', ' ')
+    out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//kogdaseriya.ru//RU', 'CALSCALE:GREGORIAN']
+    for i, ep in enumerate(eps):
+        a, b = moment(ep)
+        day_ev = ';VALUE=DATE' if ep.get('nt') else ''
+        out += ['BEGIN:VEVENT', f'UID:{x["id"]}-{x.get("season") or 0}-{ep["n"]}-{i if is_movie(x) else ""}@kogdaseriya.ru',
+                f'DTSTAMP:{a[:8]}T000000Z', f'DTSTART{day_ev}:{a}', f'DTEND{day_ev}:{b}', f'SUMMARY:{esc(ev_name(x, ep))}',
+                f'URL:{base}{OUT}/{x["id"]}/', 'BEGIN:VALARM', 'ACTION:DISPLAY', f'DESCRIPTION:{esc(ev_name(x, ep))}',
+                'TRIGGER:' + ('PT10H' if ep.get('nt') else 'PT0M'), 'END:VALARM', 'END:VEVENT']
+    out.append('END:VCALENDAR')
+    res = []
+    for line in out:  # строки длиннее 75 байт переносятся с пробелом
+        cur = ''
+        for ch in line:
+            if len((cur + ch).encode()) > 73:
+                res.append(cur)
+                cur = ' '
+            cur += ch
+        res.append(cur)
+    return '\r\n'.join(res) + '\r\n'
 
 
 def show_page(base, x, now, others):
@@ -126,6 +167,16 @@ def show_page(base, x, now, others):
             f'<li class="{"past" if datetime.fromisoformat(ep["at"]) < now else ""}"><span>{ep["n"]} серия</span>'
             f'<span data-at="{e(ep["at"])}"{" data-nt=1" if ep.get("nt") else ""}>{e(when(ep))}</span></li>' for ep in eps)
         lst = f'<h2>Расписание серий{f" {season} сезона" if season else ""}</h2><ul class="eps">{rows}</ul><p class="note">Время указано по Москве, а если открыть страницу в браузере — по вашему часовому поясу.</p>'
+    up = [ep for ep in eps if datetime.fromisoformat(ep['at']) > now]
+    if up:
+        info = info[:-len('</div>')] + (f'<div class="cd" data-cd="{e(up[0]["at"])}" hidden></div></div>' if not up[0].get('nt') else '</div>')
+    cal = ''
+    if up:
+        g = 'https://calendar.google.com/calendar/render?' + urlencode({
+            'action': 'TEMPLATE', 'text': ev_name(x, up[0]), 'dates': '/'.join(moment(up[0])), 'details': f'{base}{OUT}/{x["id"]}/'})
+        cal = f'<button type="button" data-cal="cal.ics" data-g="{e(g)}" data-film="{int(movie)}">В календарь</button>'
+    acts = (f'<div class="acts">{cal}<button type="button" data-share="{e(t)}: {"дата выхода" if movie else "когда новая серия"}" '
+            f'data-u="./">Поделиться</button></div>')
     k = kind_ru(x)
     what = 'фильме' if movie else {'сериал': 'сериале', 'мультсериал': 'мультсериале'}.get(k, k)
     about = f'<h2>О {what}</h2><p>{e(x["about"])}</p>' if x.get('about') else ''
@@ -141,7 +192,7 @@ def show_page(base, x, now, others):
         return f'<a href="../{e(o["id"])}/">{im}{e(o["title"])}</a>'
     rel = ''.join(card(o) for o in others)
     rel = f'<h2>Также выходят на этой неделе</h2><div class="grid">{rel}</div>' if rel else ''
-    body = f'<h1>{e(h1)}</h1>{top}{info}{app}{lst}{about}{srcs}{rel}'
+    body = f'<h1>{e(h1)}</h1>{top}{info}{acts}{app}{lst}{about}{srcs}{rel}'
     if movie:
         ld = {'@context': 'https://schema.org', '@type': 'Movie', 'name': t, 'image': x.get('poster'),
               'description': x.get('about') or None, 'dateCreated': eps[0]['at'][:10] if eps else None}
@@ -176,6 +227,9 @@ def main():
         others = [o for o in soon if o['id'] != x['id'] and is_movie(o) == is_movie(x)][:8]
         os.makedirs(f'{OUT}/{x["id"]}', exist_ok=True)
         open(f'{OUT}/{x["id"]}/index.html', 'w', encoding='utf-8').write(show_page(base, x, now, others))
+        coming = [ep for ep in sorted(x['eps'], key=lambda ep: ep['at']) if datetime.fromisoformat(ep['at']) > now - timedelta(days=2)]
+        if coming:
+            open(f'{OUT}/{x["id"]}/cal.ics', 'w', encoding='utf-8', newline='').write(ics(base, x, coming))
 
     groups = [('Сериалы', ['Сериал']), ('Мультсериалы', ['Мультсериал']), ('Аниме и дунхуа', ['Аниме', 'Дунхуа']), ('Фильмы', ['Кино'])]
     body = '<h1>Все сериалы, аниме и фильмы</h1><p class="sub">Даты выхода новых серий и премьер. Обновляется автоматически.</p>'

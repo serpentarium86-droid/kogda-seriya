@@ -6,6 +6,12 @@
 <title>Когда серия — даты выхода новых серий сериалов, аниме и фильмов</title>
 <meta name="description" content="Когда выйдет новая серия: расписание сериалов, аниме и премьер фильмов на сегодня и на неделю. Обновляется автоматически.">
 <meta name="claude:search" content="Русскоязычный сайт с датами выхода новых серий популярных сериалов и аниме, сделанный в первую очередь для телефона. Вкладки Сегодня, Неделя, Все сериалы и Мои показывают простой список: какой сериал, какая серия и во сколько выходит. По нажатию открывается страница сериала с обратным отсчётом и всеми сериями. Похоже на календарь релизов или ТВ-программу.">
+<link rel="canonical" href="https://kogdaseriya.ru/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Когда серия"><meta property="og:url" content="https://kogdaseriya.ru/">
+<meta property="og:title" content="Когда серия: даты выхода новых серий"><meta property="og:description" content="Когда выйдет новая серия: расписание сериалов, аниме и премьер фильмов на сегодня и на неделю. Обновляется автоматически.">
+<meta property="og:image" content="https://kogdaseriya.ru/icons/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111418" media="(prefers-color-scheme: dark)">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--bg2:light-dark(#f3f4f6,#1b1f25);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#646b78,#9aa3b2);--line:light-dark(#e6e8ec,#272c34);--acc:#e8173f}
@@ -87,6 +93,7 @@ b .ru{display:inline-block;font-size:11px!important;font-weight:800;background:#
 .desc{margin:0}
 .note{font-size:13px;color:var(--mute);margin-top:24px}
 footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-size:13px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.acts button,#install{flex:1;text-align:center;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}#install{display:block;margin:0 0 14px}#install[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -95,7 +102,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
 <nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все</a><a href="#my">Мои</a></nav>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
-<footer><div class="wrap">Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
+<footer><div class="wrap"><button type="button" id="install" hidden>Установить как приложение</button>Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
 
 
 <script>
@@ -137,6 +144,11 @@ const save=()=>{try{localStorage.setItem('my',JSON.stringify(my))}catch(e){}};
 const ava=s=>`<img class="cov" src="${esc(s.poster||fake(s))}" alt="Обложка: ${esc(s.title)}" loading="lazy" data-fb="${esc(s.id)}">`;
 const epRow=({s,e})=>`<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${isF(s)?`Кино · премьера, ${esc(s.platform)}`:`${s.season} сезон, ${epn(e)}${(e.last||e.n)===s.count?' · финал':''} · ${esc(s.platform)}`}</span></span><span class="rt">${e.nt?`<small>${isF(s)?'в кино':'днём'}</small>`:hm(e.d)}</span></a>`;
 const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}">${ava(s)}<span class="mid"><b>${esc(s.title)}${s.ru?'<span class="ru">RU</span>':''}</b><span>${isF(s)?`Кино · ${esc(s.platform)}`:`${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}`}</span></span><span class="rt">${e?`${isF(s)?'премьера':e.n+' серия'}<small>${dd(e.d,today())<2?when(e.d).toLowerCase():fmt(e.d)}</small>`:(isF(s)?`<small>вышел<br>${fmt(s.eps[0].d)}</small>`:'<small>сезон<br>завершён</small>')}</span></a>`};
+/* Ссылка «добавить событие» в Google Календарь; без точного времени — событие на весь день */
+const gcal=(s,e)=>{const p=n=>String(n).padStart(2,'0'),dn=d=>`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}`,iso=d=>d.toISOString().replace(/[-:]|\.\d+/g,'');
+  const nx=new Date(e.d);nx.setDate(nx.getDate()+1);
+  return 'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:isF(s)?`${s.title}: премьера`:`${s.title}: ${e.n} серия`,dates:e.nt?dn(e.d)+'/'+dn(nx):iso(e.d)+'/'+iso(new Date(+e.d+36e5)),details:new URL('s/'+s.id+'/',document.baseURI).href})};
+const acts=(s,e)=>`<div class="acts">${e?`<button type="button" data-cal="s/${esc(s.id)}/cal.ics" data-g="${esc(gcal(s,e))}" data-film="${isF(s)?1:0}">В календарь</button>`:''}<button type="button" data-share="${esc(s.title)}: ${isF(s)?'дата выхода':'когда новая серия'}" data-u="s/${esc(s.id)}/">Поделиться</button></div>`;
 const AD='<div class="ad">Здесь будет реклама</div>';
 
 function grouped(items){
@@ -185,12 +197,12 @@ const V={
       return `<a class="back" href="#today" id="back">← Назад</a>
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.genres&&s.genres.includes('мультфильм')?'Мультфильм':'Кино'}</span></div></div>
 <div class="box"><div class="lbl">${s.kp?(fut?'Премьера в кинотеатрах России':'В кинотеатрах России с'):(fut?'Мировая премьера':'Мировая премьера прошла')}</div><div class="big">${when(d)==='Сегодня'||when(d)==='Завтра'?when(d)+', '+fmt(d):when(d)}, ${d.getFullYear()}</div>${fut?`<div class="cd" id="cd" data-t="${+d}"></div>`:''}
-<button class="btn${on?' on':''}" id="follow">${on?'✓ Жду этот фильм':'Жду фильм'}</button></div>
+<button class="btn${on?' on':''}" id="follow">${on?'✓ Жду этот фильм':'Жду фильм'}</button>${acts(s,e)}</div>
 ${s.genres&&s.genres.length?`<p class="sub">${esc(s.genres.join(', '))}</p>`:''}${s.about?`<p class="desc">${esc(s.about)}</p>`:''}<p class="note" style="margin-top:8px">${s.kp?`Дата премьеры и постер: <a href="${esc(s.url)}" style="color:inherit">Кинопоиск</a>${s.about_src?` · Описание: <a href="${esc(s.about_src)}" style="color:inherit">${s.about_src.includes('wikidata')?'Викиданные':'Википедия'}</a>`:''}`:`Описание и постер: <a href="${esc(s.about_src||s.url)}" style="color:inherit">${(s.about_src||s.url).includes('wikidata')?'Викиданные':'Википедия'}</a>`}</p>${AD}`}
     return `<a class="back" href="#today" id="back">← Назад</a>
 <div class="hero">${ava(s)}<div><h1>${esc(s.title)}</h1>${s.orig&&s.orig!==s.title?`<div class="sub" style="margin:0">${esc(s.orig)}</div>`:''}<span class="sub">${s.season} сезон · ${esc(s.type)} · ${esc(s.platform)}</span></div></div>
 <div class="box">${e?`<div class="lbl">Следующая серия</div><div class="big">${e.n} серия: ${when(e.d).toLowerCase()==='сегодня'||when(e.d).toLowerCase()==='завтра'?when(e.d)+', '+fmt(e.d):when(e.d)}${e.nt?'':' в '+hm(e.d)}</div><div class="cd" id="cd" data-t="${+e.d}"></div>`:`<div class="big">Сезон завершён: вышли все ${s.count} серий</div>`}
-<button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button></div>
+<button class="btn${on?' on':''}" id="follow">${on?'✓ Вы следите за сериалом':'Слежу за сериалом'}</button>${acts(s,e)}</div>
 ${s.about?`<p class="desc">${esc(s.about)}</p>${s.about_src?`<p class="note" style="margin-top:4px">Описание: <a href="${esc(s.about_src)}" style="color:inherit">${s.about_src.includes('wikipedia')?'Википедия':'Викиданные'}</a></p>`:''}`:''}${s.url?`<p class="note" style="margin-top:8px"><a href="${esc(s.url)}" style="color:inherit">Сериал на TVmaze</a></p>`:''}
 <h2>Все серии · вышло ${a} из ${s.count}</h2>
 <div class="eps">${s.eps.map(x=>{const done=x.d<=new Date(),nx=e&&x.n===e.n;return `<div class="item ${done?'done':''}${nx?' nx':''}"><span class="mid"><b>${x.n} серия${x.n===s.count?' (финал)':''}</b></span><span class="rt">${fmt(x.d)}<small>${done?'вышла':nx?'следующая':WD[x.d.getDay()]+(x.nt?'':', '+hm(x.d))}</small></span></div>`}).join('')}</div>
@@ -255,7 +267,9 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   const u=new Date(d.updated);document.getElementById('upd').textContent=` Обновлено: ${fmt(u)}, ${hm(u)}.`;
   route();
 }).catch(()=>{app.innerHTML='<p class="empty">Не удалось загрузить расписание. Обновите страницу.</p>'});
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
+<script src="actions.js"></script>
 </body>
 </html>
