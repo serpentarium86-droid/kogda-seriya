@@ -2456,6 +2456,29 @@
   ]
  },
  {
+  "id": "kp-11813650",
+  "kp": 11813650,
+  "title": "Река",
+  "orig": "River",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "season": 0,
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+  "about": "",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "url": "https://www.kinopoisk.ru/film/11813650/",
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ {
   "id": "kp-11397050",
   "kp": 11397050,
   "title": "Кароси",
@@ -2472,29 +2495,6 @@
    "фантастика"
   ],
   "url": "https://www.kinopoisk.ru/film/11397050/",
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- {
-  "id": "kp-11813650",
-  "kp": 11813650,
-  "title": "Река",
-  "orig": "River",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "season": 0,
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
-  "about": "",
-  "ru": true,
-  "genres": [
-   "ужасы"
-  ],
-  "url": "https://www.kinopoisk.ru/film/11813650/",
   "eps": [
    {
     "n": 0,

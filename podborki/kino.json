@@ -1565,6 +1565,24 @@
    }
   ]
  },
+ "kp-11813650": {
+  "id": "kp-11813650",
+  "title": "Река",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
  "kp-11397050": {
   "id": "kp-11397050",
   "title": "Кароси",
@@ -1576,24 +1594,6 @@
    "боевик",
    "триллер",
    "фантастика"
-  ],
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-25T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "kp-11813650": {
-  "id": "kp-11813650",
-  "title": "Река",
-  "type": "Кино",
-  "platform": "в кинотеатрах России",
-  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
-  "ru": true,
-  "genres": [
-   "ужасы"
   ],
   "eps": [
    {
