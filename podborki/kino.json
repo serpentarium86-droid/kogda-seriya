@@ -1,0 +1,1997 @@
+{
+ "kp-5900225": {
+  "id": "kp-5900225",
+  "title": "Волшебник Изумрудного города. Великий и Ужасный",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5900225.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "приключения",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-9282370": {
+  "id": "kp-9282370",
+  "title": "Чебурашка 3",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9282370.jpg",
+  "ru": true,
+  "genres": [
+   "семейный",
+   "комедия",
+   "фэнтези"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-6638232": {
+  "id": "kp-6638232",
+  "title": "Хоттабыч",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6638232.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "приключения"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8247037": {
+  "id": "kp-8247037",
+  "title": "Умка",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8247037.jpg",
+  "ru": true,
+  "genres": [
+   "семейный",
+   "фэнтези",
+   "приключения"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8656303": {
+  "id": "kp-8656303",
+  "title": "Новая эра",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8656303.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8184798": {
+  "id": "kp-8184798",
+  "title": "Пункт назначения. Семейное проклятие",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8184798.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-01T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15433441": {
+  "id": "kp-15433441",
+  "title": "Грузовички: Новогоднее приключение",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15433441.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "приключения",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-10193505": {
+  "id": "kp-10193505",
+  "title": "Призрак оперы",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10193505.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5699476": {
+  "id": "kp-5699476",
+  "title": "Над бездной",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5699476.jpg",
+  "ru": true,
+  "genres": [
+   "фантастика",
+   "боевик",
+   "триллер"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8483527": {
+  "id": "kp-8483527",
+  "title": "Старый новый бывший",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8483527.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "мелодрама",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14040645": {
+  "id": "kp-14040645",
+  "title": "Ночной гость",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14040645.jpg",
+  "ru": true,
+  "genres": [
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13779024": {
+  "id": "kp-13779024",
+  "title": "Городские легенды. Секрет куклы",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13779024.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-1410137": {
+  "id": "kp-1410137",
+  "title": "TheatreHD: Река Кёрлью",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1410137.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "музыка"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-09T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5462025": {
+  "id": "kp-5462025",
+  "title": "Зона невозврата",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5462025.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5501641": {
+  "id": "kp-5501641",
+  "title": "Талант к убийству",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5501641.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-10430772": {
+  "id": "kp-10430772",
+  "title": "Бункер",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10430772.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5457943": {
+  "id": "kp-5457943",
+  "title": "Дом ходуном",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457943.jpg",
+  "ru": true,
+  "genres": [
+   "комедия",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11973939": {
+  "id": "kp-11973939",
+  "title": "Мороз",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11973939.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-12543734": {
+  "id": "kp-12543734",
+  "title": "Дороже денег",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12543734.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15083769": {
+  "id": "kp-15083769",
+  "title": "Окулус. Чёрное зеркало",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15083769.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-12152231": {
+  "id": "kp-12152231",
+  "title": "Встреча одноклассников",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12152231.jpg",
+  "ru": true,
+  "genres": [
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-817623": {
+  "id": "kp-817623",
+  "title": "Воспоминания о Марни",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817623.jpg",
+  "ru": true,
+  "genres": [
+   "аниме",
+   "мультфильм",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-7400696": {
+  "id": "kp-7400696",
+  "title": "Прайм-тайм",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7400696.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "биография",
+   "криминал"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8431006": {
+  "id": "kp-8431006",
+  "title": "Искусственный интеллект",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8431006.jpg",
+  "ru": true,
+  "genres": [
+   "биография",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-6739719": {
+  "id": "kp-6739719",
+  "title": "В чужой шкуре",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6739719.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "фэнтези",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5123363": {
+  "id": "kp-5123363",
+  "title": "Никто не должен знать",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5123363.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "детектив"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-7293756": {
+  "id": "kp-7293756",
+  "title": "Пчеловод 2",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7293756.jpg",
+  "ru": true,
+  "genres": [
+   "боевик",
+   "триллер",
+   "криминал"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-10934384": {
+  "id": "kp-10934384",
+  "title": "Снежная восьмерка",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10934384.jpg",
+  "ru": true,
+  "genres": [
+   "приключения"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13544997": {
+  "id": "kp-13544997",
+  "title": "Присяжная № 8",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13544997.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "детектив"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-6589796": {
+  "id": "kp-6589796",
+  "title": "Остров пауков",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6589796.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы",
+   "боевик"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13928833": {
+  "id": "kp-13928833",
+  "title": "Ё",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13928833.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5034547": {
+  "id": "kp-5034547",
+  "title": "Блокадный футбол",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5034547.jpg",
+  "ru": true,
+  "genres": [
+   "документальный",
+   "спорт",
+   "военный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-365028": {
+  "id": "kp-365028",
+  "title": "TheatreHD: Доминго: Тоска",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/365028.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "мелодрама",
+   "музыка"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-24T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-64187": {
+  "id": "kp-64187",
+  "title": "Пила: Игра на выживание",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/64187.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы",
+   "триллер"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-4291584": {
+  "id": "kp-4291584",
+  "title": "Отель «У погибшего альпиниста»",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4291584.jpg",
+  "ru": true,
+  "genres": [
+   "детектив",
+   "фантастика",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5957535": {
+  "id": "kp-5957535",
+  "title": "Астрал. Доминион",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5957535.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13547553": {
+  "id": "kp-13547553",
+  "title": "Зов космоса: Битва за Нептун",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547553.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "фантастика",
+   "приключения"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-12120183": {
+  "id": "kp-12120183",
+  "title": "Голос русалки",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12120183.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-6554085": {
+  "id": "kp-6554085",
+  "title": "Красные скалы",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6554085.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13830270": {
+  "id": "kp-13830270",
+  "title": "Лето нашей страсти",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13830270.jpg",
+  "ru": true,
+  "genres": [
+   "мелодрама",
+   "триллер"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11979850": {
+  "id": "kp-11979850",
+  "title": "По ту сторону ночи",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11979850.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15810392": {
+  "id": "kp-15810392",
+  "title": "Мёртвые души. Театр «Красный факел»",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15810392.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-02T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-196390": {
+  "id": "kp-196390",
+  "title": "Прощай, Филиппина",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/196390.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11095475": {
+  "id": "kp-11095475",
+  "title": "Джозефина",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11095475.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "криминал"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8883817": {
+  "id": "kp-8883817",
+  "title": "Слэйграунд",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883817.jpg",
+  "ru": true,
+  "genres": [
+   "боевик",
+   "триллер",
+   "криминал"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-7876333": {
+  "id": "kp-7876333",
+  "title": "Совок",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7876333.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11610208": {
+  "id": "kp-11610208",
+  "title": "Падает снег",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11610208.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "триллер"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-10193614": {
+  "id": "kp-10193614",
+  "title": "Боги Кнорозова",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10193614.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "биография",
+   "история"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14087331": {
+  "id": "kp-14087331",
+  "title": "Паранормальное явление. Исчезнувшие",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15604396": {
+  "id": "kp-15604396",
+  "title": "Леди Баг и Супер-Кот. Возвращение",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15604396.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "приключения",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13962274": {
+  "id": "kp-13962274",
+  "title": "Мистерии озера Бросно",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13962274.jpg",
+  "ru": true,
+  "genres": [
+   "мелодрама",
+   "фэнтези",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15308920": {
+  "id": "kp-15308920",
+  "title": "Один танец",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
+  "ru": true,
+  "genres": [
+   "музыка",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8915211": {
+  "id": "kp-8915211",
+  "title": "Мы одной крови",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+  "ru": true,
+  "genres": [],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-132971": {
+  "id": "kp-132971",
+  "title": "TheatreHD: Жан-Пьер Поннель: Севильский цирюльник",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/132971.jpg",
+  "ru": true,
+  "genres": [
+   "комедия",
+   "музыка"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-09T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-527662": {
+  "id": "kp-527662",
+  "title": "Сумерки. Сага. Рассвет: Часть 2",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/527662.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "драма",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-12276": {
+  "id": "kp-12276",
+  "title": "9 1/2 недель",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12276.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-1083065": {
+  "id": "kp-1083065",
+  "title": "Сцены из супружеской жизни",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1083065.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5592794": {
+  "id": "kp-5592794",
+  "title": "Жена и Пёс",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+  "ru": true,
+  "genres": [
+   "боевик",
+   "триллер",
+   "криминал"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-4625665": {
+  "id": "kp-4625665",
+  "title": "Голем",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4625665.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "история"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-9951451": {
+  "id": "kp-9951451",
+  "title": "Королева Анна",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9951451.jpg",
+  "ru": true,
+  "genres": [
+   "история",
+   "приключения",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-8251327": {
+  "id": "kp-8251327",
+  "title": "Будь моим парнем",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8251327.jpg",
+  "ru": true,
+  "genres": [
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14002558": {
+  "id": "kp-14002558",
+  "title": "Папины дочки. Свадьбы не будет!",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14002558.jpg",
+  "ru": true,
+  "genres": [
+   "комедия",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-1180760": {
+  "id": "kp-1180760",
+  "title": "Итакуа",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1180760.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы",
+   "вестерн",
+   "боевик"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13562660": {
+  "id": "kp-13562660",
+  "title": "Арни и Барни",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13562660.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "комедия",
+   "приключения"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11204951": {
+  "id": "kp-11204951",
+  "title": "Челюсти: Кровавая бухта",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11204951.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы",
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15331286": {
+  "id": "kp-15331286",
+  "title": "Кукла. Наследие Аннабель",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15331286.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13584633": {
+  "id": "kp-13584633",
+  "title": "Астрал. Наследие",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13584633.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-11T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5218611": {
+  "id": "kp-5218611",
+  "title": "TheatreHD: Зальцбург: Пиковая дама",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5218611.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "музыка"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-17T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-389": {
+  "id": "kp-389",
+  "title": "Леон",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/389.jpg",
+  "ru": true,
+  "genres": [
+   "боевик",
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5935324": {
+  "id": "kp-5935324",
+  "title": "Война и мир",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5935324.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "военный",
+   "история"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-6081174": {
+  "id": "kp-6081174",
+  "title": "Астерикс и эликсир молодости",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6081174.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "фэнтези",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-1143089": {
+  "id": "kp-1143089",
+  "title": "Проклятье белых глаз",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1143089.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13310397": {
+  "id": "kp-13310397",
+  "title": "Барабашка",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13310397.jpg",
+  "ru": true,
+  "genres": [
+   "приключения",
+   "семейный",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11990785": {
+  "id": "kp-11990785",
+  "title": "Другой мир",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11990785.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13547411": {
+  "id": "kp-13547411",
+  "title": "Астрал. Пожиратель снов",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547411.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14087323": {
+  "id": "kp-14087323",
+  "title": "Тайна заколдованного замка",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087323.jpg",
+  "ru": true,
+  "genres": [
+   "фэнтези",
+   "комедия",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15930275": {
+  "id": "kp-15930275",
+  "title": "Ты, фейерверки и обещание",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15930275.jpg",
+  "ru": true,
+  "genres": [
+   "аниме",
+   "мультфильм",
+   "мелодрама"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-18T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11642974": {
+  "id": "kp-11642974",
+  "title": "Батька Минай. Партизанская легенда",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11642974.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "триллер",
+   "военный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-20T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5206": {
+  "id": "kp-5206",
+  "title": "Машинист",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5206.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-5426266": {
+  "id": "kp-5426266",
+  "title": "Масленица",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5426266.jpg",
+  "ru": true,
+  "genres": [
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-7447222": {
+  "id": "kp-7447222",
+  "title": "Ваня",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7447222.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13361725": {
+  "id": "kp-13361725",
+  "title": "Пиковая дама: Последнее желание",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13361725.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11397050": {
+  "id": "kp-11397050",
+  "title": "Кароси",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11397050.jpg",
+  "ru": true,
+  "genres": [
+   "боевик",
+   "триллер",
+   "фантастика"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11813650": {
+  "id": "kp-11813650",
+  "title": "Река",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-11487354": {
+  "id": "kp-11487354",
+  "title": "Острый «чили» пальчик",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11487354.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма",
+   "комедия"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14261085": {
+  "id": "kp-14261085",
+  "title": "Выжить во льдах",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14261085.jpg",
+  "ru": true,
+  "genres": [
+   "триллер",
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13361729": {
+  "id": "kp-13361729",
+  "title": "Порча. Лучшие друзья",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+  "ru": true,
+  "genres": [
+   "триллер"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-10283188": {
+  "id": "kp-10283188",
+  "title": "Исчезнувший",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10283188.jpg",
+  "ru": true,
+  "genres": [
+   "драма",
+   "криминал",
+   "фантастика"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-13585181": {
+  "id": "kp-13585181",
+  "title": "Пункт назначения: Красная нить",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13585181.jpg",
+  "ru": true,
+  "genres": [
+   "ужасы"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-14557169": {
+  "id": "kp-14557169",
+  "title": "Спутнички",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14557169.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм",
+   "приключения",
+   "семейный"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15534331": {
+  "id": "kp-15534331",
+  "title": "Список грехов",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15534331.jpg",
+  "ru": true,
+  "genres": [
+   "драма"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "kp-15521852": {
+  "id": "kp-15521852",
+  "title": "Подводный патруль: Остров приключений",
+  "type": "Кино",
+  "platform": "в кинотеатрах России",
+  "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
+  "ru": true,
+  "genres": [
+   "мультфильм"
+  ],
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-25T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q113244935": {
+  "id": "film-q113244935",
+  "title": "Человек-паук: Новый день",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q140743054": {
+  "id": "film-q140743054",
+  "title": "Неизвестная женщина",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1e/Woman_Unknown_Poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q131101064": {
+  "id": "film-q131101064",
+  "title": "Ледниковый период: Точка кипения",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/Ice_Age_Boiling_Point_film_poster.png",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-05T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q132240260": {
+  "id": "film-q132240260",
+  "title": "Возлюбленный",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q135001892": {
+  "id": "film-q135001892",
+  "title": "Девять жизней кота Нерона",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-03-05T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q135825188": {
+  "id": "film-q135825188",
+  "title": "Отечество",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Fatherland_poster.jpeg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-04T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q136163095": {
+  "id": "film-q136163095",
+  "title": "Жёлтые письма",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/83/Yellow_Letters_film_poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q136231215": {
+  "id": "film-q136231215",
+  "title": "Нажива",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Take_2027_poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-15T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q136391219": {
+  "id": "film-q136391219",
+  "title": "Чернила",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-08T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q136428321": {
+  "id": "film-q136428321",
+  "title": "Плетёный муж",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Wicker_poster.jpeg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q136735877": {
+  "id": "film-q136735877",
+  "title": "Кокомелон: Фильм",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Cocomelon%2C_The_Movie_poster.jpeg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-02-19T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q137612975": {
+  "id": "film-q137612975",
+  "title": "Минотавр",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Minotaur_%282026_film%29_Promotional_Poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-21T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q137652478": {
+  "id": "film-q137652478",
+  "title": "Фьорд",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Fjord_%282026%29_Theatrical_Release_Poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-07T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q137722359": {
+  "id": "film-q137722359",
+  "title": "Эльсинор",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Elsinore_Theatrical_Poster.jpg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-14T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ },
+ "film-q139042812": {
+  "id": "film-q139042812",
+  "title": "Тусовщик",
+  "type": "Кино",
+  "platform": "мировая премьера",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
+  "ru": false,
+  "genres": null,
+  "eps": [
+   {
+    "n": 0,
+    "at": "2027-01-28T09:00:00+00:00",
+    "nt": 1
+   }
+  ]
+ }
+}
