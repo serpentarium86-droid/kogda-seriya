@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Пост в Telegram-канал: что выходит сегодня (по Москве).
+"""Посты в Telegram-канал: что выходит сегодня (по Москве), а с --week — главное на неделе.
 Берёт data.json, публикует альбом постеров с подписью-списком и ссылками на страницы сайта.
 Секреты: TG_TOKEN (токен бота от @BotFather), TG_CHAT (@имя_канала).
 Запуск без TG_TOKEN или с --dry печатает пост, ничего не отправляя."""
-import html, json, os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 MSK = timezone(timedelta(hours=3))
 MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля',
           'августа', 'сентября', 'октября', 'ноября', 'декабря']
+WD2 = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс']
 WD = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскресенье']
 CAPTION_MAX = 1024  # лимит подписи к альбому в Telegram
 
@@ -65,12 +66,15 @@ def line(base, t, x, nums):
     return f'📺 {name} — ' + html.escape(', '.join(bits))
 
 
+def vis(s):
+    """Длина, как её считает Telegram: UTF-16 (эмодзи = 2), без HTML-тегов."""
+    return len(html.unescape(re.sub(r'<[^>]+>', '', s)).encode('utf-16-le')) // 2
+
+
 def build(base, items, day):
     head = f'<b>Сегодня выходят</b> · {day.day} {MONTHS[day.month - 1]}, {WD[day.weekday()]}\n\n'
     tail = f'\n\nВсё расписание на неделю: <a href="{base}">{base.split("//")[1].rstrip("/")}</a>'
     lines = [line(base, *r) for r in items]
-    # Telegram считает длину в UTF-16 (эмодзи = 2) и без HTML-тегов
-    vis = lambda s: len(html.unescape(re.sub(r'<[^>]+>', '', s)).encode('utf-16-le')) // 2
     shown = []
     for i, ln in enumerate(lines):
         rest = len(lines) - i - 1
@@ -80,6 +84,103 @@ def build(base, items, day):
             break
         shown.append(ln)
     return head + '\n'.join(shown) + tail
+
+
+# ---- Главное на неделе ----
+
+def fetch(url, headers=None):
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'kogda-seriya-site', **(headers or {})})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    except Exception as e:
+        print('нет данных о популярности:', url, e, file=sys.stderr)
+        return {}
+
+
+def show_score(x, picked):
+    """Популярность на TVmaze с поправкой на русскоязычного зрителя."""
+    j = fetch(f'https://api.tvmaze.com/shows/{x["tvmaze"]}') if x.get('tvmaze') else {}
+    time.sleep(0.5)  # TVmaze: не больше 20 запросов за 10 секунд
+    score = j.get('weight') or 50
+    score += ((j.get('rating') or {}).get('average') or 6) - 6
+    if str(x.get('tvmaze')) in picked:
+        score += 6      # выбран вручную в shows.json
+    if x.get('ru'):
+        score += 20     # российские сериалы TVmaze недооценивает
+    if not re.search('[а-яё]', x['title'], re.I):
+        score -= 5      # нет русского названия
+    return score
+
+
+def film_score(x):
+    """Сколько людей ждут фильм на Кинопоиске; без ключа у всех 0 и порядок по дате."""
+    key = os.environ.get('KP_API_KEY')
+    if not key or not x.get('kp'):
+        return 0
+    j = fetch(f'https://kinopoiskapiunofficial.tech/api/v2.2/films/{x["kp"]}', {'X-API-KEY': key})
+    time.sleep(0.2)
+    return (j.get('ratingAwaitCount') or 0) + (j.get('ratingKinopoiskVoteCount') or 0) / 10
+
+
+def week_items(data, hidden, picked, start):
+    """(новые сезоны, продолжения, кино) на 7 дней с даты start; каждый: (дата, сериал, номера серий)."""
+    end = start + timedelta(days=7)
+    new, more, films = [], [], []
+    for x in data.get('series', []):
+        if x['id'] in hidden or not x.get('poster'):
+            continue
+        eps = [(datetime.fromisoformat(ep['at']).astimezone(MSK).date(), ep['n']) for ep in x.get('eps', [])]
+        eps = sorted(ep for ep in eps if start <= ep[0] < end)
+        if not eps:
+            continue
+        row = (eps[0][0], x, sorted(n for _, n in eps))
+        if x['type'] == 'Кино':
+            if 'TheatreHD' not in x['title'] and not x['title'].startswith('Театр в кино'):
+                films.append((film_score(x), row))
+        else:
+            (new if 1 in row[2] else more).append((show_score(x, picked), row))
+    def top(rows, n):
+        best = sorted(rows, key=lambda r: (-r[0], r[1][0]))[:n]
+        return sorted((r[1] for r in best), key=lambda r: r[0])
+    # сначала показываем то, что идёт в кинотеатрах России, мировые премьеры — если осталось место
+    ru = [f for f in films if f[1][1].get('ru')]
+    picked_films = top(ru, 5) or top(films, 3)
+    return top(new, 5), top(more, 5), picked_films
+
+
+def week_line(base, d, x, nums):
+    url = base + 's/' + urllib.parse.quote(x['id']) + '/'
+    name = f'<a href="{html.escape(url)}">{html.escape(x["title"])}</a>'
+    bits = []
+    if x['type'] != 'Кино':
+        try:
+            season = int(x.get('season') or 0)
+        except ValueError:
+            season = 0
+        if 1 in nums and 1 < season < 1900:  # у дунхуа вместо сезона бывает год
+            bits.append(f'{season} сезон')
+        elif 1 in nums and season == 1:
+            bits.append('новый сериал')
+        elif 1 not in nums:
+            bits.append(ep_text(nums))
+    tail = html.escape(', '.join(bits))
+    return f'{WD2[d.weekday()]} {d.day} · {name}' + (f' — {tail}' if tail else '')
+
+
+def build_week(base, groups, start):
+    end = start + timedelta(days=6)
+    a = f'{start.day}' + (f' {MONTHS[start.month - 1]}' if start.month != end.month else '')
+    head = f'<b>Главное на неделе</b> · {a} – {end.day} {MONTHS[end.month - 1]}'
+    tail = f'\n\nВсё расписание: <a href="{base}">{base.split("//")[1].rstrip("/")}</a>'
+    names = ['🆕 <b>Премьеры и новые сезоны</b>', '📺 <b>Новые серии</b>', '🎬 <b>В кино</b>']
+    groups = [list(g) for g in groups]
+    while True:
+        text = head + ''.join(f'\n\n{n}\n' + '\n'.join(week_line(base, *r) for r in g)
+                              for n, g in zip(names, groups) if g) + tail
+        if vis(text) <= CAPTION_MAX or not any(groups):
+            return text, groups
+        max(groups, key=len).pop()
 
 
 def tg(method, payload):
@@ -94,6 +195,20 @@ def tg(method, payload):
         raise SystemExit(f'Telegram {method}: {e.code} {body}')
 
 
+def publish(chat, caption, posters):
+    if len(posters) == 1:
+        tg('sendPhoto', {'chat_id': chat, 'photo': posters[0], 'caption': caption, 'parse_mode': 'HTML'})
+        return
+    media = [{'type': 'photo', 'media': p} for p in posters]
+    media[0].update(caption=caption, parse_mode='HTML')
+    try:
+        tg('sendMediaGroup', {'chat_id': chat, 'media': media})
+    except SystemExit as e:
+        # если Telegram не смог скачать какой-то постер, публикуем текст с превью сайта
+        print(e, '\n→ публикую текстом')
+        tg('sendMessage', {'chat_id': chat, 'text': caption, 'parse_mode': 'HTML'})
+
+
 def main():
     dry = '--dry' in sys.argv or not os.environ.get('TG_TOKEN')
     chat = os.environ.get('TG_CHAT', '').strip()
@@ -101,28 +216,30 @@ def main():
         chat = '@' + chat
     base = site_url()
     day = datetime.now(MSK).date()
-    items = today_items(load('data.json', {}), set(load('hide.json', [])), day)
-    if not items:
-        print('Сегодня ничего не выходит, пост не нужен')
-        return
-    caption = build(base, items, day)
-    posters = [x['poster'] for _, x, _ in items][:10]
+    data, hidden = load('data.json', {}), set(load('hide.json', []))
+    if '--week' in sys.argv:
+        start = day + timedelta(days=1)
+        picked = {str(x.get('tvmaze')) for x in load('shows.json', [])}
+        groups = week_items(data, hidden, picked, start)
+        if not any(groups):
+            print('На неделе ничего не выходит, пост не нужен')
+            return
+        caption, groups = build_week(base, groups, start)
+        # постеры по кругу: премьера, продолжение, кино
+        rows = [g[i] for i in range(5) for g in groups if i < len(g)]
+    else:
+        rows = today_items(data, hidden, day)
+        if not rows:
+            print('Сегодня ничего не выходит, пост не нужен')
+            return
+        caption = build(base, rows, day)
+    posters = [x['poster'] for _, x, _ in rows][:10]
     if dry:
         print(caption)
         print('\nпостеры:', *posters, sep='\n')
         return
-    if len(posters) == 1:
-        tg('sendPhoto', {'chat_id': chat, 'photo': posters[0], 'caption': caption, 'parse_mode': 'HTML'})
-    else:
-        media = [{'type': 'photo', 'media': p} for p in posters]
-        media[0].update(caption=caption, parse_mode='HTML')
-        try:
-            tg('sendMediaGroup', {'chat_id': chat, 'media': media})
-        except SystemExit as e:
-            # если Telegram не смог скачать какой-то постер, публикуем текст с превью сайта
-            print(e, '\n→ публикую текстом')
-            tg('sendMessage', {'chat_id': chat, 'text': caption, 'parse_mode': 'HTML'})
-    print(f'Опубликовано: {len(items)} шт.')
+    publish(chat, caption, posters)
+    print(f'Опубликовано: {len(rows)} шт.')
 
 
 if __name__ == '__main__':
