@@ -102,7 +102,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
 <nav class="tabs" id="tabs"><a href="#today">Сегодня</a><a href="#week">Неделя</a><a href="#all">Все</a><a href="#my">Мои</a></nav>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Загружаем расписание…</p></main>
-<footer><div class="wrap"><button type="button" id="install" hidden>Установить как приложение</button>Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
+<footer><div class="wrap"><button type="button" id="install" hidden>Установить как приложение</button>Когда серия · даты выхода серий. Время указано по вашему часовому поясу. Данные: <a href="https://www.tvmaze.com/" style="color:inherit">TVmaze</a> (CC BY-SA), <a href="https://www.wikidata.org/" style="color:inherit">Викиданные</a>, постеры фильмов из Википедии, премьеры в России: Кинопоиск.<span id="upd"></span> <a href="s/" style="color:inherit">Все сериалы и фильмы</a> · <a href="podborki/" style="color:inherit">Подборки</a> · <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a>.</div></footer>
 
 
 <script>
@@ -148,7 +148,7 @@ const showRow=s=>{const e=next(s);return `<a class="item" href="#s-${esc(s.id)}"
 const gcal=(s,e)=>{const p=n=>String(n).padStart(2,'0'),dn=d=>`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}`,iso=d=>d.toISOString().replace(/[-:]|\.\d+/g,'');
   const nx=new Date(e.d);nx.setDate(nx.getDate()+1);
   return 'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:isF(s)?`${s.title}: премьера`:`${s.title}: ${e.n} серия`,dates:e.nt?dn(e.d)+'/'+dn(nx):iso(e.d)+'/'+iso(new Date(+e.d+36e5)),details:new URL('s/'+s.id+'/',document.baseURI).href})};
-const acts=(s,e)=>`<div class="acts">${e?`<button type="button" data-cal="s/${esc(s.id)}/cal.ics" data-g="${esc(gcal(s,e))}" data-film="${isF(s)?1:0}">В календарь</button>`:''}<button type="button" data-share="${esc(s.title)}: ${isF(s)?'дата выхода':'когда новая серия'}" data-u="s/${esc(s.id)}/">Поделиться</button></div>`;
+const acts=(s,e)=>`<div class="acts">${e?`<button type="button" data-cal="s/${esc(s.id)}/cal.ics" data-g="${esc(gcal(s,e))}" data-film="${isF(s)?1:0}">В календарь</button>`:''}<button type="button" data-share="${esc(s.title)}: ${isF(s)?'дата выхода':'когда новая серия'}" data-u="s/${esc(s.id)}/">Поделиться</button><button type="button" data-watch="${esc(s.title)}" data-kp="${s.kp||''}">Где смотреть</button></div>`;
 const AD='<div class="ad">Здесь будет реклама</div>';
 
 function grouped(items){
@@ -167,7 +167,7 @@ const V={
     const it=all().filter(x=>day(x.e.d)>=t&&day(x.e.d)<=tm);
     const td=it.filter(x=>dd(x.e.d,t)===0).filter((x,i,a)=>a.findIndex(y=>y.s.id===x.s.id)===i);
     const strip=td.length?`<h2 class="today">Сегодня выходят</h2><div class="strip">${td.map(({s,e})=>`<a href="#s-${esc(s.id)}">${ava(s)}<b>${esc(s.title)}</b><span><span class="t">${e.nt?'сегодня':hm(e.d)}</span> · ${isF(s)?'премьера':epn(e)}</span></a>`).join('')}</div>`:'';
-    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${fbar()}${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}`;
+    return `<h1>Что выходит сегодня и завтра</h1><p class="sub">Время указано по вашему часовому поясу</p>${fbar()}${strip}${it.length?grouped(it):`<p class="sub">Сегодня и завтра новых серий нет. Вот что выйдет ближе всего:</p>${grouped(all().filter(x=>x.e.d>new Date()).slice(0,10))}`}<h2>Подборки</h2><div class="chips" style="flex-wrap:wrap">${[['serialy-na-nedele','Сериалы на неделе'],['anime-na-nedele','Аниме на неделе'],['novye-sezony','Новые сезоны'],['multfilmy-v-kino','Мультфильмы в кино'],['','Все подборки']].map(([k,v])=>`<a class="chip" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center" href="podborki/${k&&k+'/'}">${v}</a>`).join('')}</div>`;
   },
   week(){
     const t=today(),mon=new Date(+t-((t.getDay()+6)%7)*864e5+wOff*7*864e5);mon.setHours(0,0,0,0);

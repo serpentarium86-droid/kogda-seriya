@@ -31,5 +31,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data.json auto.json movies.json about.json premieres.json s sitemap.xml robots.txt
+          git add -A data.json auto.json movies.json about.json premieres.json s podborki sitemap.xml robots.txt
           git diff --cached --quiet || (git commit -m "Обновлены сериалы" && git pull --rebase && git push)

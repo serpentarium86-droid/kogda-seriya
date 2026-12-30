@@ -1,4 +1,4 @@
-/* Общие кнопки главной и страниц сериалов: «Поделиться», «В календарь», установка на телефон */
+/* Общие кнопки главной и страниц сериалов: «Поделиться», «В календарь», «Где смотреть», установка на телефон */
 {
 const toast=t=>{const d=document.createElement('div');d.textContent=t;d.setAttribute('role','status');
   d.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:700;z-index:50;max-width:90vw';
@@ -20,7 +20,31 @@ function calendar(b){
   d.onclick=e=>{if(e.target===d||e.target.closest('a,button'))d.close()};d.onclose=()=>d.remove();
   document.body.append(d);d.showModal();
 }
+/* «Где смотреть»: поиск по легальным онлайн-кинотеатрам.
+   Чтобы потом подключить партнёрские ссылки, достаточно поменять адреса здесь
+   (и добавить пометку «Реклама» с erid, как требует закон). */
+const WATCH=[
+  ['Кинопоиск',q=>'https://www.kinopoisk.ru/index.php?kp_query='+q],
+  ['Okko',q=>'https://okko.tv/search/'+q],
+  ['Иви',q=>'https://www.ivi.ru/search/?ivi_search='+q],
+  ['Кион',q=>'https://kion.ru/search?text='+q],
+  ['Wink',q=>'https://wink.ru/search?query='+q],
+  ['Start',q=>'https://start.ru/search?q='+q],
+];
+function watch(b){
+  const q=encodeURIComponent(b.dataset.watch),kp=b.dataset.kp;
+  const d=document.createElement('dialog');d.setAttribute('aria-label','Где смотреть');
+  d.style.cssText='border:0;border-radius:16px;padding:18px;width:min(420px,calc(100% - 24px));background:var(--bg);color:var(--ink)';
+  const st='display:flex;justify-content:space-between;align-items:center;padding:14px 16px;margin:8px 0;border-radius:12px;background:var(--bg2);color:inherit;text-decoration:none;font-weight:700';
+  const esc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  d.innerHTML=`<h2 style="margin:0 0 4px">Где смотреть</h2><p style="margin:0 0 8px;color:var(--mute);font-size:14px">Откроется поиск «${esc(b.dataset.watch)}» в онлайн-кинотеатре. Наличие и озвучка зависят от сервиса.</p>`
+    +WATCH.map(([n,f])=>`<a style="${st}" target="_blank" rel="noopener nofollow" href="${esc(n==='Кинопоиск'&&kp?'https://www.kinopoisk.ru/film/'+encodeURIComponent(kp)+'/':f(q))}">${n}<span aria-hidden="true">›</span></a>`).join('')
+    +`<button type="button" style="${st};border:0;width:100%;font:inherit;cursor:pointer;justify-content:center">Закрыть</button>`;
+  d.onclick=e=>{if(e.target===d||e.target.closest('a,button'))d.close()};d.onclose=()=>d.remove();
+  document.body.append(d);d.showModal();
+}
 document.addEventListener('click',e=>{
+  const w=e.target.closest('[data-watch]');if(w)return watch(w);
   const s=e.target.closest('[data-share]');if(s)return share(s);
   const c=e.target.closest('[data-cal]');if(c)calendar(c);
 });

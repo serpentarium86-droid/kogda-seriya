@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Собирает статические страницы для поисковиков из data.json:
 s/<id>/index.html — страница каждого сериала и фильма,
+podborki/<имя>/index.html — подборки (неделя, новые сезоны, кино по месяцам),
 s/index.html — каталог, sitemap.xml и robots.txt.
 Запускается в GitHub Action после update.py. Только стандартная библиотека."""
 import html, json, os, shutil
@@ -12,6 +13,7 @@ MONTHS = ['января', 'февраля', 'марта', 'апреля', 'ма�
           'августа', 'сентября', 'октября', 'ноября', 'декабря']
 WD = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс']
 OUT = 's'
+POD = 'podborki'
 
 
 def site_url():
@@ -64,6 +66,8 @@ h1{font-size:26px;line-height:1.2;margin:20px 0 6px}h2{font-size:19px;margin:26p
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}.grid a{text-decoration:none;font-size:14px;font-weight:600}.grid img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;background:var(--bg2);display:block;margin-bottom:4px}
 .list a{display:block;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none}.list span{color:var(--mute);font-size:14px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.acts button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}.cd{font-weight:800;margin-top:4px}
+.rows h3{font-size:16px;margin:18px 0 4px}.rows a,.rows .r{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}.rows img{width:48px;height:72px;object-fit:cover;border-radius:7px;background:var(--bg2);flex:none}.rows span{color:var(--mute);font-size:14px;min-width:0}.rows b{display:block;color:var(--ink);font-size:16px;line-height:1.3}
+.links{display:flex;flex-wrap:wrap;gap:8px}.links a{background:var(--bg2);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600}
 footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0;color:var(--mute);font-size:13px}"""
 
 LOCAL_JS = """<script>for(const el of document.querySelectorAll('[data-at]')){const d=new Date(el.dataset.at);if(isNaN(d))continue;
@@ -73,19 +77,20 @@ const cd=document.querySelector('[data-cd]');if(cd){const f=()=>{const m=Math.fl
 cd.textContent='Осталось: '+[[Math.floor(m/1440),'дн'],[Math.floor(m/60)%24,'ч'],[m%60,'мин']].filter((x,i)=>x[0]||i===2).map(x=>x.join(' ')).join(' ')};f();setInterval(f,3e4)}</script>"""
 
 
-def page(base, path, title, desc, body, image='', ld=None, depth=2):
+def page(base, path, title, desc, body, image='', ld=None, depth=2, noindex=False):
     up = '../' * depth
     canon = base + path
+    robots = '<meta name="robots" content="noindex,follow">' if noindex else ''
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     img = f'<meta property="og:image" content="{e(image or base + "icons/og.png")}">'
     return f"""<!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canon)}">{robots}
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">{img}
 <meta property="og:site_name" content="Когда серия"><link rel="icon" href="{up}favicon.ico" sizes="48x48"><link rel="icon" href="{up}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{up}icons/apple-180.png"><link rel="manifest" href="{up}manifest.webmanifest"><style>{CSS}</style>{ldj}</head>
 <body><header><div class="wrap"><a class="logo" href="{up}">Когда <b>серия</b></a></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="wrap">Когда серия · даты выхода серий сериалов, аниме и премьер фильмов. <a href="{up}">Расписание на неделю</a> · <a href="{up}s/">Все сериалы и фильмы</a> · <a href="{up}privacy.html">Политика конфиденциальности</a><br>
+<footer><div class="wrap">Когда серия · даты выхода серий сериалов, аниме и премьер фильмов. <a href="{up}">Расписание на неделю</a> · <a href="{up}s/">Все сериалы и фильмы</a> · <a href="{up}podborki/">Подборки</a> · <a href="{up}privacy.html">Политика конфиденциальности</a><br>
 Данные: TVmaze (CC BY-SA), Викиданные и Википедия (CC BY-SA), премьеры в России: Кинопоиск.</div></footer>
 {LOCAL_JS}<script src="{up}actions.js"></script>
 <script>if(!/^(localhost|127\\.)/.test(location.hostname)){{const s=screen;new Image().src='https://counter.yadro.ru/hit?r'+escape(document.referrer)+(s?';s'+s.width+'*'+s.height+'*'+(s.colorDepth||s.pixelDepth):'')+';u'+escape(location.href)+';h'+escape(document.title.substring(0,150))+';'+Math.random()}}</script>
@@ -176,7 +181,8 @@ def show_page(base, x, now, others):
             'action': 'TEMPLATE', 'text': ev_name(x, up[0]), 'dates': '/'.join(moment(up[0])), 'details': f'{base}{OUT}/{x["id"]}/'})
         cal = f'<button type="button" data-cal="cal.ics" data-g="{e(g)}" data-film="{int(movie)}">В календарь</button>'
     acts = (f'<div class="acts">{cal}<button type="button" data-share="{e(t)}: {"дата выхода" if movie else "когда новая серия"}" '
-            f'data-u="./">Поделиться</button></div>')
+            f'data-u="./">Поделиться</button>'
+            f'<button type="button" data-watch="{e(t)}" data-kp="{x.get("kp") or ""}">Где смотреть</button></div>')
     k = kind_ru(x)
     what = 'фильме' if movie else {'сериал': 'сериале', 'мультсериал': 'мультсериале'}.get(k, k)
     about = f'<h2>О {what}</h2><p>{e(x["about"])}</p>' if x.get('about') else ''
@@ -192,6 +198,13 @@ def show_page(base, x, now, others):
         return f'<a href="../{e(o["id"])}/">{im}{e(o["title"])}</a>'
     rel = ''.join(card(o) for o in others)
     rel = f'<h2>Также выходят на этой неделе</h2><div class="grid">{rel}</div>' if rel else ''
+    ym = f'{msk(eps[0]):%Y-%m}' if movie and eps else ''
+    if movie:
+        more = (month_slug(ym), f'Все премьеры кино в {MON_IN[int(ym[5:]) - 1]} {ym[:4]}') if ym >= KINO_FROM else None
+    else:
+        more = ('anime-na-nedele', 'Все аниме на этой неделе') if x['type'] in ('Аниме', 'Дунхуа') else ('serialy-na-nedele', 'Все сериалы на этой неделе')
+    if more:
+        rel += f'<div class="links" style="margin-top:18px"><a href="../../{POD}/{more[0]}/">{more[1]}</a></div>'
     body = f'<h1>{e(h1)}</h1>{top}{info}{acts}{app}{lst}{about}{srcs}{rel}'
     if movie:
         ld = {'@context': 'https://schema.org', '@type': 'Movie', 'name': t, 'image': x.get('poster'),
@@ -208,6 +221,170 @@ def show_page(base, x, now, others):
 def sub(x):
     o = x.get('orig') if x.get('orig') and x['orig'] != x['title'] else ''
     return ' · '.join(v for v in [o, x.get('platform')] if v)
+
+
+# ---------- подборки: podborki/<имя>/ ----------
+MON_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь']
+MON_IN = ['январе', 'феврале', 'марте', 'апреле', 'мае', 'июне', 'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре']
+MON_LAT = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr']
+WD_FULL = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскресенье']
+KINO_FROM = '2027-01'  # с этого месяца список премьер полный
+
+
+def plural(n, one, few, many):
+    if n % 10 == 1 and n % 100 != 11:
+        return f'{n} {one}'
+    return f'{n} {few}' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else f'{n} {many}'
+
+
+def msk(ep):
+    return datetime.fromisoformat(ep['at']).astimezone(MSK)
+
+
+def d_m(d):
+    return f'{d.day} {MONTHS[d.month - 1]}'
+
+
+def pick(items, types, a, b):
+    """Серии с датой от a до b (не включая b): [(день, запись, [серии этого дня])]"""
+    out = {}
+    for x in items:
+        if x['type'] in types:
+            for ep in x['eps']:
+                if a <= msk(ep).date() < b:
+                    out.setdefault((msk(ep).date(), x['id']), (x, []))[1].append(ep)
+    return sorted(((d, x, sorted(eps, key=lambda ep: ep['at'])) for (d, _), (x, eps) in out.items()),
+                  key=lambda r: (r[0], r[2][0]['at'], r[1]['title']))
+
+
+def rows_html(rows, live, note=None):
+    """Список по дням. note(x) — своя подпись вместо номера серии."""
+    out, last = '', None
+    for d, x, eps in rows:
+        if d != last:
+            out += f'<h3>{d_m(d)}, {WD_FULL[d.weekday()]}</h3>'
+            last = d
+        if is_movie(x):
+            what = ', '.join((x.get('genres') or [])[:3]) or x.get('platform') or 'фильм'
+        elif note:
+            what = note(x)
+        else:
+            n = f'{eps[0]["n"]}–{eps[-1]["n"]} серии' if len(eps) > 1 else f'{eps[0]["n"]} серия'
+            what = (f'{x["season"]} сезон, ' if x.get('season') else '') + n
+        if not is_movie(x):
+            what += '' if eps[0].get('nt') else f', {msk(eps[0]):%H:%M} МСК'
+            what += f' · {x["platform"]}' if x.get('platform') else ''
+        inner = f'<img src="{e(x["poster"])}" alt="" loading="lazy" width="48" height="72"><span><b>{e(x["title"])}</b>{e(what)}</span>'
+        out += f'<a href="../../{OUT}/{e(x["id"])}/">{inner}</a>' if x['id'] in live else f'<div class="r">{inner}</div>'
+    return f'<div class="rows">{out}</div>'
+
+
+def names(rows, n=4):
+    seen = list(dict.fromkeys(f'«{x["title"]}»' for _, x, _ in rows))
+    return ', '.join(seen[:n]) + (' и другие' if len(seen) > n else '')
+
+
+def shows_n(rows):
+    return len({x['id'] for _, x, _ in rows})
+
+
+def eps_n(rows):
+    return sum(len(eps) for _, _, eps in rows)
+
+
+def kino_archive(items, hidden, now):
+    """Премьеры за все месяцы. С сайта фильм уходит через две недели, а в списке месяца остаётся."""
+    old = load(f'{POD}/kino.json', {})
+    cur = {x['id']: {k: x.get(k) for k in ('id', 'title', 'type', 'platform', 'poster', 'ru', 'genres', 'eps')} for x in items if is_movie(x)}
+    gone = (now - timedelta(days=12)).isoformat()
+    keep = {k: v for k, v in old.items() if k not in hidden and v['eps'][0]['at'] < gone}
+    return {k: v for k, v in {**keep, **cur}.items() if f'{msk(v["eps"][0]):%Y-%m}' >= KINO_FROM}
+
+
+def month_slug(ym):
+    return f'kino-{MON_LAT[int(ym[5:]) - 1]}-{ym[:4]}'
+
+
+def collections(items, archive, now):
+    """[(имя, короткое название, title, h1, описание, html, число записей)]"""
+    live = {x['id'] for x in items}
+    today = now.astimezone(MSK).date()
+    mon = today - timedelta(days=today.weekday())
+    week, two = mon + timedelta(days=7), mon + timedelta(days=14)
+    far = today + timedelta(days=400)
+    tv, anime = ['Сериал', 'Мультсериал'], ['Аниме', 'Дунхуа']
+    res = []
+
+    r = pick(items, tv + anime, today, today + timedelta(days=3))
+    text = f'С {d_m(today)} по {d_m(today + timedelta(days=2))} выходят {names(r)}. Всего {plural(eps_n(r), "серия", "серии", "серий")}.' if r else ''
+    res.append(('segodnya', 'Серии сегодня и завтра', 'Какие серии выходят сегодня и завтра: сериалы и аниме',
+                'Какие серии выходят сегодня и завтра', text, rows_html(r, live), len(r)))
+
+    for slug, short, types, gen in (('serialy-na-nedele', 'Сериалы на этой неделе', tv, 'сериалов'), ('anime-na-nedele', 'Аниме на этой неделе', anime, 'аниме')):
+        r1, r2 = pick(items, types, mon, week), pick(items, types, week, two)
+        text = (f'На неделе с {d_m(mon)} по {d_m(week - timedelta(days=1))} выходят {names(r1)}. Всего {plural(eps_n(r1), "серия", "серии", "серий")} {gen}.'
+                if r1 else 'На этой неделе новых серий нет.')
+        html_ = (f'<h2>С {d_m(mon)} по {d_m(week - timedelta(days=1))}</h2>{rows_html(r1, live)}' if r1 else '')
+        html_ += f'<h2>На следующей неделе, с {d_m(week)} по {d_m(two - timedelta(days=1))}</h2>{rows_html(r2, live)}' if r2 else ''
+        res.append((slug, short, f'{short}: какие новые серии выходят, расписание', short, text, html_, len(r1) + len(r2)))
+
+    r = [(msk(ep).date(), x, [ep]) for x in items if x['type'] in tv + anime
+         for ep in [min(x['eps'], key=lambda p: p['at'])] if ep['n'] == 1 and today <= msk(ep).date() < far]
+    r.sort(key=lambda t: (t[0], t[1]['title']))
+    text = f'Скоро выходят первые серии {plural(shows_n(r), "сезона", "сезонов", "сезонов")}: {names(r)}.' if r else ''
+    season = lambda x: 'новый сериал' if x.get('season') == 1 else f'{x["season"]} сезон' if 1 < (x.get('season') or 0) < 1900 else 'новый сезон'
+    res.append(('novye-sezony', 'Новые сериалы и сезоны', 'Новые сериалы и новые сезоны: даты выхода первых серий',
+                'Новые сериалы и новые сезоны', text, rows_html(r, live, season), len(r)))
+
+    dub = {m['tvmaze'] for m in load('shows.json', []) if m.get('dub')}
+    dub_ids = {k for k, v in load('edits.json', {}).items() if v.get('ru')}
+    rus = [x for x in items if x['type'] in tv and x.get('ru') and x.get('tvmaze') not in dub and x['id'] not in dub_ids]
+    r = pick(rus, tv, today, far)
+    text = f'Ближайшие серии российских сериалов: {names(r)}.' if r else ''
+    res.append(('rossiyskie-serialy', 'Российские сериалы', 'Российские сериалы: когда выйдут новые серии, расписание',
+                'Российские сериалы: даты выхода новых серий', text, rows_html(r, live), len(r)))
+
+    films = [x for x in items if is_movie(x)]
+    for slug, short, genre, gen in (('multfilmy-v-kino', 'Мультфильмы в кино', 'мультфильм', 'мультфильмов'), ('uzhasy-v-kino', 'Ужасы в кино', 'ужасы', 'фильмов ужасов')):
+        r = pick([x for x in films if genre in (x.get('genres') or [])], ['Кино'], today, far)
+        text = f'Ближайшие премьеры {gen} в кинотеатрах России: {names(r)}.' if r else ''
+        res.append((slug, short, f'Премьеры {gen} в кинотеатрах: даты выхода', f'Премьеры {gen} в кинотеатрах', text, rows_html(r, live), len(r)))
+
+    for ym in sorted({f'{msk(v["eps"][0]):%Y-%m}' for v in archive.values()}):
+        y, m = int(ym[:4]), int(ym[5:])
+        a, b = datetime(y, m, 1).date(), datetime(y + m // 12, m % 12 + 1, 1).date()
+        r = pick(archive.values(), ['Кино'], a, b)
+        ru, world = [t for t in r if t[1].get('ru')], [t for t in r if not t[1].get('ru')]
+        text = f'{MON_NOM[m - 1].capitalize()} {y} года, {plural(len(r), "премьера", "премьеры", "премьер")}: {names(ru or r)}.'
+        html_ = (f'<h2>В кинотеатрах России</h2>{rows_html(ru, live)}' if ru else '') + (f'<h2>Мировые премьеры</h2>{rows_html(world, live)}' if world else '')
+        res.append((month_slug(ym), f'Кино: {MON_NOM[m - 1]} {y}', f'Премьеры кино в {MON_IN[m - 1]} {y}: какие фильмы выходят',
+                    f'Премьеры кино в {MON_IN[m - 1]} {y}', text, html_, len(r)))
+    return res
+
+
+def write_collections(base, items, hidden, now):
+    """Пишет страницы подборок и возвращает адреса для sitemap. Почти пустые подборки в поиск не отдаём."""
+    arch = kino_archive(items, hidden, now)
+    cols = collections(items, arch, now)
+    if os.path.isdir(POD):
+        shutil.rmtree(POD)
+    os.makedirs(POD)
+    json.dump(arch, open(f'{POD}/kino.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    good = [c for c in cols if c[6] >= 3]
+    for slug, short, title, h1, text, html_, n in cols:
+        links = ''.join(f'<a href="../{c[0]}/">{e(c[1])}</a>' for c in good if c[0] != slug)
+        body = (f'<h1>{e(h1)}</h1><p class="sub">{e(text or "Пока ничего не объявлено. Загляните позже.")}</p>'
+                f'<p class="note">Список обновляется каждые 6 часов. Даты и время по Москве.</p>{html_ if n else ""}'
+                f'<h2>Другие подборки</h2><div class="links">{links}</div>')
+        os.makedirs(f'{POD}/{slug}')
+        open(f'{POD}/{slug}/index.html', 'w', encoding='utf-8').write(
+            page(base, f'{POD}/{slug}/', title, text[:300] or title, body, noindex=n < 3))
+    body = ('<h1>Подборки</h1><p class="sub">Что выходит на этой неделе, новые сезоны и премьеры кино по месяцам.</p><div class="list">'
+            + ''.join(f'<a href="{c[0]}/">{e(c[1])}<br><span>{e(c[4][:110])}{"…" if len(c[4]) > 110 else ""}</span></a>' for c in good) + '</div>')
+    open(f'{POD}/index.html', 'w', encoding='utf-8').write(
+        page(base, f'{POD}/', 'Подборки: сериалы, аниме и премьеры кино по датам | Когда серия',
+             'Подборки по датам выхода: сериалы и аниме на этой неделе, новые сезоны, премьеры кино по месяцам.', body, depth=1))
+    return [f'{POD}/'] + [f'{POD}/{c[0]}/' for c in good]
 
 
 def main():
@@ -244,7 +421,8 @@ def main():
              'Каталог сериалов, аниме и фильмов с датами выхода новых серий и премьер.', body, depth=1))
 
     lm = now.strftime('%Y-%m-%d')
-    urls = [base, base + f'{OUT}/'] + [base + f'{OUT}/{x["id"]}/' for x in items]
+    pods = write_collections(base, items, hidden, now)
+    urls = [base, base + f'{OUT}/'] + [base + u for u in pods] + [base + f'{OUT}/{x["id"]}/' for x in items]
     open('sitemap.xml', 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'<url><loc>{e(u)}</loc><lastmod>{lm}</lastmod></url>\n' for u in urls) + '</urlset>\n')
