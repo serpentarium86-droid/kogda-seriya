@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:st-denis-medical-3-8-@kogdaseriya.ru
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T010000Z
+DTEND:20270105T020000Z
+SUMMARY:Клиника святого Дэниса: 8 серия
+URL:https://kogdaseriya.ru/s/st-denis-medical/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Клиника святого Дэниса: 8 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:st-denis-medical-3-9-@kogdaseriya.ru
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T020000Z
+SUMMARY:Клиника святого Дэниса: 9 серия
+URL:https://kogdaseriya.ru/s/st-denis-medical/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Клиника святого Дэниса: 9 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:st-denis-medical-3-10-@kogdaseriya.ru
+DTSTAMP:20270209T000000Z
+DTSTART:20270209T010000Z
+DTEND:20270209T020000Z
+SUMMARY:Клиника святого Дэниса: 10 серия
+URL:https://kogdaseriya.ru/s/st-denis-medical/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Клиника святого Дэниса: 10 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

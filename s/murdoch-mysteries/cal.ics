@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:murdoch-mysteries-20-9-@kogdaseriya.ru
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T010000Z
+DTEND:20270105T020000Z
+SUMMARY:Расследования Мёрдока: 9 серия
+URL:https://kogdaseriya.ru/s/murdoch-mysteries/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Расследования Мёрдока: 9 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:murdoch-mysteries-20-10-@kogdaseriya.ru
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T010000Z
+DTEND:20270112T020000Z
+SUMMARY:Расследования Мёрдока: 10 серия
+URL:https://kogdaseriya.ru/s/murdoch-mysteries/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Расследования Мёрдока: 10 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:murdoch-mysteries-20-11-@kogdaseriya.ru
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T010000Z
+DTEND:20270119T020000Z
+SUMMARY:Расследования Мёрдока: 11 серия
+URL:https://kogdaseriya.ru/s/murdoch-mysteries/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Расследования Мёрдока: 11 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:murdoch-mysteries-20-12-@kogdaseriya.ru
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T020000Z
+SUMMARY:Расследования Мёрдока: 12 серия
+URL:https://kogdaseriya.ru/s/murdoch-mysteries/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Расследования Мёрдока: 12 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

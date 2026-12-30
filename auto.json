@@ -12,16 +12,52 @@
   "orig": "Unforgotten"
  },
  {
-  "tvmaze": 63266,
-  "title": "Контроль за животными (телесериал)",
+  "tvmaze": 61740,
+  "title": "Уилл Трент",
   "type": "Сериал",
-  "orig": "Animal Control"
+  "orig": "Will Trent"
+ },
+ {
+  "tvmaze": 68752,
+  "title": "Большой потенциал",
+  "type": "Сериал",
+  "orig": "High Potential"
+ },
+ {
+  "tvmaze": 2246,
+  "title": "Медики Чикаго",
+  "type": "Сериал",
+  "orig": "Chicago Med"
+ },
+ {
+  "tvmaze": 32938,
+  "title": "Салага",
+  "type": "Сериал",
+  "orig": "The Rookie"
+ },
+ {
+  "tvmaze": 59,
+  "title": "Пожарные Чикаго",
+  "type": "Сериал",
+  "orig": "Chicago Fire"
+ },
+ {
+  "tvmaze": 56,
+  "title": "Полиция Чикаго",
+  "type": "Сериал",
+  "orig": "Chicago P.D."
  },
  {
   "tvmaze": 82227,
   "title": "Клюшка",
   "type": "Сериал",
   "orig": "Stick"
+ },
+ {
+  "tvmaze": 91281,
+  "title": "The Day",
+  "type": "Сериал",
+  "orig": "The Day"
  },
  {
   "tvmaze": 63510,
@@ -66,22 +102,82 @@
   "orig": "When Calls the Heart"
  },
  {
-  "tvmaze": 65860,
-  "title": "Åremorden",
+  "tvmaze": 938,
+  "title": "Немой свидетель",
   "type": "Сериал",
-  "orig": "Åremorden"
+  "orig": "Silent Witness"
  },
  {
-  "tvmaze": 58638,
-  "title": "Гримсбург",
-  "type": "Мультсериал",
-  "orig": "Grimsburg"
+  "tvmaze": 77304,
+  "title": "Saint-Pierre",
+  "type": "Сериал",
+  "orig": "Saint-Pierre"
  },
  {
-  "tvmaze": 91281,
-  "title": "The Day",
+  "tvmaze": 593,
+  "title": "Расследования Мёрдока",
   "type": "Сериал",
-  "orig": "The Day"
+  "orig": "Murdoch Mysteries"
+ },
+ {
+  "tvmaze": 63498,
+  "title": "Клиника святого Дэниса (телесериал)",
+  "type": "Сериал",
+  "orig": "St. Denis Medical"
+ },
+ {
+  "tvmaze": 84605,
+  "title": "The Fall and Rise of Reggie Dinkins",
+  "type": "Сериал",
+  "orig": "The Fall and Rise of Reggie Dinkins"
+ },
+ {
+  "tvmaze": 84556,
+  "title": "Best Medicine",
+  "type": "Сериал",
+  "orig": "Best Medicine"
+ },
+ {
+  "tvmaze": 67884,
+  "title": "Doc",
+  "type": "Сериал",
+  "orig": "Doc"
+ },
+ {
+  "tvmaze": 84521,
+  "title": "Разыскиваемый",
+  "type": "Сериал",
+  "orig": "The Wanted Man"
+ },
+ {
+  "tvmaze": 71912,
+  "title": "Дикие карты",
+  "type": "Сериал",
+  "orig": "Wild Cards"
+ },
+ {
+  "tvmaze": 75010,
+  "title": "Patience",
+  "type": "Сериал",
+  "orig": "Patience"
+ },
+ {
+  "tvmaze": 72511,
+  "title": "Allegiance",
+  "type": "Сериал",
+  "orig": "Allegiance"
+ },
+ {
+  "tvmaze": 75183,
+  "title": "Смена передач (телесериал)",
+  "type": "Сериал",
+  "orig": "Shifting Gears"
+ },
+ {
+  "tvmaze": 85731,
+  "title": "The Rookie North",
+  "type": "Сериал",
+  "orig": "The Rookie North"
  },
  {
   "tvmaze": 75360,
@@ -102,12 +198,6 @@
   "orig": "The Good Ship Murder"
  },
  {
-  "tvmaze": 65072,
-  "title": "Universal Basic Guys",
-  "type": "Мультсериал",
-  "orig": "Universal Basic Guys"
- },
- {
   "tvmaze": 93302,
   "title": "Wentworth: Halfway Home",
   "type": "Сериал",
@@ -118,6 +208,18 @@
   "title": "Tyler Perry's Ruthless",
   "type": "Сериал",
   "orig": "Tyler Perry's Ruthless"
+ },
+ {
+  "tvmaze": 78625,
+  "title": "Disney Twisted-Wonderland: The Animation",
+  "type": "Аниме",
+  "orig": "Disney Twisted-Wonderland: The Animation"
+ },
+ {
+  "tvmaze": 4202,
+  "title": "Monogatari Series",
+  "type": "Аниме",
+  "orig": "Monogatari Series"
  },
  {
   "tvmaze": 93969,
@@ -132,46 +234,16 @@
   "orig": "Swallowed Star"
  },
  {
-  "tvmaze": 78625,
-  "title": "Disney Twisted-Wonderland: The Animation",
-  "type": "Аниме",
-  "orig": "Disney Twisted-Wonderland: The Animation"
- },
- {
   "tvmaze": 77259,
   "title": "Тёмный демон",
   "type": "Аниме",
   "orig": "Tougen Anki: Legend of the Cursed Blood"
  },
  {
-  "tvmaze": 75572,
-  "title": "Blue Box",
-  "type": "Аниме",
-  "orig": "Blue Box"
- },
- {
-  "tvmaze": 4202,
-  "title": "Monogatari Series",
-  "type": "Аниме",
-  "orig": "Monogatari Series"
- },
- {
-  "tvmaze": 82481,
-  "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
-  "type": "Аниме",
-  "orig": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
- },
- {
-  "tvmaze": 61375,
-  "title": "Aoashi",
-  "type": "Аниме",
-  "orig": "Aoashi"
- },
- {
-  "tvmaze": 2871,
-  "title": "Ace of Diamond",
-  "type": "Аниме",
-  "orig": "Ace of Diamond"
+  "tvmaze": 96534,
+  "title": "Committed",
+  "type": "Сериал",
+  "orig": "Committed"
  },
  {
   "tvmaze": 55377,
@@ -186,87 +258,15 @@
   "orig": "Spare Me, Great Lord!"
  },
  {
-  "tvmaze": 94518,
-  "title": "Full Clearing Another World under a Goddess with Zero Believers",
+  "tvmaze": 61375,
+  "title": "Aoashi",
   "type": "Аниме",
-  "orig": "Full Clearing Another World under a Goddess with Zero Believers"
- },
- {
-  "tvmaze": 92733,
-  "title": "Псайрен",
-  "type": "Аниме",
-  "orig": "PSYREN"
+  "orig": "Aoashi"
  },
  {
   "tvmaze": 54894,
   "title": "Безупречный мир",
   "type": "Дунхуа",
   "orig": "Wanmei Shijie"
- },
- {
-  "tvmaze": 80525,
-  "title": "Family Planning",
-  "type": "Сериал",
-  "orig": "Family Planning"
- },
- {
-  "tvmaze": 49302,
-  "title": "Путешествие к бессмертию",
-  "type": "Дунхуа",
-  "orig": "Fanren Xiu Xian Chuan Zhi Fanren Feng Qi Tian Nan"
- },
- {
-  "tvmaze": 48793,
-  "title": "Переворот военного движения",
-  "type": "Дунхуа",
-  "orig": "Wu Dong Qian Kun"
- },
- {
-  "tvmaze": 94436,
-  "title": "There Is Also a Hole in the Student Organization!",
-  "type": "Аниме",
-  "orig": "There Is Also a Hole in the Student Organization!"
- },
- {
-  "tvmaze": 80679,
-  "title": "Hotel Inhumans",
-  "type": "Аниме",
-  "orig": "Hotel Inhumans"
- },
- {
-  "tvmaze": 69679,
-  "title": "Боевой континент 2: Непревзойдённый клан Тан",
-  "type": "Дунхуа",
-  "orig": "Soul Land 2: The Unrivaled Tang Sect"
- },
- {
-  "tvmaze": 68583,
-  "title": "Окутывая небеса",
-  "type": "Дунхуа",
-  "orig": "Shrouding the Heavens"
- },
- {
-  "tvmaze": 71544,
-  "title": "Противостояние Святого",
-  "type": "Дунхуа",
-  "orig": "Xian Ni"
- },
- {
-  "tvmaze": 49652,
-  "title": "Вечная воля",
-  "type": "Дунхуа",
-  "orig": "Yi Nian Yong Heng"
- },
- {
-  "tvmaze": 69998,
-  "title": "Лазурное наследие",
-  "type": "Дунхуа",
-  "orig": "Cang Yuan Tu"
- },
- {
-  "tvmaze": 62143,
-  "title": "Противостоящий Небесам",
-  "type": "Дунхуа",
-  "orig": "Against the Sky Supreme"
  }
 ]

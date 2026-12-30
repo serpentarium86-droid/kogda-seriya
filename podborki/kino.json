@@ -1754,38 +1754,6 @@
    }
   ]
  },
- "film-q113244935": {
-  "id": "film-q113244935",
-  "title": "Человек-паук: Новый день",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-28T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q140743054": {
-  "id": "film-q140743054",
-  "title": "Неизвестная женщина",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1e/Woman_Unknown_Poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
  "film-q131101064": {
   "id": "film-q131101064",
   "title": "Ледниковый период: Точка кипения",
@@ -1798,70 +1766,6 @@
    {
     "n": 0,
     "at": "2027-02-05T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q132240260": {
-  "id": "film-q132240260",
-  "title": "Возлюбленный",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q135001892": {
-  "id": "film-q135001892",
-  "title": "Девять жизней кота Нерона",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-03-05T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q135825188": {
-  "id": "film-q135825188",
-  "title": "Отечество",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Fatherland_poster.jpeg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-02-04T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q136163095": {
-  "id": "film-q136163095",
-  "title": "Жёлтые письма",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/83/Yellow_Letters_film_poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-28T09:00:00+00:00",
     "nt": 1
    }
   ]
@@ -1882,38 +1786,6 @@
    }
   ]
  },
- "film-q136391219": {
-  "id": "film-q136391219",
-  "title": "Чернила",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-08T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q136428321": {
-  "id": "film-q136428321",
-  "title": "Плетёный муж",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Wicker_poster.jpeg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-28T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
  "film-q136735877": {
   "id": "film-q136735877",
   "title": "Кокомелон: Фильм",
@@ -1930,66 +1802,18 @@
    }
   ]
  },
- "film-q137612975": {
-  "id": "film-q137612975",
-  "title": "Минотавр",
+ "film-q135001892": {
+  "id": "film-q135001892",
+  "title": "Девять жизней кота Нерона",
   "type": "Кино",
   "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Minotaur_%282026_film%29_Promotional_Poster.jpg",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/GattoPoster.jpeg",
   "ru": false,
   "genres": null,
   "eps": [
    {
     "n": 0,
-    "at": "2027-01-21T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q137652478": {
-  "id": "film-q137652478",
-  "title": "Фьорд",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Fjord_%282026%29_Theatrical_Release_Poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-07T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q137722359": {
-  "id": "film-q137722359",
-  "title": "Эльсинор",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Elsinore_Theatrical_Poster.jpg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-14T09:00:00+00:00",
-    "nt": 1
-   }
-  ]
- },
- "film-q139042812": {
-  "id": "film-q139042812",
-  "title": "Тусовщик",
-  "type": "Кино",
-  "platform": "мировая премьера",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Club_Kid_poster.jpeg",
-  "ru": false,
-  "genres": null,
-  "eps": [
-   {
-    "n": 0,
-    "at": "2027-01-28T09:00:00+00:00",
+    "at": "2027-03-05T09:00:00+00:00",
     "nt": 1
    }
   ]

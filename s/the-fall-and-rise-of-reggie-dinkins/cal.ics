@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-fall-and-rise-of-reggie-dinkins-2-8-@kogdaseriya.ru
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T013000Z
+DTEND:20270105T023000Z
+SUMMARY:The Fall and Rise of Reggie Dinkins: 8 серия
+URL:https://kogdaseriya.ru/s/the-fall-and-rise-of-reggie-dinkins/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Fall and Rise of Reggie Dinkins: 8 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fall-and-rise-of-reggie-dinkins-2-9-@kogdaseriya.ru
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T010000Z
+DTEND:20270112T020000Z
+SUMMARY:The Fall and Rise of Reggie Dinkins: 9 серия
+URL:https://kogdaseriya.ru/s/the-fall-and-rise-of-reggie-dinkins/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Fall and Rise of Reggie Dinkins: 9 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fall-and-rise-of-reggie-dinkins-2-10-@kogdaseriya.ru
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T013000Z
+DTEND:20270112T023000Z
+SUMMARY:The Fall and Rise of Reggie Dinkins: 10 серия
+URL:https://kogdaseriya.ru/s/the-fall-and-rise-of-reggie-dinkins/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Fall and Rise of Reggie Dinkins: 10 серия
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
