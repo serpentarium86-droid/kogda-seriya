@@ -3,19 +3,6 @@ VERSION:2.0
 PRODID:-//kogdaseriya.ru//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:only-murders-in-the-building-6-6-@kogdaseriya.ru
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Убийства в одном здании: 6 серия
-URL:https://kogdaseriya.ru/s/only-murders-in-the-building/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Убийства в одном здании: 6 серия
-TRIGGER:PT10H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:only-murders-in-the-building-6-7-@kogdaseriya.ru
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
