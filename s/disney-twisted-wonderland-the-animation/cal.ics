@@ -3,19 +3,6 @@ VERSION:2.0
 PRODID:-//kogdaseriya.ru//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:disney-twisted-wonderland-the-animation-2-2-@kogdaseriya.ru
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Disney Twisted-Wonderland: The Animation: 2 серия
-URL:https://kogdaseriya.ru/s/disney-twisted-wonderland-the-animation/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Disney Twisted-Wonderland: The Animation: 2 серия
-TRIGGER:PT10H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:disney-twisted-wonderland-the-animation-2-3-@kogdaseriya.ru
 DTSTAMP:20270106T000000Z
 DTSTART;VALUE=DATE:20270106

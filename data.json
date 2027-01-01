@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:43:06Z",
+ "updated": "2027-01-01T14:13:35Z",
  "series": [
   {
    "id": "harry-potter",
@@ -247,71 +247,6 @@
     {
      "n": 10,
      "at": "2027-01-22T12:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
-   "id": "tulsa-king",
-   "tvmaze": 59344,
-   "url": "https://www.tvmaze.com/shows/59344/tulsa-king",
-   "title": "Король Талсы",
-   "orig": "Tulsa King",
-   "type": "Сериал",
-   "platform": "Paramount+",
-   "season": 4,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg",
-   "about": "Мафиози Дуайт Манфреди (Сильвестр Сталлоне) выходит из тюрьмы после 25 лет и строит новую преступную империю в Оклахоме.",
-   "ru": false,
-   "eps": [
-    {
-     "n": 1,
-     "at": "2026-10-16T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 2,
-     "at": "2026-10-23T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 3,
-     "at": "2026-10-30T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 4,
-     "at": "2026-11-06T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 5,
-     "at": "2026-11-13T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 6,
-     "at": "2026-11-20T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 7,
-     "at": "2026-11-27T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 8,
-     "at": "2026-12-04T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 9,
-     "at": "2026-12-11T12:00:00+00:00",
-     "nt": 1
-    },
-    {
-     "n": 10,
-     "at": "2026-12-18T12:00:00+00:00",
      "nt": 1
     }
    ]
@@ -1632,23 +1567,23 @@
    "eps": [
     {
      "n": 1,
-     "at": "2027-01-01T06:00:00+00:00"
+     "at": "2027-01-01T21:30:00+00:00"
     },
     {
      "n": 2,
-     "at": "2027-01-01T06:00:00+00:00"
+     "at": "2027-01-01T21:30:00+00:00"
     },
     {
      "n": 3,
-     "at": "2027-01-10T06:00:00+00:00"
+     "at": "2027-01-10T21:00:00+00:00"
     },
     {
      "n": 4,
-     "at": "2027-01-17T06:00:00+00:00"
+     "at": "2027-01-17T21:00:00+00:00"
     },
     {
      "n": 5,
-     "at": "2027-01-24T06:00:00+00:00"
+     "at": "2027-01-24T21:00:00+00:00"
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%A4%D0%BE%D1%81%D1%82%D0%B5%D1%80"
@@ -3652,70 +3587,6 @@
    ]
   },
   {
-   "id": "tougen-anki-legend-of-the-cursed-blood",
-   "tvmaze": 77259,
-   "url": "https://www.tvmaze.com/shows/77259/tougen-anki-legend-of-the-cursed-blood",
-   "title": "Тёмный демон",
-   "orig": "Tougen Anki: Legend of the Cursed Blood",
-   "type": "Аниме",
-   "platform": "NTV",
-   "season": 2,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445249.jpg",
-   "about": "Жанр: тёмное фэнтези, приключенческая манга или аниме, фэнтезийная манга или аниме.",
-   "ru": false,
-   "eps": [
-    {
-     "n": 1,
-     "at": "2026-10-02T14:00:00+00:00"
-    },
-    {
-     "n": 2,
-     "at": "2026-10-09T14:00:00+00:00"
-    },
-    {
-     "n": 3,
-     "at": "2026-10-16T14:00:00+00:00"
-    },
-    {
-     "n": 4,
-     "at": "2026-10-23T14:00:00+00:00"
-    },
-    {
-     "n": 5,
-     "at": "2026-10-30T14:00:00+00:00"
-    },
-    {
-     "n": 6,
-     "at": "2026-11-06T14:00:00+00:00"
-    },
-    {
-     "n": 7,
-     "at": "2026-11-13T14:00:00+00:00"
-    },
-    {
-     "n": 8,
-     "at": "2026-11-20T14:00:00+00:00"
-    },
-    {
-     "n": 9,
-     "at": "2026-11-27T14:00:00+00:00"
-    },
-    {
-     "n": 10,
-     "at": "2026-12-04T14:00:00+00:00"
-    },
-    {
-     "n": 11,
-     "at": "2026-12-11T14:00:00+00:00"
-    },
-    {
-     "n": 12,
-     "at": "2026-12-18T14:00:00+00:00"
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q125825227"
-  },
-  {
    "id": "committed",
    "tvmaze": 96534,
    "url": "https://www.tvmaze.com/shows/96534/committed",
@@ -4821,31 +4692,6 @@
    "about_src": "https://ru.wikipedia.org/wiki/%D0%92_%D1%87%D1%83%D0%B6%D0%BE%D0%B9_%D1%88%D0%BA%D1%83%D1%80%D0%B5_%28%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
   },
   {
-   "id": "kp-5123363",
-   "kp": 5123363,
-   "title": "Никто не должен знать",
-   "orig": "Spider & Jessie",
-   "type": "Кино",
-   "platform": "в кинотеатрах России",
-   "season": 0,
-   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5123363.jpg",
-   "about": "",
-   "ru": true,
-   "genres": [
-    "триллер",
-    "драма",
-    "детектив"
-   ],
-   "url": "https://www.kinopoisk.ru/film/5123363/",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-01-21T09:00:00+00:00",
-     "nt": 1
-    }
-   ]
-  },
-  {
    "id": "kp-7293756",
    "kp": 7293756,
    "title": "Пчеловод 2",
@@ -4870,6 +4716,31 @@
     }
    ],
    "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4_2"
+  },
+  {
+   "id": "kp-5123363",
+   "kp": 5123363,
+   "title": "Никто не должен знать",
+   "orig": "Spider & Jessie",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5123363.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "детектив"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5123363/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
   },
   {
    "id": "kp-10934384",
@@ -7393,26 +7264,6 @@
    ]
   },
   {
-   "id": "film-q113244839",
-   "title": "Мстители: Доктор Дум",
-   "orig": "Avengers: Doomsday",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
-   "about": "Фильм Энтони и Джо Руссо (2026). Жанр: боевик, приключенческий фильм, научно-фантастический фильм. Режиссёр: Энтони Руссо, Джо Руссо. В ролях: Патрик Стюарт, Крис Хемсворт, Сандра Хюллер, Кэтрин Ньютон.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B8:_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%83%D0%BC",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-18T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q113244839"
-  },
-  {
    "id": "film-q131101064",
    "title": "Ледниковый период: Точка кипения",
    "orig": "Ice Age: Boiling Point",
@@ -7511,26 +7362,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q136735877"
-  },
-  {
-   "id": "film-q124714245",
-   "title": "Дюна: Часть третья",
-   "orig": "Dune: Part Three",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
-   "about": "Фильм Дени Вильнёва (2026). Жанр: научно-фантастический фильм, эпический фильм. Режиссёр: Дени Вильнёв. В ролях: Роберт Паттинсон, Джош Бролин, Зендея, Джейсон Момоа.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%BD%D0%B0:_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-18T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q124714245"
   },
   {
    "id": "film-q128809323",
