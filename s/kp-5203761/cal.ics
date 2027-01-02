@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kogdaseriya.ru//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kp-5203761-0-0-0@kogdaseriya.ru
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Руслан и Людмила. Волшебное путешес
+ твие: премьера
+URL:https://kogdaseriya.ru/s/kp-5203761/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Руслан и Людмила. Волшебное путеш
+ ествие: премьера
+TRIGGER:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

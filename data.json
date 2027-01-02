@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:08:51Z",
+ "updated": "2027-01-02T12:49:41Z",
  "series": [
   {
    "id": "harry-potter",
@@ -1570,7 +1570,7 @@
     },
     {
      "n": 2,
-     "at": "2027-01-01T21:30:00+00:00"
+     "at": "2027-01-03T21:30:00+00:00"
     },
     {
      "n": 3,
@@ -3886,6 +3886,3383 @@
    ]
   },
   {
+   "id": "kp-15258408",
+   "kp": 15258408,
+   "title": "TheatreHD: Венская опера: Палестрина",
+   "orig": "Wiener Staatsoper: Palestrina",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15258408.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15258408/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-402086",
+   "kp": 402086,
+   "title": "TheatreHD: Нетребко: Богема",
+   "orig": "La Bohème",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/402086.jpg",
+   "about": "Жанр: музыкальный фильм. Режиссёр: Роберт Дорнхельм.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/402086/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-24T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q830240"
+  },
+  {
+   "id": "kp-11642360",
+   "kp": 11642360,
+   "title": "Баста. Начало игры",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11642360.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "музыка",
+    "биография"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11642360/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-24T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-7661386",
+   "kp": 7661386,
+   "title": "Дебют",
+   "orig": "The Debut",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7661386.jpg",
+   "about": "«Дебют» — американский музыкальный комедийно-драматический фильм режиссёра Джесси Айзенберга по его же сценарию. В главных ролях снялись Джулианна Мур, Пол Джаматти, Хэлли Бейли, Хавана Роуз Лю, Колтон Райан, Лилли Купер и Бернадетт Питерс.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7661386/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-24T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B1%D1%8E%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-15694306",
+   "kp": 15694306,
+   "title": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15694306.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "фэнтези",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15694306/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-26T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-77355",
+   "kp": 77355,
+   "title": "Анжелика, маркиза ангелов",
+   "orig": "Angélique, marquise des anges",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/77355.jpg",
+   "about": "«Анжелика — маркиза ангелов» — французский историко-авантюрный романтический фильм 1964 года, экранизация первой книги из серии романов об Анжелике, написанных Анн и Сержем Голон.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/77355/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-31T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B6%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%E2%80%94_%D0%BC%D0%B0%D1%80%D0%BA%D0%B8%D0%B7%D0%B0_%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D0%B2"
+  },
+  {
+   "id": "kp-11816351",
+   "kp": 11816351,
+   "title": "Заклятье. Повелитель душ",
+   "orig": "Lockbox",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11816351.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11816351/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-31T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13299622",
+   "kp": 13299622,
+   "title": "Дом-клетка. Спуск к дьяволу",
+   "orig": "The Caged",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13299622.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13299622/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2026-12-31T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5900225",
+   "kp": 5900225,
+   "title": "Волшебник Изумрудного города. Великий и Ужасный",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5900225.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5900225/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-9282370",
+   "kp": 9282370,
+   "title": "Чебурашка 3",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9282370.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "семейный",
+    "комедия",
+    "фэнтези"
+   ],
+   "url": "https://www.kinopoisk.ru/film/9282370/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6638232",
+   "kp": 6638232,
+   "title": "Хоттабыч",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6638232.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6638232/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8247037",
+   "kp": 8247037,
+   "title": "Умка",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8247037.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "семейный",
+    "фэнтези",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8247037/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8656303",
+   "kp": 8656303,
+   "title": "Новая эра",
+   "orig": "Zero A.D.: The Birth of Christ",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8656303.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8656303/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8184798",
+   "kp": 8184798,
+   "title": "Пункт назначения. Семейное проклятие",
+   "orig": "Kitab sijjin dan illiyyin",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8184798.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8184798/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-01T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15433441",
+   "kp": 15433441,
+   "title": "Грузовички: Новогоднее приключение",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15433441.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15433441/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-10193505",
+   "kp": 10193505,
+   "title": "Призрак оперы",
+   "orig": "Le Fantôme de L'Opéra",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10193505.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10193505/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-07T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5699476",
+   "kp": 5699476,
+   "title": "Над бездной",
+   "orig": "Above the Below",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5699476.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фантастика",
+    "боевик",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5699476/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-07T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8483527",
+   "kp": 8483527,
+   "title": "Старый новый бывший",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8483527.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "мелодрама",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8483527/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-07T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14040645",
+   "kp": 14040645,
+   "title": "Ночной гость",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14040645.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14040645/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-07T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13779024",
+   "kp": 13779024,
+   "title": "Городские легенды. Секрет куклы",
+   "orig": "Kam ma we kha",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13779024.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13779024/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-07T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-1410137",
+   "kp": 1410137,
+   "title": "TheatreHD: Река Кёрлью",
+   "orig": "Curlew River",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1410137.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1410137/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-09T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5462025",
+   "kp": 5462025,
+   "title": "Зона невозврата",
+   "orig": "We Bury the Dead",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5462025.jpg",
+   "about": "«Мы хороним мёртвых» — триллер режиссёра Зака Хилдича. Главную роль в нём исполнила Дэйзи Ридли.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5462025/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8B_%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D0%B8%D0%BC_%D0%BC%D1%91%D1%80%D1%82%D0%B2%D1%8B%D1%85"
+  },
+  {
+   "id": "kp-5501641",
+   "kp": 5501641,
+   "title": "Талант к убийству",
+   "orig": "A Talent for Murder",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5501641.jpg",
+   "about": "«Талант к убийству» — художественный фильм в жанре триллера режиссёра Антона Корбейна. В главной роли Хелен Миррен.",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5501641/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D0%B0%D0%BD%D1%82_%D0%BA_%D1%83%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D1%83"
+  },
+  {
+   "id": "kp-10430772",
+   "kp": 10430772,
+   "title": "Бункер",
+   "orig": "Bunker",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10430772.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10430772/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5457943",
+   "kp": 5457943,
+   "title": "Дом ходуном",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457943.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5457943/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11973939",
+   "kp": 11973939,
+   "title": "Мороз",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11973939.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11973939/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-12543734",
+   "kp": 12543734,
+   "title": "Дороже денег",
+   "orig": "La vita va così",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12543734.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12543734/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15083769",
+   "kp": 15083769,
+   "title": "Окулус. Чёрное зеркало",
+   "orig": "The 100 Candles Game: Dark Mirror",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15083769.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15083769/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-12152231",
+   "kp": 12152231,
+   "title": "Встреча одноклассников",
+   "orig": "Cena di classe",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12152231.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12152231/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-14T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-817623",
+   "kp": 817623,
+   "title": "Воспоминания о Марни",
+   "orig": "Omoide no Mani",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817623.jpg",
+   "about": "«Воспоминания о Марни» — полнометражный анимационный фильм производства Studio Ghibli, режиссёр Хиромаса Ёнэбаяси. Премьера состоялась 19 июля 2014 года.",
+   "ru": true,
+   "genres": [
+    "аниме",
+    "мультфильм",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/817623/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F_%D0%BE_%D0%9C%D0%B0%D1%80%D0%BD%D0%B8"
+  },
+  {
+   "id": "kp-7400696",
+   "kp": 7400696,
+   "title": "Прайм-тайм",
+   "orig": "Primetime",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7400696.jpg",
+   "about": "«Прайм-тайм» — американский биографический психологический криминальный триллер режиссёра Ланса Оппенгейма, его дебют в полнометражном кино. Главные роли в фильме исполнили Роберт Паттинсон, Фиби Бриджерс и Мерритт Уивер.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "биография",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7400696/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D0%BC-%D1%82%D0%B0%D0%B9%D0%BC_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-8431006",
+   "kp": 8431006,
+   "title": "Искусственный интеллект",
+   "orig": "Artificial",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8431006.jpg",
+   "about": "«Искусственный интеллект» — биографический комедийно-драматический фильм режиссёра Луки Гуаданьино по сценарию Саймона Рича. Главные роли в фильме исполнили Эндрю Гарфилд, Юра Борисов и Моника Барбаро.",
+   "ru": true,
+   "genres": [
+    "биография",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8431006/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
+  },
+  {
+   "id": "kp-6739719",
+   "kp": 6739719,
+   "title": "В чужой шкуре",
+   "orig": "Swapped",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6739719.jpg",
+   "about": "«В чужой шкуре» — американский анимационный фэнтезийный приключенческий комедийный фильм 2026 года, снятый режиссёром Нэйтаном Грено по сценарию Джона Уиттингтона, Кристиана Магалхаеса и Роберта Сноу, которые также совместно с Грено и Адамом Карпом написали сюжет. Производство фильма осуществляла компания Skydance Animation; а главные роли озвучивали Майкл Б. Джордан, Джуно Темпл, Трейси Морган, Седрик «Развлекатель» и Жустина Мачадо.",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "фэнтези",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6739719/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92_%D1%87%D1%83%D0%B6%D0%BE%D0%B9_%D1%88%D0%BA%D1%83%D1%80%D0%B5_%28%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-7293756",
+   "kp": 7293756,
+   "title": "Пчеловод 2",
+   "orig": "The Beekeeper 2",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7293756.jpg",
+   "about": "«Пчеловод 2» — будущий художественный фильм режиссёра Тимо Тьянжанто по сценарию Курта Уиммера и Зака Пенна. Сиквел фильма Дэвида Эйера «Пчеловод».",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7293756/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4_2"
+  },
+  {
+   "id": "kp-5123363",
+   "kp": 5123363,
+   "title": "Никто не должен знать",
+   "orig": "Spider & Jessie",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5123363.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "детектив"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5123363/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-10934384",
+   "kp": 10934384,
+   "title": "Снежная восьмерка",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10934384.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10934384/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13544997",
+   "kp": 13544997,
+   "title": "Присяжная № 8",
+   "orig": "Re-creation",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13544997.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "детектив"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13544997/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6589796",
+   "kp": 6589796,
+   "title": "Остров пауков",
+   "orig": "Spider Island",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6589796.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "боевик"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6589796/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13928833",
+   "kp": 13928833,
+   "title": "Ё",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13928833.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13928833/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5034547",
+   "kp": 5034547,
+   "title": "Блокадный футбол",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5034547.jpg",
+   "about": "Документальный полнометражный фильм режиссёра Вгенака Балаяна. Жанр: военный фильм, документальный фильм, спортивный фильм.",
+   "ru": true,
+   "genres": [
+    "документальный",
+    "спорт",
+    "военный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5034547/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-21T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q137844318"
+  },
+  {
+   "id": "kp-365028",
+   "kp": 365028,
+   "title": "TheatreHD: Доминго: Тоска",
+   "orig": "Tosca",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/365028.jpg",
+   "about": "«То́ска» — художественный кинофильм-опера режиссёра Джанфранко Де Бозио, поставленный в 1976 году, экранизация одноимённой оперы Джакомо Пуччини.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/365028/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-24T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%81%D0%BA%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%2C_1976%29"
+  },
+  {
+   "id": "kp-64187",
+   "kp": 64187,
+   "title": "Пила: Игра на выживание",
+   "orig": "Saw",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/64187.jpg",
+   "about": "«Пила́: Игра́ на выжива́ние» — американский фильм ужасов 2004 года режиссёра Джеймса Вана в его полнометражном режиссёрском дебюте по сценарию Ли Уоннелла и по сюжету Джеймса Вана и Ли Уоннелла. Это первый фильм в серии фильмов «Пила».",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/64187/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BB%D0%B0%3A_%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%B2%D1%8B%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+  },
+  {
+   "id": "kp-4291584",
+   "kp": 4291584,
+   "title": "Отель «У погибшего альпиниста»",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4291584.jpg",
+   "about": "Будущий фильм Александра Домогарова-младшего.",
+   "ru": true,
+   "genres": [
+    "детектив",
+    "фантастика",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/4291584/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q123768366"
+  },
+  {
+   "id": "kp-5957535",
+   "kp": 5957535,
+   "title": "Астрал. Доминион",
+   "orig": "Kuasa gelap",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5957535.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5957535/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13547553",
+   "kp": 13547553,
+   "title": "Зов космоса: Битва за Нептун",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547553.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "фантастика",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13547553/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-12120183",
+   "kp": 12120183,
+   "title": "Голос русалки",
+   "orig": "Titanic Ocean",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12120183.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12120183/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6554085",
+   "kp": 6554085,
+   "title": "Красные скалы",
+   "orig": "Les roches rouges",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6554085.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6554085/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13830270",
+   "kp": 13830270,
+   "title": "Лето нашей страсти",
+   "orig": "Días de agosto",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13830270.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мелодрама",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13830270/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11979850",
+   "kp": 11979850,
+   "title": "По ту сторону ночи",
+   "orig": "Nightfall: A Paranormal Investigation",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11979850.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11979850/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-01-28T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15810392",
+   "kp": 15810392,
+   "title": "Мёртвые души. Театр «Красный факел»",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15810392.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15810392/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-02T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-196390",
+   "kp": 196390,
+   "title": "Прощай, Филиппина",
+   "orig": "Adieu Philippine",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/196390.jpg",
+   "about": "Жанр: комедийный фильм. Режиссёр: Жак Розьер. В ролях: Витторио Каприоли, Морис Гаррель, Шарль Лавиаль, Жанна Перес.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/196390/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q2824418"
+  },
+  {
+   "id": "kp-11095475",
+   "kp": 11095475,
+   "title": "Джозефина",
+   "orig": "Josephine",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11095475.jpg",
+   "about": "«Жозефи́на» — американский драматический триллер 2026 года, написанный, срежиссированный и спродюсированный Бет де Араужо. Главные роли в картине исполнили Джемма Чан, Ченнинг Татум и дебютантка Мейсон Ривз.",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11095475/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%96%D0%BE%D0%B7%D0%B5%D1%84%D0%B8%D0%BD%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-8883817",
+   "kp": 8883817,
+   "title": "Слэйграунд",
+   "orig": "Slayground",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8883817.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8883817/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-7876333",
+   "kp": 7876333,
+   "title": "Совок",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7876333.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7876333/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11610208",
+   "kp": 11610208,
+   "title": "Падает снег",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11610208.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11610208/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-10193614",
+   "kp": 10193614,
+   "title": "Боги Кнорозова",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10193614.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "биография",
+    "история"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10193614/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14087331",
+   "kp": 14087331,
+   "title": "Паранормальное явление. Исчезнувшие",
+   "orig": "Cat Cam",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087331.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14087331/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15604396",
+   "kp": 15604396,
+   "title": "Леди Баг и Супер-Кот. Возвращение",
+   "orig": "Miraculous: Ladybug & Cat Noir. The Return",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15604396.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15604396/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13962274",
+   "kp": 13962274,
+   "title": "Мистерии озера Бросно",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13962274.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мелодрама",
+    "фэнтези",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13962274/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15308920",
+   "kp": 15308920,
+   "title": "Один танец",
+   "orig": "Wandansu",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15308920.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "музыка",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15308920/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8915211",
+   "kp": 8915211,
+   "title": "Мы одной крови",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [],
+   "url": "https://www.kinopoisk.ru/film/8915211/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-132971",
+   "kp": 132971,
+   "title": "TheatreHD: Жан-Пьер Поннель: Севильский цирюльник",
+   "orig": "Jean-Pierre Ponnelle: Il Barbiere di Siviglia",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/132971.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/132971/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-09T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-527662",
+   "kp": 527662,
+   "title": "Сумерки. Сага. Рассвет: Часть 2",
+   "orig": "The Twilight Saga: Breaking Dawn - Part 2",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/527662.jpg",
+   "about": "«Су́мерки. Са́га. Рассве́т: Часть 2» (англ.",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/527662/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BC%D0%B5%D1%80%D0%BA%D0%B8._%D0%A1%D0%B0%D0%B3%D0%B0._%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82%3A_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2"
+  },
+  {
+   "id": "kp-12276",
+   "kp": 12276,
+   "title": "9 1/2 недель",
+   "orig": "Nine 1/2 Weeks",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12276.jpg",
+   "about": "«Девять с половиной недель» — американский художественный фильм в жанре эротической мелодрамы Эдриана Лайна по одноимённому роману Элизабет Макнейл. Премьера состоялась 14 февраля 1986 года.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12276/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D1%8C_%D1%81_%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%B9_%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C"
+  },
+  {
+   "id": "kp-1083065",
+   "kp": 1083065,
+   "title": "Сцены из супружеской жизни",
+   "orig": "Scener ur ett äktenskap",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1083065.jpg",
+   "about": "Жанр: драматический фильм. Режиссёр: Ингмар Бергман. В ролях: Ингмар Бергман, Россана Мариано, Лив Ульман, Биби Андерссон.",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1083065/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://www.wikidata.org/entity/Q98098574"
+  },
+  {
+   "id": "kp-5592794",
+   "kp": 5592794,
+   "title": "Жена и Пёс",
+   "orig": "Wife & Dog",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5592794/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-4625665",
+   "kp": 4625665,
+   "title": "Голем",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4625665.jpg",
+   "about": "«Голем» — российский художественный фильм 2026 года режиссёра Александра Котта. Военно-историческая драма о деревенском юродивом, который влюбляется в еврейскую девушку в первые дни Великой Отечественной войны. Главную роль исполнили Пётр Скворцов и Полина Гухман.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "история"
+   ],
+   "url": "https://www.kinopoisk.ru/film/4625665/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B5%D0%BC_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2026%29"
+  },
+  {
+   "id": "kp-9951451",
+   "kp": 9951451,
+   "title": "Королева Анна",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9951451.jpg",
+   "about": "«Королева Анна» — российский исторический фильм режиссёра Алексея Сидорова, снятый по его же сценарию, с Екатериной Ворониной, Сергеем Безруковым, Виктором Добронравовым в главных ролях. Выход картины в прокат запланирован на 11 февраля 2027 года.",
+   "ru": true,
+   "genres": [
+    "история",
+    "приключения",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/9951451/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0_%D0%90%D0%BD%D0%BD%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-8251327",
+   "kp": 8251327,
+   "title": "Будь моим парнем",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8251327.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8251327/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14002558",
+   "kp": 14002558,
+   "title": "Папины дочки. Свадьбы не будет!",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14002558.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14002558/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-1180760",
+   "kp": 1180760,
+   "title": "Итакуа",
+   "orig": "Ithaqua",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1180760.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "вестерн",
+    "боевик"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1180760/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13562660",
+   "kp": 13562660,
+   "title": "Арни и Барни",
+   "orig": "Arnie & Barney",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13562660.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "комедия",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13562660/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11204951",
+   "kp": 11204951,
+   "title": "Челюсти: Кровавая бухта",
+   "orig": "The Bay",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11204951.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11204951/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15331286",
+   "kp": 15331286,
+   "title": "Кукла. Наследие Аннабель",
+   "orig": "The Doll Ghawiah",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15331286.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15331286/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13584633",
+   "kp": 13584633,
+   "title": "Астрал. Наследие",
+   "orig": "Khun Yai Woranat",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13584633.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13584633/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5218611",
+   "kp": 5218611,
+   "title": "TheatreHD: Зальцбург: Пиковая дама",
+   "orig": "Tchaikovsky: Pique Dame (The Queen of Spades)",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5218611.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "музыка"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5218611/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-17T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-389",
+   "kp": 389,
+   "title": "Леон",
+   "orig": "Léon",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/389.jpg",
+   "about": "«Лео́н» (фр. Léon, прокатное название в Северной Америке — «Профессионал») — французский боевик-триллер 1994 года, пятый полнометражный фильм режиссёра Люка Бессона, снятый на английском языке.",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/389/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BE%D0%BD_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-5935324",
+   "kp": 5935324,
+   "title": "Война и мир",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5935324.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "военный",
+    "история"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5935324/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6081174",
+   "kp": 6081174,
+   "title": "Астерикс и эликсир молодости",
+   "orig": "Astérix: Le Royaume de Nubie",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6081174.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "фэнтези",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6081174/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-1143089",
+   "kp": 1143089,
+   "title": "Проклятье белых глаз",
+   "orig": "Nishkinata",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1143089.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1143089/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13310397",
+   "kp": 13310397,
+   "title": "Барабашка",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13310397.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "приключения",
+    "семейный",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13310397/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11990785",
+   "kp": 11990785,
+   "title": "Другой мир",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11990785.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11990785/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13547411",
+   "kp": 13547411,
+   "title": "Астрал. Пожиратель снов",
+   "orig": "Parasomnia",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13547411.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13547411/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14087323",
+   "kp": 14087323,
+   "title": "Тайна заколдованного замка",
+   "orig": "Záhada strasidelného zámku",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14087323.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "комедия",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14087323/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15930275",
+   "kp": 15930275,
+   "title": "Ты, фейерверки и обещание",
+   "orig": "Kimi to Hanabi to Yakusoku to",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15930275.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "аниме",
+    "мультфильм",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15930275/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11642974",
+   "kp": 11642974,
+   "title": "Батька Минай. Партизанская легенда",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11642974.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "триллер",
+    "военный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11642974/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-20T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5206",
+   "kp": 5206,
+   "title": "Машинист",
+   "orig": "The Machinist",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5206.jpg",
+   "about": "«Машини́ст» — психологический триллер 2004 года режиссёра Брэда Андерсона, снятый по сценарию Скотта Косара.",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5206/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%B8%D1%81%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-5426266",
+   "kp": 5426266,
+   "title": "Масленица",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5426266.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5426266/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-7447222",
+   "kp": 7447222,
+   "title": "Ваня",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7447222.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7447222/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13361725",
+   "kp": 13361725,
+   "title": "Пиковая дама: Последнее желание",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13361725.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13361725/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11813650",
+   "kp": 11813650,
+   "title": "Река",
+   "orig": "River",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11813650.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11813650/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11397050",
+   "kp": 11397050,
+   "title": "Кароси",
+   "orig": "Karoshi",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11397050.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "фантастика"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11397050/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11487354",
+   "kp": 11487354,
+   "title": "Острый «чили» пальчик",
+   "orig": "Chili Finger",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11487354.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11487354/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14261085",
+   "kp": 14261085,
+   "title": "Выжить во льдах",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14261085.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14261085/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13361729",
+   "kp": 13361729,
+   "title": "Порча. Лучшие друзья",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13361729/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-10283188",
+   "kp": 10283188,
+   "title": "Исчезнувший",
+   "orig": "Silnakwon",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10283188.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "криминал",
+    "фантастика"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10283188/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-13585181",
+   "kp": 13585181,
+   "title": "Пункт назначения: Красная нить",
+   "orig": "Con Mat Thu Ba",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/13585181.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13585181/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14557169",
+   "kp": 14557169,
+   "title": "Спутнички",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14557169.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14557169/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15534331",
+   "kp": 15534331,
+   "title": "Список грехов",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15534331.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15534331/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15521852",
+   "kp": 15521852,
+   "title": "Подводный патруль: Остров приключений",
+   "orig": "Qian Ting Zong Dong Yuan: Mao Xian Dao",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15521852.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15521852/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-02-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5047467",
+   "kp": 5047467,
+   "title": "Красный Призрак 1812",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5047467.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "приключения",
+    "драма",
+    "боевик"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5047467/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5203761",
+   "kp": 5203761,
+   "title": "Руслан и Людмила. Волшебное путешествие",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5203761.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5203761/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8371262",
+   "kp": 8371262,
+   "title": "Невероятная Татьяна Викторовна",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8371262.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8371262/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-12717521",
+   "kp": 12717521,
+   "title": "Царевна-лягушка 3",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "семейный",
+    "приключения",
+    "фэнтези"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12717521/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11568712",
+   "kp": 11568712,
+   "title": "Это всего лишь иллюзия",
+   "orig": "Juste une illusion",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11568712.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11568712/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11892822",
+   "kp": 11892822,
+   "title": "Это случится сегодня",
+   "orig": "Succederà questa notte",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11892822.jpg",
+   "about": "«Это случится ночью» — драматический фильм итальянского режиссёра Нанни Моретти, по сценарию написанному им совместно с Федерикой Понтермолли и Валией Сантеллой. Фильм основан на рассказах из сборника «Голодное сердце» израильского писателя Эшкола Нево.",
+   "ru": true,
+   "genres": [
+    "драма",
+    "мелодрама",
+    "комедия"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11892822/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D0%BE_%D1%81%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%81%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C%D1%8E"
+  },
+  {
+   "id": "kp-13321819",
+   "kp": 13321819,
+   "title": "Мой немолодой человек",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/13321819/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11024790",
+   "kp": 11024790,
+   "title": "Проклятое приложение",
+   "orig": "Gwisin bureuneun aep: yeong",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11024790.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11024790/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5782443",
+   "kp": 5782443,
+   "title": "Убей меня",
+   "orig": "Kill Me",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5782443.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "комедия",
+    "детектив"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5782443/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-12437541",
+   "kp": 12437541,
+   "title": "Город мертвецов",
+   "orig": "Zona Merah",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/12437541.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "боевик"
+   ],
+   "url": "https://www.kinopoisk.ru/film/12437541/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-04T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-1283387",
+   "kp": 1283387,
+   "title": "Рамаяна: Восхождение легенды",
+   "orig": "Ramayana: Rise of a Legend",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1283387.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "боевик",
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/1283387/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-06T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-488",
+   "kp": 488,
+   "title": "Сука-любовь",
+   "orig": "Amores perros",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/488.jpg",
+   "about": "«Сука любовь» — драма Алехандро Гонсалеса Иньярриту по сценарию Гильермо Арриаги. Первый фильм «трилогии о смерти».",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "драма",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/488/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BA%D0%B0_%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-10001295",
+   "kp": 10001295,
+   "title": "Фантомас. Новый мир",
+   "orig": "Fantomas",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10001295.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10001295/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14829492",
+   "kp": 14829492,
+   "title": "Лучшие блинчики в округе",
+   "orig": "Best Pancakes in the County",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14829492.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14829492/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11055165",
+   "kp": 11055165,
+   "title": "Пропавший",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11055165.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер",
+    "криминал"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11055165/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8475943",
+   "kp": 8475943,
+   "title": "Паранормальные явления. Удушье",
+   "orig": "Wan zhi xi",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8475943.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8475943/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8753771",
+   "kp": 8753771,
+   "title": "Враг",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "военный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8753771/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-11628648",
+   "kp": 11628648,
+   "title": "Друг",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/11628648.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/11628648/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8300682",
+   "kp": 8300682,
+   "title": "Поменяй воду цветам",
+   "orig": "Changer l'eau des fleurs",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8300682.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8300682/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14230219",
+   "kp": 14230219,
+   "title": "Ваш заказ доставлен",
+   "orig": "Sender",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14230219.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14230219/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-5458469",
+   "kp": 5458469,
+   "title": "Тульпа. Демон внутри",
+   "orig": "Tulpa",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5458469.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/5458469/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15281711",
+   "kp": 15281711,
+   "title": "Король-орёл",
+   "orig": "Nejvetsí zázrak",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15281711.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15281711/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15531207",
+   "kp": 15531207,
+   "title": "Монстр",
+   "orig": "Shui guai",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15531207.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15531207/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15221836",
+   "kp": 15221836,
+   "title": "Деда и волшебная книга",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15221836/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-11T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-916553",
+   "kp": 916553,
+   "title": "Волчья яма. Первая жертва",
+   "orig": "Wolf Cre3k",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/916553.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы",
+    "боевик",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/916553/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8753770",
+   "kp": 8753770,
+   "title": "Варвара-краса",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8753770.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "приключения",
+    "семейный"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8753770/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6382694",
+   "kp": 6382694,
+   "title": "4 сорванца и дед-аферист",
+   "orig": "4 Kids Walk Into a Bank",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6382694.jpg",
+   "about": "«Как ограбить банк» — будущая американская чёрная комедия, режиссёрский дебют Фрэнки Шоу. Шоу также стала соавтором сценария, изначально написанного Мэттом Робинсоном.",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "криминал",
+    "детектив"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6382694/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BA_%D0%BE%D0%B3%D1%80%D0%B0%D0%B1%D0%B8%D1%82%D1%8C_%D0%B1%D0%B0%D0%BD%D0%BA_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2027%29"
+  },
+  {
+   "id": "kp-6588325",
+   "kp": 6588325,
+   "title": "Костомаров. Сильнее судьбы",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6588325.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "спорт"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6588325/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14153220",
+   "kp": 14153220,
+   "title": "Юрий Бутусов. Барабаны внутри",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14153220.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "документальный",
+    "биография"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14153220/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15894359",
+   "kp": 15894359,
+   "title": "Любовь и голубь",
+   "orig": "Lovebirds",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "мультфильм",
+    "комедия",
+    "приключения"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15894359/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-18T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-8075518",
+   "kp": 8075518,
+   "title": "Домовенок Кузя 3",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8075518.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "комедия",
+    "семейный",
+    "фэнтези"
+   ],
+   "url": "https://www.kinopoisk.ru/film/8075518/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-4538190",
+   "kp": 4538190,
+   "title": "Шум времени",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4538190.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "драма",
+    "биография",
+    "история"
+   ],
+   "url": "https://www.kinopoisk.ru/film/4538190/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-6461896",
+   "kp": 6461896,
+   "title": "Вечный странник",
+   "orig": "Day Drinker",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6461896.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/6461896/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-7250052",
+   "kp": 7250052,
+   "title": "Винни Пух и все-все-все",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "«Ви́нни-Пух и все-все-все» — будущая российская анимационно-игровая приключенческая комедия режиссёра Василия Ровенского по мотивам произведений Алана Милна и Бориса Заходера о Винни-Пухе. Авторы сценария — Фёдор Деревянский, Эльвира Буштец и сам Ровенский. Производство — «Союзмультфильм», дистрибьютор — «Наше кино».",
+   "ru": true,
+   "genres": [
+    "семейный",
+    "фэнтези"
+   ],
+   "url": "https://www.kinopoisk.ru/film/7250052/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ],
+   "about_src": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BD%D0%BD%D0%B8-%D0%9F%D1%83%D1%85_%D0%B8_%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29"
+  },
+  {
+   "id": "kp-10005488",
+   "kp": 10005488,
+   "title": "Бисура",
+   "orig": "",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/10005488.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фэнтези",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/10005488/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-14297308",
+   "kp": 14297308,
+   "title": "Клаустрофобы. Парк аттракционов",
+   "orig": "Vampire Carnival",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/14297308.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/14297308/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-9994447",
+   "kp": 9994447,
+   "title": "Вой",
+   "orig": "Dead Howling",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/9994447.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "ужасы"
+   ],
+   "url": "https://www.kinopoisk.ru/film/9994447/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15098445",
+   "kp": 15098445,
+   "title": "Маршал",
+   "orig": "The Marshal",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/15098445.jpg",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "боевик",
+    "триллер"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15098445/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
+   "id": "kp-15893778",
+   "kp": 15893778,
+   "title": "Заметки о Марсе",
+   "orig": "My Notes on Mars",
+   "type": "Кино",
+   "platform": "в кинотеатрах России",
+   "season": 0,
+   "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+   "about": "",
+   "ru": true,
+   "genres": [
+    "фантастика",
+    "драма",
+    "мелодрама"
+   ],
+   "url": "https://www.kinopoisk.ru/film/15893778/",
+   "eps": [
+    {
+     "n": 0,
+     "at": "2027-03-25T09:00:00+00:00",
+     "nt": 1
+    }
+   ]
+  },
+  {
    "id": "film-q131101064",
    "title": "Ледниковый период: Точка кипения",
    "orig": "Ice Age: Boiling Point",
@@ -4024,46 +7401,6 @@
     }
    ],
    "about_src": "https://www.wikidata.org/entity/Q135001892"
-  },
-  {
-   "id": "film-q135267913",
-   "title": "Искусственный интеллект",
-   "orig": "Artificial",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
-   "about": "Фильм Луки Гуаданьино (2026). Жанр: драматический фильм, комедийный фильм, биографический фильм. Режиссёр: Лука Гуаданьино. В ролях: Эндрю Гарфилд, Марк Райлэнс, Айк Баринхолц, Джейсон Шварцман.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2026)",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2026-12-25T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://www.wikidata.org/entity/Q135267913"
-  },
-  {
-   "id": "film-q140197585",
-   "title": "Чебурашка 3",
-   "orig": "Cheburashka 3",
-   "type": "Кино",
-   "platform": "мировая премьера",
-   "season": 0,
-   "poster": "https://upload.wikimedia.org/wikipedia/ru/f/fa/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%C2%AB%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3%C2%BB.jpg",
-   "about": "«Чебура́шка 3» — предстоящий российский семейный комедийный фильм режиссёра Дмитрия Дьяченко. Третий фильм во франшизе «Чебурашка» и прямое продолжение фильмов «Чебурашка» и «Чебурашка 2». Производством картины занимаются студия Yellow, Black and White, онлайн-кинотеатр START, телеканал Россия-1 и Союзмультфильм при поддержке Фонда кино.",
-   "ru": false,
-   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3",
-   "eps": [
-    {
-     "n": 0,
-     "at": "2027-01-01T09:00:00+00:00",
-     "nt": 1
-    }
-   ],
-   "about_src": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%B1%D1%83%D1%80%D0%B0%D1%88%D0%BA%D0%B0_3"
   },
   {
    "id": "film-q136766457",
